@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+
+/data/original/
+/data/degraded/
+/data/**/*.[mM][oO][vV]
+/data/**/*.[mM][pP]4
