@@ -18,6 +18,73 @@ Downstream Analysis
 
 This pipeline uses **[Video-LLaMA](https://github.com/DAMO-NLP-SG/Video-LLaMA)** to extract multimodal video and audio embeddings from TikTok videos.
 
+## Prepare the modality degradation dataset
+
+`degrade_modalities.py` runs on the CPU and uses Python 3.11, NumPy, FFmpeg,
+and FFprobe. Activate the project Conda environment if it already exists.
+The following commands create and activate it on a fresh macOS setup.
+
+```bash
+conda create -n csci5561-final-project -c conda-forge python=3.11 numpy 'ffmpeg=*=gpl*'
+conda activate csci5561-final-project
+```
+
+Run the following command from the repository root to prepare the full
+dataset. The script scans `data/original/` recursively for MOV and MP4 files
+and writes four versions of each clip to `data/degraded/final/`.
+
+```bash
+python degrade_modalities.py \
+  --input-dir data/original --output-dir data/degraded/final \
+  --sigma 15 --snr-db 10.000 --seed 42 --audio-tracks primary
+```
+
+Each condition preserves the source's relative path, including its category
+folder and filename. For example,
+`data/degraded/final/visual/03 Typing/00_Reference_video.MOV` is the
+visual-only version of the typing reference clip.
+
+| Condition folder | Video | Audio |
+| --- | --- | --- |
+| `original/` | Byte-for-byte file copy | Byte-for-byte file copy |
+| `visual/` | Gaussian blur with σ = 15 source pixels | All source audio tracks stream-copied |
+| `audio/` | Source video stream-copied | Gaussian white noise at 10.000 dB SNR |
+| `dual/` | Same stream as `visual/` | Same stream as `audio/` |
+
+The approved settings above are also the script defaults. Noise is scaled
+against the RMS level of the decoded primary track and saved as 24-bit Apple
+Lossless audio (ALAC). If a mix would clip, the signal and noise receive the
+same gain. Seed 42 and the clip's relative path determine its noise, so a
+clip processed on its own gets the same noise as it does in a batch.
+The visual encoder preserves source dimensions, frame timing, and rotation.
+Blurred Dolby Vision clips use the original HLG base-layer color encoding
+without the Dolby Vision dynamic metadata. Generated conditions carry the
+video and audio tracks. The original copy also retains ancillary camera tracks.
+
+The project MOV files have a default stereo track and an alternate Apple
+Spatial Audio (APAC) track. The approved `--audio-tracks primary` setting
+uses the default stereo track for `audio/` and `dual/`. The FFmpeg build
+can copy the APAC track into `visual/` but cannot decode it for noise mixing.
+In the final dataset, APAC padding increased the visual-only container
+duration by up to 20.633 ms.
+For camera edit lists that trim part of the last frame, the video track
+endpoint can round by one source clock tick. The script checks the
+presentation timestamp of every video frame.
+
+Use `--include` with a relative path to rerun a specific clip, and select a new
+`--output-dir` if its outputs already exist. The script refuses to replace
+existing files. Check the per-run
+`processing-*.log` in the output directory for duration, measured SNR,
+stream-copy checks, and failures. Failed clips are reported individually and
+the command exits nonzero if any fail.
+
+The final dataset contains 36 clips across six categories, with 36 files
+per condition. The verification logs in `data/degraded/final/` cover source
+checksums, copied packets, decoded streams, and media loading. The local macOS
+Decord compatibility build returned different frames at some sparse seeks
+for 12 audio-only MOV clips. Sequential FFmpeg decoding produced identical
+frames for each original and audio-only pair.
+
 ## Extract Video + Audio Embeddings
 
 ### Setup
