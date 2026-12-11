@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "333d8409ea7f675acf9e88684a0f6100054b8630961933ef25b266ec8223d736",
+  "title": "Stirring - Lighting adjustment",
+  "vector_sha256": "fca81b022f658defea90623426437d491f48d2e0be655c33fa6e145a20801312",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "308536121ad7c0cfe667969e0dc5b1eb60237493eca33d54c77afc8b1b367086",
+    "audio": "5f9f072e5af47a6075230c54502d070847b2df5cdf439ba0c8d0c61fcfe65b87",
+    "text": "ed309d962144a4f5bec55f38584ea0826447a8b2959e604b4cdd93aef4445d87"
+  }
+}

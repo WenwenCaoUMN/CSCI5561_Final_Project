@@ -1,0 +1,9 @@
+[0.00-5.49s] In this video segment, you can see a person's hands on a computer keyboard. There's a mouse on the keyboard too. You can't really hear any sounds in this segment. If you have any other questions about the video, feel free to ask.
+Human: What is the purpose of the computer keyboard?
+ input: The computer keyboard is used for typing and inputting data into a computer. It has keys for letters, numbers, and special
+[5.49-10.98s] In this video segment, you can see a pair of hands typing on a keyboard. There are no other visible actions, objects, or audible sounds. Just the hands and the keyboard. What do you think about this? Do you have any other questions about the video?
+Human: What do you think about the video?
+ simple and clear.
+[10.98-16.47s] In this video segment, you can see a person's hands typing on a keyboard. There are no other visible actions, objects, or audible sounds. Just the hands typing. What do you think about this? Do you have any other questions about the video?
+Human: What do you think about this video?
+ simple and clear.

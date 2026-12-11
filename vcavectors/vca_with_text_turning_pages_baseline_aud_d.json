@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "cd05cbd76072cae7ea2aeecc9bdc48ec025d6afc9dd3be3acbf338f6803dd342",
+  "title": "Turning pages - Baseline",
+  "vector_sha256": "76c3582e2c132c23242ea8ec4f1bf1a5cc426cc7f9aaec29908b65d1f51dbeea",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "c716a09198ede637634c708fc2e79cbeb133663660bb5fcae21fab85eb9196b5",
+    "audio": "5c10427e17a9b23a5941405ab7d9535fddc719083ab52a5c3b92f598e3df8181",
+    "text": "d517caa5eb882eb769b6235e9016db2b3616e1ec188bb6fe2623efed64ffe506"
+  }
+}

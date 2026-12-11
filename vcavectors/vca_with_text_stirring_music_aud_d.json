@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "f5de992ab89cdcaa70340ea7f2ad9a96ed08056c420eff4d41c5311e6edc6522",
+  "title": "Stirring - Background music",
+  "vector_sha256": "3026534182b3b61049fa831d6db3f1600b2f384c12791a8ab29b910fe9f39464",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "eb2d872af71f71c56bf1b9a813497cb28eab596b5ef88a713829ee6567615237",
+    "audio": "2ec307669d76197476317aa671296ebc411edff6b0729deefca1556ab0ee57a6",
+    "text": "70527069ec17249aa4bb56b464ca7250bc24079f7d3ed78b53630cacec78f120"
+  }
+}

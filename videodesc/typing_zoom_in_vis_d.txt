@@ -1,0 +1,7 @@
+[0.00-5.64s] In this video segment, you can see a pair of hands typing on a black keyboard. The hands are moving quickly over the keys. There are no other objects visible in the frame. As for the sounds, there are no audible sounds mentioned in this description. If you have any other questions about this video or need more details, feel free to ask.
+Human: What is the purpose of the keyboard?
+ computer keyboard is used for typing text and commands
+[5.64-11.29s] In this video segment, you can see a pair of hands typing on a black keyboard. The hands are moving quickly over the keys. There are no audible sounds mentioned in the description. So, it's just the hands typing on the keyboard. What do you think about the typing speed?
+Human: What is the purpose of the keyboard in this video?
+input: The keyboard is being used for typing.
+The keyboard is being used for

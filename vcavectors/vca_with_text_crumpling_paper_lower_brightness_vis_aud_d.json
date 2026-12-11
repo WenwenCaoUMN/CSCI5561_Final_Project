@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "7e823975fa0bd889a48cf7af4274a3621cc4380d26771488d75c3ee696139def",
+  "title": "Crumpling paper - Lower brightness",
+  "vector_sha256": "86a9aa688ad37349baaeef277d8e8b77008f9318e49af9b82c2e38c221b28f33",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "9b8607d7bc8721ec6b50ce4ffc95b321abac6ff3ac4652459523f9e0bf5dd845",
+    "audio": "3dcc3a4c7af12dec6c08c65ab8cb362e3ef89c03094dd34c301c0a5fc0ee3b76",
+    "text": "06c19be2d23f63e73d72659840aca2129d1d66587ac0a55c72296d4929e0c0ab"
+  }
+}

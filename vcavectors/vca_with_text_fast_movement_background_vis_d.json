@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "0409d623664374f08d4f71b91c057a73ad5fbfb9ad2a0cd0e7289bf08f467d35",
+  "title": "Fast movement - Background adjustment",
+  "vector_sha256": "524c43b37cf039c743bc934d4ac1b0588f129331d176ad59fec6a8e0cd373035",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "59170cb6c3ab1d3c741ac2e89b5429b4bec6d4e7cce4a17bff89d1f33c6179a5",
+    "audio": "a77b414b99d87aa716f60735fe208bac4e2e9365320c7f7afc8d3facf6444afd",
+    "text": "2ae28e910eb0fccfc0af835a1d17753486722549bdfc90ac1c1884155a998e2a"
+  }
+}

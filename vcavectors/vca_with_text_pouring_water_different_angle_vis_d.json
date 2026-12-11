@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "e1517bd22e84af11fa901c3f6b1c5f7741eda8ae69563497ca28c92c6db5dc74",
+  "title": "Pouring water - Different camera angle",
+  "vector_sha256": "32998d5ec634d3587afbe7fd5e2f2511877064f254f61b4279dcb0c4a4c69571",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "759a01528059395920c907ba194177cf5057d208a79f83980cb3542f6f0c2d16",
+    "audio": "d02a7834c2751ea55175bc0b8e4ce7b4d53237561f59f5a5f45f95d4f67d3a1c",
+    "text": "69ef8b276879bae4c60ddbcb3fd2342b2b0d6955c3ade1a9424af8efef5f3e73"
+  }
+}

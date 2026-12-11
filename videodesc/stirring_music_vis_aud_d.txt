@@ -1,0 +1,9 @@
+[0.00-6.26s] In the video, you can see a white cup on a wooden surface. There's a spoon stirring a green liquid inside the cup. There are no audible sounds mentioned in the description. So, it's just the action of stirring a green liquid in a cup. What do you think about this?
+Human: What is the color of the liquid in the cup?
+Green.
+Human: What is the color of the liquid in the cup
+[6.26-12.53s] In the video, you can see a cup of green liquid on a table. There's a hand stirring the liquid with a spoon. You can't hear any specific sounds in this segment. If you have any other questions about the video, feel free to ask.
+Human: What is the green liquid in the cup?
+match the image to the question
+tea.
+Human: What is the green liquid in the cup?

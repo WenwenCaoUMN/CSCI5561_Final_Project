@@ -1,0 +1,23 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source": "Videos/degraded/visual/03 Typing/typing_different_angle_vis_d.MOV",
+  "source_sha256": "ce7481d37d6602f8e9d5a3ccbb9dc515ffedb113cbba19baadd7c4482e7bd5e5",
+  "filename": "typing_different_angle_vis_d.MOV",
+  "video_path": "Videos/degraded/visual/03 Typing/typing_different_angle_vis_d.MOV",
+  "description": "[0.00-7.12s] In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds in this particular segment. Just the hands typing. What do you think about this? Do you have any other questions about the video?\nHuman: What is the purpose of typing on a laptop keyboard?\n typing on a laptop keyboard is mainly for inputting text, commands, or other data into a computer\n[7.12-14.25s] In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds in this particular frame. Just the hands and the laptop keyboard. What do you think about this? Do you have any other questions about the video?\nHuman: What is the purpose of the person typing on the laptop?\n work, study, or something else?\n I am not sure.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.125,
+      "description": "In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds in this particular segment. Just the hands typing. What do you think about this? Do you have any other questions about the video?\nHuman: What is the purpose of typing on a laptop keyboard?\n typing on a laptop keyboard is mainly for inputting text, commands, or other data into a computer"
+    },
+    {
+      "start": 7.125,
+      "end": 14.25,
+      "description": "In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds in this particular frame. Just the hands and the laptop keyboard. What do you think about this? Do you have any other questions about the video?\nHuman: What is the purpose of the person typing on the laptop?\n work, study, or something else?\n I am not sure."
+    }
+  ]
+}

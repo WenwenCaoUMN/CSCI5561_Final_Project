@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "a2937da1266c8830a38164c4a21d9a4ef20237b18f18fbc7270b2da036ae5a46",
+  "title": "Crumpling paper - Added background music",
+  "vector_sha256": "0ed69abadd686873513ff49eb4f4828e8b2e352c481c055b38e6d11cb16982f8",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "3c06bcc259c7d2b2aba27bd5ea9e17aa5e73d328c8c7d417285d3402841a8263",
+    "audio": "4a9a03210e22e1f09f3cd4853c3d60f6ac501e670bbcd99b01f54fa7c6e7218c",
+    "text": "6b9837cd106174e3d7eb9acb52e9d4f8b383a1a81db59cdff52325f4aef70131"
+  }
+}

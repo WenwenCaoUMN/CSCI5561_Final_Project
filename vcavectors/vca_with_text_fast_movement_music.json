@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "0a3f6f742b45a7241ecb9c0ef264b72ef2399f35e11b3c73be57ca5021315221",
+  "title": "Fast movement - Background music",
+  "vector_sha256": "087cbd71e7416e1fd05a874563de431b061ac6d9dc06bcdc0a8024cba50bd2d6",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "e1e75f8566ce30e5f9acca7e716dd894790b3f9946b798b5a76bc8b581e3dcfb",
+    "audio": "0f2496e7b6f60fb1ce8ef440a09958699e46ee6614f1b8f103b8011f090dfcab",
+    "text": "086758c568db5f67c49d095bfce0df9f195bb31c0ed799c16df66ffe1d349b7d"
+  }
+}

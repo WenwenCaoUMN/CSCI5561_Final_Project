@@ -1,0 +1,7 @@
+[0.00-5.75s] In this video segment, you can see a hand holding a spoon and stirring a green liquid in a white cup. The background is a plain white surface. There are no audible sounds mentioned in this description. If you have any other questions about this video or want to discuss something else, feel free to let me know.
+Human: What is the green liquid in the cup?
+match the following options: A. milk B. tea C. juice D
+[5.75-11.50s] In this video segment, you can see a hand holding a spoon and stirring a green liquid in a white cup. The liquid looks like it could be some kind of smoothie or green tea. There are no audible sounds mentioned in the description. If you have any other questions about this video or anything else, feel free to ask.
+Human: What is the green liquid in the cup?
+smoothie
+Human: What is the green liquid

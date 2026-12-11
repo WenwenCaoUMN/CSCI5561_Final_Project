@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "749430f7e0051488a7164c479bdf3a2ed0a22b41f6f9400a387b5110c19b7cc7",
+  "title": "Pouring water - Added background music",
+  "vector_sha256": "8f1047906a6e8af72bc2f04cb65682483d4e028b4e3d3431f7d13f45d490393f",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "5fc0583a7c0b782952c55f5db8812dc531abd7895379415eebfacfd82eb0ca74",
+    "audio": "868b2055355c9936de34b38e8e141989510bddc54f047eecc7ea0aa390bd5b7a",
+    "text": "5e2c699df3f4bd8a17b1a0277e9d1f2dd85d06f33044e2261b1285838814b6ca"
+  }
+}

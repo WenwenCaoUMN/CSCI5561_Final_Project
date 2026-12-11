@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "c7e75208f85eeee30258f8f0c1afc1b507f8de240ee6dad6b8d57e81a8b74464",
+  "title": "Pouring water - Reference video",
+  "vector_sha256": "6079ed0d5c4eaba7b476990efa4af5f062751e3857d22dd75a39253fe4c8e5b4",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "4cb6fd6b95bad6d65790645d6e766b13ad42d22fd7761d857418fd1885281742",
+    "audio": "ff60f894f98e8a6fe6657d7258e193786bab646e25820d9eafb88b039ff74088",
+    "text": "9541f7b2523c13f56472dacbc465a1368e7480553af8b1ef7d43305d5261a5e9"
+  }
+}

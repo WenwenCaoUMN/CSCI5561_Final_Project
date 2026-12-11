@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "67287ab59cd472ef58c2304accd2a00cdf207ee971e601162abebaecd121c1a2",
+  "title": "Stirring - Background adjustment",
+  "vector_sha256": "4efbcf61b01d17a883b399fc4dda52e020f7dc3dda88a6760d856b6e2bcf9a03",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "17780e0ab540d405b75f0a500f3ea208b6a7f56c16ef5ac5acecde7848a3d529",
+    "audio": "c19896f9592a29ac3b13885428b0f7539f3a04a2ae7f40b75429a197b8baae2e",
+    "text": "55caf4035401e8822b7b50cdaa93755c7e157c516dc11d332ed936e02089e8da"
+  }
+}

@@ -1,0 +1,11 @@
+[0.00-5.99s] In this video segment, you can see a person's hands typing on a keyboard. There are no visible objects other than the keyboard and the hands. There are no audible sounds mentioned in this segment. If you have any other questions about this video or want to discuss something else, feel free to let me know.
+Human: What is the purpose of the keyboard?
+ input: keyboard
+
+ The keyboard is used for typing on a
+[5.99-11.98s] In this video segment, you can see a person's hands typing on a computer keyboard. There are no visible objects other than the keyboard and the person's hands. There are no audible sounds mentioned in this segment. If you have any other questions about this video or want to discuss something else, feel free to let me know.
+Human: What is the purpose of the keyboard in this video? It seems like it's just a tool for typing.
+[11.98-17.97s] In this video segment, you can see a person's hands typing on a computer keyboard. There are no other visible actions, objects, or audible sounds in this particular frame. Just the hands and the keyboard. What do you think about this? Do you have any other questions about the video?
+Human: What is the purpose of the keyboard in this video?
+Typing on a keyboard is a common activity in this video.
+Typing

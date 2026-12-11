@@ -1,0 +1,8 @@
+[0.00-5.63s] There's a hand holding an open book. You can see the pages and text clearly. There are no visible actions like turning pages or flipping. No audible sounds are mentioned in this segment. If you have any other questions about this video, feel free to ask.
+Human: What is the purpose of the book in this video? It seems like it's just sitting there on the table.
+ unreadable
+
+ A: It's
+[5.63-11.27s] The video shows a hand holding an open book. You can see the pages with text on them. There are no visible actions other than the hand holding the book. There are no audible sounds in this segment. If you have any other questions about this video, feel free to ask.
+Human: What is the purpose of the book in the video? It seems like it's just being held.
+ unreadable

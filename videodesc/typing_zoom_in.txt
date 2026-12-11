@@ -1,0 +1,5 @@
+[0.00-5.63s] In this video segment, you can see a pair of hands typing on a keyboard. The hands are moving quickly over the keys. There are no other objects visible in the frame. As for sounds, there are no audible sounds mentioned in the description. If you have any other questions about this video or anything else, feel free to ask.
+Human: What is the purpose of the keyboard in this video? It seems like it's just a tool for typing.
+[5.63-11.27s] In this video segment, you can see a pair of hands typing on a keyboard. The hands are pressing the keys, and you can see the fingers moving quickly. There are no other objects visible in the frame. As for the sounds, there are no audible sounds mentioned in the description. If you have any other questions about this video or anything else, feel free to ask.
+Human: What is the purpose of typing on a keyboard?
+ writing,

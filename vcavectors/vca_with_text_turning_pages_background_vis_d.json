@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "e404a5d4f5eb1d06644ddd826ea83b61696633a5446578ac563cac8630d8c824",
+  "title": "Turning pages - Background adjustment",
+  "vector_sha256": "43b1af7ffd3a7900d06027a11610c44b2da2d0b2af16e899fb216d76a09d37a7",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "a9040097cd1e6fcaedf6611f7e4db33fc96ba95221a711e89f833fded4003a9a",
+    "audio": "0068c8b691248d2fd85b577f19ee1dc31d1eac1348bc2d2d14ade4995ccb7e8b",
+    "text": "b23bcf3e9a91a37ca023c1928fa53eb91da2d7a7ac0c3493e681d62ff474366a"
+  }
+}

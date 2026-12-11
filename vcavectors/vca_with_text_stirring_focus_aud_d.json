@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "52cee090f60280aaddc7b906a8a335232acd1157144cbd063d62a474fb64e724",
+  "title": "Stirring - Focus adjustment",
+  "vector_sha256": "82a80aa503dad3d39746e07dc993a458ff65df0edcc6bf2b3f3559ff81641248",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "28d0e07ea1912a79d92104ede3ce090c28703df6f5a9c728f0c4ac01be649442",
+    "audio": "b64083445ced846df42fd76879adbc5d8717de5b6e00b30398537d8aafe88811",
+    "text": "6527577eaf0f709eedb94378911f8ec8803fca41c50cf9a334d60223a6a3b9c9"
+  }
+}

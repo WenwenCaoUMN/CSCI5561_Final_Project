@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "a1d824c435b29275f424d722209828472ad5f0780591baa06ac0211be6f402a1",
+  "title": "Typing - Different scene",
+  "vector_sha256": "300f65503c8458a308fdd3303d50a4b738babd9512fb26820e56093c140d0898",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "d6562d9b74fa098b589a0f9ce8ba0926353ced1cbd0f370fce28f5f1d492f797",
+    "audio": "73769af759adba79ab96656ff7002223a12244b94afef0e0125db821edf1a37a",
+    "text": "0dbd6fc53ed0341eb8bf7ea477ccc7c0a8f01e4f2dbd9eba457b4049cb900a5e"
+  }
+}

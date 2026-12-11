@@ -1,0 +1,3 @@
+Videos/** -text
+embs/*.pth -text
+vcavectors/*.npy -text

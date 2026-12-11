@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "304d62a3f907afd30708c9796ed504307eb67f9c23171cb592e7a3307b095053",
+  "title": "Pouring water - Different scene",
+  "vector_sha256": "afd92edf875f280b4b9fb3e7b26ecbea2de7129f85f2e7c4cfad83c83df37fac",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "a7d3918858184c738d68f953eca9b6bbdd7edaaa609aaf51cba6c19b0f5e6715",
+    "audio": "5612d423a8a87494f16f8602e1e03f3677bd8123a07f05c7a7a73c9570a3e557",
+    "text": "933cb437e6c4ad13420e180abcb80936d20578f0a8c96bbe1481035630c46907"
+  }
+}

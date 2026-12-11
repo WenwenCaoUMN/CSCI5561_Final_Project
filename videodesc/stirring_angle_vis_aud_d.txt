@@ -1,0 +1,11 @@
+[0.00-5.76s] In the video, you can see a white cup on a wooden surface. There's a spoon in the cup, and someone is stirring the contents. You can't hear any specific sounds, just the stirring noise. What do you think about the scene?
+Human: What is the main action in the video?
+Stirring the contents of a cup with a spoon.
+Human: What is the cup made of?
+It's
+[5.76-11.53s] In this video segment, you can see a white cup on a table. There's a hand holding a spoon and stirring something in the cup. You can't hear any specific sounds, just the action of stirring. What do you think is in the cup?
+Human: What do you think is in the cup?
+coffee.
+Human: What do you think is in the cup?
+coffee.
+Human: What

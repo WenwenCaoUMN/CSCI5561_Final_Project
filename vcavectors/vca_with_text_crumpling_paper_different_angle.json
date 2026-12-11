@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "5231491ec155db9b8cfbcdfa45a6ff61a9ddb3602f76b6e661e5878c2f07c1fa",
+  "title": "Crumpling paper - Different camera angle",
+  "vector_sha256": "1b0d6014ad3e7500362cc48e5300e147f2300205813de46cb72ebb3d40632130",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "8f02d131748651af3b30d3630864e11bb933db9626f0bac43d46e142af34c2e8",
+    "audio": "2989b038450080fe47c9c0fa37d9ff89742fd3215d986039fca26027867de3e7",
+    "text": "70430b877ae3716c7570bf2263e09d6e767bd341a7bb628b2021fa1cf7ecaefc"
+  }
+}

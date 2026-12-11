@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "928c55bed59121993b4d518694c1b5b773be2cfc12c6acb5ace0a62a2503cd4f",
+  "title": "Fast movement - Baseline",
+  "vector_sha256": "579a10a8fef2f51d78f521a2665c2841fd17aed8c1c908a77cae980b4ae2fb87",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "3c513f667386fbed21e5a99b2616313d3d27ae177f2f605665220615a6bffdc6",
+    "audio": "c6fed06b246549c76b4240bcde1cdf543e414ac8070062e9938108d34e19ce38",
+    "text": "d7463ff336cb0938956858e0ee5e2a53e4b82de86f3bdbc5fddc01f78a21d62a"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "421a474d6745d56772417770f6596c3113c0a45c12e1ee02922c86967f4c5d8a",
+  "title": "Crumpling paper - Zoomed in",
+  "vector_sha256": "71fcc5f6b0901c72e19bdc808ffda19d3b8277d242dda290d7e51c7c6f0f7e6e",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "0a47b8d5550dd1b0021a54982eab198a0682dabcb93d9a785d72bbe000574cc7",
+    "audio": "844988c758732370148f0761b7575e9e03a9626d7bb3095fd8e7721964dc3ea2",
+    "text": "efc1868d27996ff2f90827baa8f8e8a4cadbf169de9df519e43b2d1d9737f1a0"
+  }
+}

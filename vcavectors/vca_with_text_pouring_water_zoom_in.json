@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "d3a8b2c332199c26ee316eedaa91b17dfebb48f04afcf88bc301fe32a90a3ff8",
+  "title": "Pouring water - Zoomed in",
+  "vector_sha256": "53c18a1f65e84f142847a6a475fc168a0ad5d76d479f44cb1e7980edf94131a3",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "cb99c181b6b62aec18e16d21d8cf6bedfc7acb5257592776dbb39eea12c09ec8",
+    "audio": "69a54c99931137967a6bca9eb1ba9c6ad9f03f4616978b019d5d64dd7a6aeb2c",
+    "text": "3e4b110074e6c365d531d0fb800a1a5ced88b2e582cb9c541743c89745a409f2"
+  }
+}

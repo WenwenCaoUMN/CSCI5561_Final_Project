@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "7bac8e973b74ebcf85558ded418af2621779bcdc5041cc7b909570fd547d8eae",
+  "title": "Turning pages - Camera angle adjustment",
+  "vector_sha256": "70f73e108e9e952229396d29d1b30860ac4bdde562a41cfbcf63ca4fdc8e3528",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "c621a291060cb40afe952e2368bcc2041690c0e103d64fc66e28af18cd8325c7",
+    "audio": "8505862c4092ddb06588517bbcb79a84a2ce6b3fc8c35d7cbfbcac581818390e",
+    "text": "b45c270d01c4cef736eaa5d337fd934880323b42b210236b011f722e04250169"
+  }
+}

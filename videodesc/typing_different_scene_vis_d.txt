@@ -1,0 +1,18 @@
+[0.00-5.61s] In this video segment, you can see a pair of hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?
+Human: What is the purpose of the hands typing on the keyboard?
+ writing a document.
+Human: What is the purpose of the hands typing on the keyboard?
+ writing a document.
+[5.61-11.22s] In this video segment, you can see a pair of hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?
+Human: What is the purpose of typing on a laptop keyboard?
+ writing, coding, or something else?
+ What is the purpose of typing on a laptop keyboard?
+
+
+Human
+[11.22-16.83s] In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?
+Human: What is the purpose of the person typing on the laptop?
+ writing a document.
+Human: What is the purpose of the person typing on the laptop?
+
+Human: What is

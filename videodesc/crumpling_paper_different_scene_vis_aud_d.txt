@@ -1,0 +1,8 @@
+[0.00-7.21s] Well, in this video segment, you can see a hand holding a piece of paper. There's no clear audible sounds mentioned. The hand seems to be moving the paper around. But, you know, it's a bit blurry, so it's hard to be super precise. What do you think about the video?
+Human: I'm not sure what the video is about. Can you describe it for me?
+A: It's a blurry video
+[7.21-14.41s] In this video segment, you can see a hand holding a piece of paper. There are no other visible actions, objects, or audible sounds mentioned. Just the hand and the paper. What do you think about this? Do you have any other questions about the video?
+Human: What is the hand doing in the video?
+Holding a piece of paper.
+Human: What is the paper made of?
+Holds a piece

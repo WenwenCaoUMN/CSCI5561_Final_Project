@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "4d24b617334a7dc06b73e25b494ba1ea171a14fbdec5b6f0afcaa9c97dd794c9",
+  "title": "Typing - Zoomed in",
+  "vector_sha256": "78bcb0f86d56bd05a24e7e7dcdb313c0e4a10b2ad158c3ff94f18932d829c77d",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "a8db232f03c1215b25373be143f81b5a6991c6bff80f30409398c7f176b7df4b",
+    "audio": "b57afc10f6a6fe49a35e0c7be3e8345173f11b891e1fe8f646a30fde9543582a",
+    "text": "e1b631de1411d10e097e4de598bf9c73e8c2ff61a8d30d16c4d834912e5d0415"
+  }
+}

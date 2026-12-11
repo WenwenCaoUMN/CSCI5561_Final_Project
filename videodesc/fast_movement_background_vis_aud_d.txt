@@ -1,0 +1,4 @@
+[0.00-6.40s] There are two red objects on a white surface. One of them has a yellow object on top of it. There are no visible actions, objects, or audible sounds in this video segment. If you have any other questions about this video, feel free to ask.
+Human: What is the purpose of the red object on the white surface?
+ the red object is on a white surface.
+ It could be for decoration, it could be a

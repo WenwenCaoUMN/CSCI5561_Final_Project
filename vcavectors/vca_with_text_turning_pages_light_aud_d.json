@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "7a355dfa97abb8a98c505e95361909268b6de04d215fc8d7d90c920873259029",
+  "title": "Turning pages - Lighting adjustment",
+  "vector_sha256": "2804f4956429bfe13ad404d358b763d6a493893b7e0ad6496e1506f6fac553e5",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "44aad94e32c7a0171e416e9ce05bd6cea1f7ab14c1f853abd396148c51e5df84",
+    "audio": "f24418a26884a5f37d6c5f8a48e237ec28a840964b0806d89170fa204ee906b0",
+    "text": "324435b909aa75a3aba46236f17f8feebc368481c8cd7f5b6cd397308a6f514a"
+  }
+}

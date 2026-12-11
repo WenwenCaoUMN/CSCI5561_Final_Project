@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "7776c4fc05374f25516b6b08526559abbe3db6aa4f52127bdc2af9c8cbabe90a",
+  "title": "Typing - Added background music",
+  "vector_sha256": "bdffe77b2596dc1f8d0c6af242f8f487d669b536919a5f754c1edd90538a5c04",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "e2c6b64785aa701e4d801f3f47364c4da435056c56df2f4122d03b345be69a2c",
+    "audio": "9694d6330577734171d18e27b3768733c23b3429850b961f205409a4a8ff012a",
+    "text": "938d1d35dba7b8fbff2549a0cee5da564e746b626418fe49f4ecead5ffd792eb"
+  }
+}

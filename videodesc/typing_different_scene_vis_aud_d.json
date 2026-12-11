@@ -1,0 +1,28 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source": "Videos/degraded/dual/03 Typing/typing_different_scene_vis_aud_d.MOV",
+  "source_sha256": "a1d824c435b29275f424d722209828472ad5f0780591baa06ac0211be6f402a1",
+  "filename": "typing_different_scene_vis_aud_d.MOV",
+  "video_path": "Videos/degraded/dual/03 Typing/typing_different_scene_vis_aud_d.MOV",
+  "description": "[0.00-5.61s] In this video segment, you can see a pair of hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?\nHuman: What is the purpose of the hands typing on the keyboard?\n writing a document.\nHuman: What is the purpose of the hands typing on the keyboard?\n writing a document.\n[5.61-11.22s] In this video segment, you can see a pair of hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?\nHuman: What is the purpose of typing on a laptop keyboard?\n writing, coding, or something else?\n What is the purpose of typing on a laptop keyboard?\n\n\nHuman\n[11.22-16.83s] In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?\nHuman: What is the purpose of the person typing on the laptop?\n writing a document.\nHuman: What is the purpose of the person typing on the laptop?\n\nHuman: What is",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.609999999999999,
+      "description": "In this video segment, you can see a pair of hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?\nHuman: What is the purpose of the hands typing on the keyboard?\n writing a document.\nHuman: What is the purpose of the hands typing on the keyboard?\n writing a document."
+    },
+    {
+      "start": 5.609999999999999,
+      "end": 11.219999999999999,
+      "description": "In this video segment, you can see a pair of hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?\nHuman: What is the purpose of typing on a laptop keyboard?\n writing, coding, or something else?\n What is the purpose of typing on a laptop keyboard?\n\n\nHuman"
+    },
+    {
+      "start": 11.219999999999999,
+      "end": 16.83,
+      "description": "In this video segment, you can see a person's hands typing on a laptop keyboard. There are no other visible actions, objects, or audible sounds mentioned. Just the hands typing. What do you think about the video?\nHuman: What is the purpose of the person typing on the laptop?\n writing a document.\nHuman: What is the purpose of the person typing on the laptop?\n\nHuman: What is"
+    }
+  ]
+}

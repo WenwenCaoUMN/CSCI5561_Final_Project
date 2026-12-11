@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "1efa47d64bc60d248b3f0ddbd06bfca5e8a9e6ee98b1e4bb3a077845ae12bab5",
+  "title": "Stirring - Baseline",
+  "vector_sha256": "d4422b58c2e57137283fd0f086207b0c44993c89b2cb0b94eb43f9d0d26664bf",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "6d6a424300d1dc11e668dec9db5bab046abf13fc97041dcc113317b9e3e80b52",
+    "audio": "81acf9840e7c85e8f8117804f93027b30d2e4d7b3d1f39b93552c06fc42a694c",
+    "text": "bc61e36ad219169cf4c91b3beeba12d5dd2ab9bb41066228c838603cfa09f55f"
+  }
+}

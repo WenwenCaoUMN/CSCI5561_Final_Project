@@ -15,7 +15,16 @@ This replaces the former 1408-D CLIP/CLAP/MiniLM and 164224-D Video-LLaMA repres
 
 ## Generate all 144 videos in Colab L4
 
-The GitHub repository contains source code, the notebook, launchers, and run reports. Original videos, generated embeddings, model weights, local environments, and upload/result ZIPs remain local and are excluded from Git. Place the dataset in `Videos/` before building the Colab packages.
+The GitHub repository contains source code, the notebook, launchers, configuration, run reports, the prepared 144-video dataset, generated embeddings, and descriptions. Videos and feature files are stored directly in Git as binary files. Model weights, local environments, caches, and duplicate upload/result ZIPs are excluded.
+
+Clone the repository to retrieve the video library and precomputed features:
+
+```powershell
+git clone https://github.com/WenwenCaoUMN/CSCI5561_Final_Project.git
+cd CSCI5561_Final_Project
+```
+
+The included `embs/`, `videodesc/`, `vcavectors/`, and provenance JSON files enable existing-video search without regenerating the dataset features. Keyword text search does not load a model. New video extraction and experimental semantic text queries still require the appropriate Omni runtime and model download.
 
 1. Build the current upload packages locally:
 

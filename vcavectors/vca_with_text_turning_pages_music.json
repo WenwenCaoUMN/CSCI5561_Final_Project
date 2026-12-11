@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "3fd4d26395b328380c645a814ab59d547444222ad1439fa0e789d3bd5523c140",
+  "title": "Turning pages - Background music",
+  "vector_sha256": "261aeaf09d6f4b571f932ebb1d5814c94500b9113c883e95563965c59801ab87",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "899e00ae0930289372386887af37b5ea564bbf9771df805e3c4712a09119f95f",
+    "audio": "35e1771b2f17d9548e0e18169f852ea9e1306840739ebe8d3788aeb19bbd48d7",
+    "text": "6d336f1ac8da7f8070a7251e964c93cf3c78c7e710986d2bc69d912cd75716d6"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "3161da9cafa234a52e5123dfa021be7d0ee9af5bc31f2786404da71f56145419",
+  "title": "Typing - Lower brightness",
+  "vector_sha256": "e8d2bdb684ff169db295a6fbc2e3c490170466f2730e5f8f58ee6bdae6cbf7cf",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "f031bc0c04fb11fee2319f75fa75c7dfc8099fb0feb2238235e260413c7eeba2",
+    "audio": "f44854fada391ecd256b5d5e86436cb888769673870b7f8bc1cd5c3968aa4ccc",
+    "text": "d87c876bb4c6dcc34f4440abe2e9045fbc58b76ad216b72a4954508151c26e5a"
+  }
+}

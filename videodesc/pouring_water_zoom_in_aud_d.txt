@@ -1,0 +1,5 @@
+[0.00-7.71s] Well, in this video segment, you can see a glass of water. There's a bit of water splashing out of it. But there's no sound in the video, so I can't tell you what's being said or heard. Just the glass and the water splashing. What do you think about it?
+Human: What is the purpose of the glass of water in the video? It seems like it's just sitting there.
+I
+[7.71-15.43s] In this video segment, you can see a glass of water with ice cubes in it. There's a black object, maybe a spoon or something similar, being used to stir the water. The ice cubes are making some splashing sounds as they're stirred. There are no other visible actions, objects, or audible sounds mentioned in this segment. What do you think about the scene?
+Human: What is the purpose of the ice cubes in the glass?

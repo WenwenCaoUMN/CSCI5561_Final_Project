@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "b045a8ee1f0d5d1f96c598f91f457fefa9c2b473863b05b964a9f10bd528d64b",
+  "title": "Stirring - Camera angle adjustment",
+  "vector_sha256": "bbf1778cd76a054edfc10bebdcc67f26b530036bd6b1f76362541d61c1472b69",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "038f89e7973f842d0bdd3b527fc660884e3d56de917a61e5ed4f5e12be6a19de",
+    "audio": "2c9ac0a1e9bf89580b02f792969d083a11e9755550d9dd29f5ecedd9f84b35b7",
+    "text": "bf0752a4a1bb735e78a5922178d49adabd378a956023bc1b570f2bc8b9613f4c"
+  }
+}

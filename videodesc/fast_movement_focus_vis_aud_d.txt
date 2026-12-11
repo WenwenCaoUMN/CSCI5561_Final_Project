@@ -1,0 +1,3 @@
+[0.00-6.83s] Well, in this video segment, you can see a table. There's a black object on the table, and it looks like there's a brush on the table too. But there's no sound in this segment. So, that's all we can see and hear. What do you think about it? Do you want to know more about this video?
+Human: What is the difference between a black object and a brush on the table?
+The

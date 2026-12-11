@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "6916bc7edc1b726427c1b18b06853248740b5b6783d056153aa74cf97a5fd352",
+  "title": "Fast movement - Camera angle adjustment",
+  "vector_sha256": "958ef1720471553b7157efd328015e8ace81db42662f2ac346949e0645e736aa",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "d2f9d100094fd19babfa306eb0730217ae00a50a8f2b9c82ab2467ec46eff115",
+    "audio": "2d63b11e2b07e1b84bfe67d13bc2915d15c45c6aeaf34ccf5163ca89a2c35599",
+    "text": "18df8160da6d2666bca4fb35dda84f602ccf1a43fb9ca921dd8157e66eae9a5c"
+  }
+}

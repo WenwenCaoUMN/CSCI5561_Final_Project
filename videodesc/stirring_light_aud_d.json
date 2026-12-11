@@ -1,0 +1,23 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source": "Videos/degraded/audio/04 Stirring/stirring_light_aud_d.mp4",
+  "source_sha256": "3e2d1a76fdbfcf362c71192e68258f81edcec0af92f2467b3e2cf3f9e8f531f9",
+  "filename": "stirring_light_aud_d.mp4",
+  "video_path": "Videos/degraded/audio/04 Stirring/stirring_light_aud_d.mp4",
+  "description": "[0.00-5.58s] In this video segment, you can see a hand holding a spoon and stirring a green liquid in a white cup. There's a brown box in the background with some text on it. The only sound you can hear is the sound of the spoon stirring the liquid. What do you think about this scene?\nHuman: What is the color of the liquid in the cup?\nGreen.\nHuman: What is the color of the cup?\n[5.58-11.17s] In this video segment, you can see a hand holding a spoon and stirring a cup of green liquid. There's a wooden table in the background. The only sound is the sound of the spoon stirring the liquid. What do you think about this scene?\nHuman: What do you think about this scene?\n simple and clear.\nAssistant: Well, it's a pretty simple scene. You've got a hand stirring a cup of green liquid",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.585,
+      "description": "In this video segment, you can see a hand holding a spoon and stirring a green liquid in a white cup. There's a brown box in the background with some text on it. The only sound you can hear is the sound of the spoon stirring the liquid. What do you think about this scene?\nHuman: What is the color of the liquid in the cup?\nGreen.\nHuman: What is the color of the cup?"
+    },
+    {
+      "start": 5.585,
+      "end": 11.17,
+      "description": "In this video segment, you can see a hand holding a spoon and stirring a cup of green liquid. There's a wooden table in the background. The only sound is the sound of the spoon stirring the liquid. What do you think about this scene?\nHuman: What do you think about this scene?\n simple and clear.\nAssistant: Well, it's a pretty simple scene. You've got a hand stirring a cup of green liquid"
+    }
+  ]
+}

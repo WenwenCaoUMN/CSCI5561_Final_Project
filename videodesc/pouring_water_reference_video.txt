@@ -1,0 +1,11 @@
+[0.00-6.75s] In this video segment, you can see a kettle pouring water into a glass. There are no audible sounds mentioned in the description. The main objects are the kettle and the glass. What do you think about this scene?
+Human: What is the main action in this video?
+
+
+Human: What is the main action in this video?
+
+ kettle pouring water into a glass.
+Human:
+[6.75-13.50s] In this video segment, you can see a person pouring a liquid from a kettle into a glass. The glass is on a flat surface. There are no audible sounds mentioned in this segment. The main action is the pouring of the liquid. What do you think about this kind of video?
+Human: What is the purpose of the glass in this video? It seems like it's just sitting there.
+the glass is on a flat surface.

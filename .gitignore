@@ -1,10 +1,6 @@
 .venv/
-Videos/
 __pycache__/
 .model_cache/
-embs/
-videodesc/
-vcavectors/
 .search_cache/
 qwen_colab/
 .DS_Store

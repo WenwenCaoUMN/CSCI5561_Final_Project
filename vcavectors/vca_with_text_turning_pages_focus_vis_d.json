@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "78862bc9c2632615b7314dcd025d02a6e23a0b02c45886064c53641752b2c1ad",
+  "title": "Turning pages - Focus adjustment",
+  "vector_sha256": "ad222881a2ea89176e48eae2c2c5441b0372798013a12531a2a6a414a7325401",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "7b0d49b7f45ce4455d0fbff77056a12c3da7cebc57c65c97aa755001a76380b5",
+    "audio": "a1d5d7c70dadc38df3b1a36f5d643c6a25fd1ee1c8dd5bd5d2826c7dbc472567",
+    "text": "d70a1b75f9f3669a2cabdd32e35ef55346551e79e14522330b1d56167e9f3229"
+  }
+}

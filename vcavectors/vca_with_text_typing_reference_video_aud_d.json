@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "b11cde4abe3a4f6516d6dc56b3f3c3a69a3eec186f4e52c5eb7989807af28322",
+  "title": "Typing - Reference video",
+  "vector_sha256": "b43073c6feb936b7ccd739d97dcd6ce5286635f16bd6bc27e6984d9b7c616884",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "baa11e537acef9f66186cb237ea0a67a13b90c1017b15aca344066e05dee59bc",
+    "audio": "8398e6ae32d28b73893dbd22c19fed401544f3226188534de2ed9b25a57bc4b0",
+    "text": "235405b2f2740866402654b08500c29efecf806a3ff8c280c3d9111dc3edbb08"
+  }
+}

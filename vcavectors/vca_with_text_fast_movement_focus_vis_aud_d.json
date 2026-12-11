@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "1bb0cfff4f48f5c24d96fa6a26ad83b978c575ca74edfd89f498adac7df052ee",
+  "title": "Fast movement - Focus adjustment",
+  "vector_sha256": "898eaeeda395dfaee1054be74d9ba3a3ba9d2d12dbde4a54b81d22d79161a51a",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "2ad8bfb74c47228110a9f564322b1946fe52fe5f4aab571e3e8bfe1aaccd8162",
+    "audio": "9aecfbc1112b7f3bbe2621780b3414934178b32d52919561c5e7225bc6194402",
+    "text": "d88eee05977557a8a227bed82458dea85b67cba2b5191d8469259226f81f40a2"
+  }
+}

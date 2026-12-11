@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "f1df93a193ac2a88d6b50c5215c31f0233ee41122e430d184189bfa068493c84",
+  "title": "Crumpling paper - Different scene",
+  "vector_sha256": "f518b719e938d1b63ab7c1dc05bf89e64ea68666e1401a6e4cbcc55a5b470c18",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "744aac38f4d881b4878da536236b0206ec9537c304cc10cbe91f664f32ea070d",
+    "audio": "39464650b5f66aa35e164dd44d456ebc5fda420588288857526c08b6ef8ec68f",
+    "text": "ced3ffb11d522d40762a0e4cb49589784d9cfe1cad69e5931b5ead2a3d44baaa"
+  }
+}

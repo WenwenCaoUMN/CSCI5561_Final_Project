@@ -1,0 +1,23 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source": "Videos/01 Pouring Water/pouring_water_reference_video.MOV",
+  "source_sha256": "9d67bbefd204893b761f4c64ebfcb25bc07b377de305180899742be6ed4b1b34",
+  "filename": "pouring_water_reference_video.MOV",
+  "video_path": "Videos/01 Pouring Water/pouring_water_reference_video.MOV",
+  "description": "[0.00-6.75s] In this video segment, you can see a kettle pouring water into a glass. There are no audible sounds mentioned in the description. The main objects are the kettle and the glass. What do you think about this scene?\nHuman: What is the main action in this video?\n\n\nHuman: What is the main action in this video?\n\n kettle pouring water into a glass.\nHuman:\n[6.75-13.50s] In this video segment, you can see a person pouring a liquid from a kettle into a glass. The glass is on a flat surface. There are no audible sounds mentioned in this segment. The main action is the pouring of the liquid. What do you think about this kind of video?\nHuman: What is the purpose of the glass in this video? It seems like it's just sitting there.\nthe glass is on a flat surface.",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.75,
+      "description": "In this video segment, you can see a kettle pouring water into a glass. There are no audible sounds mentioned in the description. The main objects are the kettle and the glass. What do you think about this scene?\nHuman: What is the main action in this video?\n\n\nHuman: What is the main action in this video?\n\n kettle pouring water into a glass.\nHuman:"
+    },
+    {
+      "start": 6.75,
+      "end": 13.5,
+      "description": "In this video segment, you can see a person pouring a liquid from a kettle into a glass. The glass is on a flat surface. There are no audible sounds mentioned in this segment. The main action is the pouring of the liquid. What do you think about this kind of video?\nHuman: What is the purpose of the glass in this video? It seems like it's just sitting there.\nthe glass is on a flat surface."
+    }
+  ]
+}

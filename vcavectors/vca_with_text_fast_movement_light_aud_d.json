@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "8bdec4ebf95c7f4d1b34eac10177e93ea9e856f254cb2959744f4b3239b1304c",
+  "title": "Fast movement - Lighting adjustment",
+  "vector_sha256": "37277b6008242f9f2951c303956bacb5d32f4d4d7d5e43c768f36aeca5c60bb8",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "4a21ecf77e6920b2804aa50c7fdaae054dc35c889bbc373a4a7e14bdab9dc9d0",
+    "audio": "049efe629d322216d85d7a02221ad19f6d9564ba2ba11733dc565b85e21c139f",
+    "text": "18c47162d499c49e373e9c10cd2d55ddc340a65c052475939a795a8dcfe15673"
+  }
+}

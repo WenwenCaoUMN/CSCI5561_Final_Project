@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "6b4753f9076d3a96524a95b5fe91dbe9571b63bd88e9274b61b1df2bd2bba7ff",
+  "title": "Pouring water - Lower brightness",
+  "vector_sha256": "54e8b7c6310267126e85f767c927f7e84e2d653f5795bf76a5d21813b7e3ffe0",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "89befa1e18c256d9d9e48ba12545da75236b8eca94ed23d85df88dc549ed736a",
+    "audio": "7db0f3a77724342f16eb08af7393afd42c301caaf8763b245d931c0eb650e57c",
+    "text": "8bb31a9e295f62313faeecd8544f9997193440b9d93cb26ee34cdc217e33844c"
+  }
+}

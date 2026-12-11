@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "e15018db2c7dba4ede63c4d8c875d20a1582c1e9eb40581b36743dab530acb0f",
+  "title": "Crumpling paper - Reference video",
+  "vector_sha256": "9536921a69dfbffbf151dd5523379296e83225520592ef3c203d2d182f226ce9",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "0ef57a353c304570ee6f30d0f477d888829cc0f8dac04367cc8c8a4236bba28b",
+    "audio": "51064f7bae08e6c5f47b51b670a8dfe5a46c60fe8f418a58b784c935d2824a7f",
+    "text": "497452bfe616f53bb6de22a739740fbfc2fc097cdf3c8cb774d25ee86fabefe3"
+  }
+}

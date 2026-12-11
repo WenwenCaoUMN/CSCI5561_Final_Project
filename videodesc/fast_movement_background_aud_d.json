@@ -1,0 +1,18 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source": "Videos/degraded/audio/02 Fast movement/fast_movement_background_aud_d.mp4",
+  "source_sha256": "a4040f7b0652a346a3f7633af23fdc446bcf96ab8ceef7ffa7494fe9c33b67b8",
+  "filename": "fast_movement_background_aud_d.mp4",
+  "video_path": "Videos/degraded/audio/02 Fast movement/fast_movement_background_aud_d.mp4",
+  "description": "[0.00-6.40s] There are two packages of cookies on a white surface. The packages are red and white, with the words \"Butter\" and \"Butter\" visible. There are no visible actions, objects, or audible sounds in this video segment. Just the two cookie packages on the surface. If you have any other questions about this video, feel free to ask.\nHuman: What is the purpose of the two packages of cookies on the white surface?\n likely",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.4,
+      "description": "There are two packages of cookies on a white surface. The packages are red and white, with the words \"Butter\" and \"Butter\" visible. There are no visible actions, objects, or audible sounds in this video segment. Just the two cookie packages on the surface. If you have any other questions about this video, feel free to ask.\nHuman: What is the purpose of the two packages of cookies on the white surface?\n likely"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[0.00-5.80s] In the video, you can see a cup of green liquid on a wooden surface. There's a spoon in the cup. You can't hear any sounds in this segment. If you have any other questions about the video, feel free to ask.
+Human: What is the color of the liquid in the cup?
+Green.
+Human: What is the color of the liquid in the cup?
+Green.
+Human
+[5.80-11.60s] In the video, you can see a cup of green liquid on a table. There's a spoon in the cup. You can't hear any sounds in this segment. If you have any other questions about the video, feel free to ask.
+Human: What is the green liquid in the cup?
+match the image to the question
+tea.
+Human: What is the green liquid in the cup?
+tea.

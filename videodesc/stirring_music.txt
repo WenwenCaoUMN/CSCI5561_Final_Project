@@ -1,0 +1,9 @@
+[0.00-6.26s] In the video, you can see a hand holding a spoon and stirring a green liquid in a white cup. There's a wooden table in the background. The only sound is the sound of the spoon stirring the liquid. What do you think about the video?
+Human: What do you think about the video?
+ simple and easy to understand.
+Assistant: I think it's a pretty straightforward video. It shows someone stirring a green liquid in
+[6.26-12.53s] In the video, you can see a hand holding a spoon and stirring a green liquid in a white cup. There's a wooden table in the background. The only sound is the sound of the spoon stirring the liquid. What do you think about this scene?
+Human: What is the green liquid in the cup?
+matcha tea.
+Human: What is the spoon doing?
+stirring the green liquid.

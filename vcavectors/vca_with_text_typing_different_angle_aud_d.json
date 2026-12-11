@@ -1,0 +1,21 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_sha256": "f527e31e86c3b5d23637b5b7ed1c0349ec62db6487c52fefaeac0a6cbab8a3fc",
+  "title": "Typing - Different camera angle",
+  "vector_sha256": "5b8154309c340299d92a4d683fb9fd83daff998650cb923a227df2491f9b37b1",
+  "dimensions": 6144,
+  "block_order": [
+    "video",
+    "audio",
+    "text"
+  ],
+  "text_weight": 1.0,
+  "components": {
+    "video": "fa3e2da01de2b3047764b1391f333ef764ad824dda6bff4fe02b5485699cd222",
+    "audio": "24baf5c66900a88664433930349653ed250e2dc02b17734fdfb5427733b9f998",
+    "text": "7be360cb8b1b0ac6855767b4ad63708820ae080e1d18f7120dc8bada357c5f67"
+  }
+}

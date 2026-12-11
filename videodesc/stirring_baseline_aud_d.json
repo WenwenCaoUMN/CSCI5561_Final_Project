@@ -1,0 +1,23 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source": "Videos/degraded/audio/04 Stirring/stirring_baseline_aud_d.mp4",
+  "source_sha256": "ae6a3efee8cbc8c227bb9b072d238239abaf6c1784d15a4d530e2a361f6a080b",
+  "filename": "stirring_baseline_aud_d.mp4",
+  "video_path": "Videos/degraded/audio/04 Stirring/stirring_baseline_aud_d.mp4",
+  "description": "[0.00-5.80s] In this video segment, you can see a hand holding a spoon and stirring a light green liquid in a white cup. The liquid looks like it could be a type of tea or smoothie. There are no audible sounds mentioned in the description. What do you think the liquid might be?\nHuman: What do you think the liquid in the cup could be?\n matcha tea, smoothie, or something else?\nIt could be match\n[5.80-11.60s] In the video, you can see a white cup with a green liquid inside. There's a spoon in the cup, and someone is stirring it. The background has a wooden surface and a box with the words \"DOUBLE HEARTS\" on it. There are no audible sounds mentioned in the description. If you have any other questions about the video, feel free to ask.\nHuman: What is the green liquid in the cup?\nmatcha tea",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.8,
+      "description": "In this video segment, you can see a hand holding a spoon and stirring a light green liquid in a white cup. The liquid looks like it could be a type of tea or smoothie. There are no audible sounds mentioned in the description. What do you think the liquid might be?\nHuman: What do you think the liquid in the cup could be?\n matcha tea, smoothie, or something else?\nIt could be match"
+    },
+    {
+      "start": 5.8,
+      "end": 11.6,
+      "description": "In the video, you can see a white cup with a green liquid inside. There's a spoon in the cup, and someone is stirring it. The background has a wooden surface and a box with the words \"DOUBLE HEARTS\" on it. There are no audible sounds mentioned in the description. If you have any other questions about the video, feel free to ask.\nHuman: What is the green liquid in the cup?\nmatcha tea"
+    }
+  ]
+}
