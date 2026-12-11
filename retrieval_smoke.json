@@ -1,0 +1,26 @@
+{
+  "query": "Videos/01 Pouring Water/pouring_water_add_bgm.MOV",
+  "quality_evaluated": false,
+  "results": [
+    {
+      "video": "Videos/degraded/audio/01 Pouring Water/pouring_water_add_bgm_aud_d.MOV",
+      "score": 0.9936379194259644
+    },
+    {
+      "video": "Videos/degraded/visual/01 Pouring Water/pouring_water_add_bgm_vis_d.MOV",
+      "score": 0.9780548810958862
+    },
+    {
+      "video": "Videos/degraded/dual/01 Pouring Water/pouring_water_add_bgm_vis_aud_d.MOV",
+      "score": 0.9675936698913574
+    },
+    {
+      "video": "Videos/degraded/audio/01 Pouring Water/pouring_water_lower_brightness_aud_d.MOV",
+      "score": 0.9448291063308716
+    },
+    {
+      "video": "Videos/01 Pouring Water/pouring_water_lower_brightness.MOV",
+      "score": 0.943850040435791
+    }
+  ]
+}

@@ -1,24 +1,142 @@
-# Video Content Analysis
+# Video Content Analysis - Qwen2.5-Omni-3B
 
-This repository contains the video content analysis pipeline from our CHI ’26 paper:
+The active workflow uses **Qwen/Qwen2.5-Omni-3B** for video embeddings, audio embeddings, audiovisual descriptions, and title + description text embeddings. Titles come from `video_titles.json`; degraded variants inherit original titles.
 
-**Counting How the Seconds Count: Understanding Algorithm–User Interplay in TikTok via ML-driven Analysis of Video Content** — **[Paper](https://maleehamasood.github.io/content/papers/chi-226-arxiv.pdf)** | **[Slides](https://maleehamasood.github.io/content/CHI26-TikTokTalk.pdf)** | **[Talk](https://drive.google.com/file/d/1BCLF060gFvyIetVgKeds6Rendz6tmAUI/view)**
+| Feature | Extraction | Dimensions |
+|---|---|---:|
+| Video | Native Omni visual encoder projected-token means, weighted by segment duration | 2048 |
+| Audio | Native Omni audio encoder projected-token means, weighted by valid audio samples | 2048 |
+| Title + description | Omni text decoder final hidden states, mean across all input tokens | 2048 |
+| Composite | Separately L2-normalized blocks, video/audio/text order | 6144 |
 
-## Overview
+These are pooled internal representations, **not a contrastively trained retrieval model**. Retrieval quality must be evaluated on the dataset. Concatenation does not imply that the three blocks are interchangeable in a trained shared retrieval space.
 
-```text
-TikTok Videos
-      ↓
-Extract Video + Audio Embeddings
-      ↓
-Generate VCA Vectors
-      ↓
-Downstream Analysis
+This replaces the former 1408-D CLIP/CLAP/MiniLM and 164224-D Video-LLaMA representations. Regenerate every feature; do not mix old and new outputs. The active workflow does not load CLIP, CLAP, MiniLM, BLIP, or Video-LLaMA.
+
+## Generate all 144 videos in Colab L4
+
+The GitHub repository contains source code, the notebook, launchers, and run reports. Original videos, generated embeddings, model weights, local environments, and upload/result ZIPs remain local and are excluded from Git. Place the dataset in `Videos/` before building the Colab packages.
+
+1. Build the current upload packages locally:
+
+   ```powershell
+   .\.venv\Scripts\python.exe prepare_colab_bundle.py
+   ```
+
+2. Upload **`qwen_colab/project_code.zip`** and **`qwen_colab/Videos.zip`** to **My Drive/CSCI5561_Omni3B_Run/**.
+3. Open **`Run_All_Vectors_Colab.ipynb`**, choose an NVIDIA L4 runtime, and run cells in order.
+4. First run one complete video and inspect the recorded peak GPU memory. Then run the full 144-video cell; completed videos are reused.
+5. Download **`qwen25omni3b_results.zip`** from Drive and extract it into the project root. Preserve old outputs elsewhere before extraction.
+
+The notebook checks the bundle pipeline ID and packaged source hashes. Results persist under `results_qwen25omni3b/` in Drive. Export includes embeddings, descriptions, composites, model/config provenance, validation, memory usage, and a retrieval loading/ranking smoke report. Model weights and media caches are excluded.
+
+The default L4 profile is **BF16 + SDPA**, processing one segment at a time. Every video is divided into contiguous balanced segments of **at most 8 seconds**, with **four chronological frames per segment, letterboxed to 224x224**, and its **16 kHz mono primary audio track**. All segments, including the end of long videos, are processed. Only the **Thinker** is loaded: audio input remains enabled, while Talker and speech output are not constructed. FlashAttention compilation is not required.
+
+Titles are withheld from audiovisual caption generation. Omni describes visible actions/objects and audible sounds for each segment. Timestamped descriptions are joined chronologically. The complete title + description is encoded in chunks of at most 512 tokens; later text is not silently truncated.
+
+If the smoke run encounters OOM, select a **new output directory**, reduce `CHUNK_SECONDS` to 4 and/or `FRAMES_PER_CHUNK` to 2, and repeat the smoke run. Model commit and feature settings are pinned after the first model load; incompatible settings cannot share an output directory.
+
+**Full pretrained-model GPU inference has not been run in this CPU-only checkout.** The notebook is prepared for Colab execution; preflight thresholds are not measured memory or throughput guarantees. Local tests use fixture vectors and a tiny randomly initialized Omni model, without downloading pretrained weights.
+
+Official references: [Qwen2.5-Omni-3B model and memory guidance](https://huggingface.co/Qwen/Qwen2.5-Omni-3B), [Transformers model implementation](https://github.com/huggingface/transformers/tree/v4.57.6/src/transformers/models/qwen2_5_omni).
+
+## Active files
+
+| File | Purpose |
+|---|---|
+| `generate_all_vectors.py` / `omni_pipeline.py` | Batch/single-video generation, resume, fuse, validate |
+| `omni_features.py` | Native audio/video features, audiovisual captions, text hidden states |
+| `feature_schema.py` | Shared dimensions, extraction settings, IDs, provenance validation |
+| `video2embeddings.py` | Resolve one library/uploaded video and run the same pipeline |
+| `make_vca_vector.py` | Fuse validated components without model inference |
+| `text_embeddings.py` | Query text encoding and refresh title/description embeddings |
+| `prepare_colab_bundle.py` | Rebuild upload ZIPs and their manifests |
+| `Run_All_Vectors_Colab.ipynb` | L4 preflight, installation, smoke/full runs, validation, export |
+
+Run `prepare_colab_bundle.py` to refresh all three delivery files in `qwen_colab/`, including the notebook. The root notebook is the editable source; the copy in `qwen_colab/` is the generated delivery copy.
+
+## Standalone generation
+
+Use a Python environment with a matching CUDA PyTorch/torchvision pair. Requirements deliberately preserve those environment-provided packages:
+
+```powershell
+python -m pip install -r requirements-qwen-l4.txt
+python video2embeddings.py --videoname "02 Fast movement/fast_movement_baseline.mp4" --device cuda
+python generate_all_vectors.py --scope all --device cuda
 ```
 
-This pipeline uses **[Video-LLaMA](https://github.com/DAMO-NLP-SG/Video-LLaMA)** to extract multimodal video and audio embeddings from TikTok videos.
+Process an uploaded query in its own output directory:
+
+```powershell
+python video2embeddings.py --video-path "C:\Videos\query.mp4" --title "Query video" --output-root .search_cache\queries\query --device cuda
+```
+
+The CLI reuses saved output settings by default. Explicitly changing settings or CPU/GPU precision requires a new output directory. CPU requires explicit `--device cpu` and is slow. Media decoding, missing primary audio, and inference failures stop processing; no synthetic embeddings replace failed outputs.
+
+## Output format and freshness
+
+```text
+embs/video_<stem>.pth                 # normalized 2048-D native visual feature + provenance
+embs/audio_<stem>.pth                 # normalized 2048-D native audio feature + provenance
+embs/text_<stem>.pth                  # normalized 2048-D text feature + search metadata
+videodesc/<stem>.txt                  # timestamped audiovisual descriptions
+videodesc/<stem>.json                 # description provenance and segment text
+vcavectors/vca_with_text_<stem>.npy    # 6144-D video/audio/text concatenation
+vcavectors/vca_with_text_<stem>.json   # source/model/config/vector/component hashes
+pipeline_config.json                 # pinned model commit and feature definition
+```
+
+Text payloads include `filename`, `video_path`, title, description, combined text, source SHA-256, model revision, pipeline ID, and feature signature. Both text and video search consume this same format. Library video paths are project-relative for Colab-to-local portability.
+
+Caches check source content, model revision, extraction settings, title, and description. Composite sidecars hash the exact vector and component files. Search rejects legacy, stale, or mixed feature definitions. Changing a title refreshes text and composite features while reusing audiovisual features and captions.
+
+Rebuild a composite without inference:
+
+```powershell
+python make_vca_vector.py --videoname pouring_water_reference_video --overwrite
+```
+
+The optional `--without-text` baseline is 4096-D (`--keep-2d`: 2x2048). `--text-weight` supports ablations. Keep ablation outputs in separate directories; video search accepts only the equal-weight 6144-D representation.
+
+Refresh text after editing titles, using the pinned model and validated Omni captions:
+
+```powershell
+python text_embeddings.py --all --device cuda
+python generate_all_vectors.py --stage fuse
+python generate_all_vectors.py --stage validate
+```
+
+## Search
+
+Install UI dependencies in addition to the model runtime dependencies:
+
+```powershell
+python -m pip install -r requirements-ui.txt
+```
+
+- **Video search:** `Start_Video_Search.cmd` or `python video_search_window.py --open-browser`; open http://127.0.0.1:7861. Library/uploaded MP4/MOV queries use the 6144-D composite. Choose originals or all videos; the query itself is excluded.
+- **Text search:** `Start_Search.cmd` or `python search_window.py --open-browser`; open http://127.0.0.1:7860. The default **Keyword match** mode requires all query words to appear in the title or description, gives title matches higher priority, and returns no results when nothing matches. It does not load a model. The explicitly selected **Semantic (experimental)** mode uses Omni's same 2048-D text pooling and pinned checkpoint; current raw Omni features can produce unreliable rankings. Missing description features use a labeled, memory-only title fallback in semantic mode.
+- **CLI:** `python search_videos.py --query "pouring water" --top-k 5`. `--mode keyword` does not load a model.
+
+Text semantic queries load only the original Omni text decoder and tokenizer in BF16, using the same checkpoint and pooling as the indexed text features. Audio/video encoders and their processors are not loaded for text queries. First-load time, host memory use, and CPU latency remain substantially greater than MiniLM. Install `requirements-ui.txt` in addition to PyTorch/Transformers to include Accelerate. Existing video vectors can be ranked without loading the model. New uploaded video extraction requires CUDA/BF16. The UI checks its interpreter before advertising extraction availability; use `--model-python` for a separate CUDA environment. Uploaded queries inherit the library's pinned configuration.
+
+MOV previews and posters are cached for browser playback; original media are preserved.
+
+## Verification and interpretation
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+Tests need PyTorch/Transformers, Flask, and media dependencies, but do not download pretrained weights. A tiny random Omni exercises actual native encoder interfaces. Fixture vectors are confined to tests.
+
+Titles containing experimental conditions are human metadata, not evidence of model detection. Descriptions can omit or misstate details. The notebook's retrieval smoke check proves loading/ranking, not task accuracy. Evaluate original-versus-degraded retrieval and modality ablations before drawing conclusions.
+
+The imported 144-video text index has mean pairwise cosine similarity approximately 0.957, and its descriptions contain generated dialogue continuations. Raw decoder pooling is not a trained text retrieval space. Keyword mode provides literal matching; exposing it does not repair the experimental semantic embeddings or change existing video vectors.
 
 ## Prepare the modality degradation dataset
+
+This preprocessing utility uses the separate data/original and data/degraded layouts described below. The Omni generation/search workflow consumes the prepared Videos/ library with unique video stems and matching entries in video_titles.json; arrange preprocessing outputs accordingly before indexing.
 
 `degrade_modalities.py` runs on the CPU and uses Python 3.11, NumPy, FFmpeg,
 and FFprobe. Activate the project Conda environment if it already exists.
@@ -85,185 +203,9 @@ Decord compatibility build returned different frames at some sparse seeks
 for 12 audio-only MOV clips. Sequential FFmpeg decoding produced identical
 frames for each original and audio-only pair.
 
-## Extract Video + Audio Embeddings
-
-### Setup
-
-Clone Video-LLaMA and create output directories:
-
-```bash
-git clone https://github.com/DAMO-NLP-SG/Video-LLaMA.git
-cd Video-LLaMA
-
-mkdir -p embs
-mkdir -p videodesc
-mkdir -p vcavectors
-```
-
-### Install Conda
-
-```bash
-MINICONDA3=Miniconda3-py37_4.9.2-Linux-x86_64.sh
-
-wget -nc https://repo.continuum.io/miniconda/$MINICONDA3 -P ~/Downloads
-chmod +x ~/Downloads/$MINICONDA3
-~/Downloads/$MINICONDA3 -bf
-
-source ~/miniconda3/bin/activate base
-```
-
-### Install Dependencies
-
-```bash
-sudo apt update
-sudo apt install ffmpeg
-sudo apt install ubuntu-drivers-common
-sudo apt install nvidia-cuda-toolkit
-sudo apt install git-lfs
-```
-
-Create and activate the Video-LLaMA environment:
-
-```bash
-conda env create -f environment.yml
-conda activate videollama
-```
-
-Install PyTorch:
-
-```bash
-conda install pytorch pytorch-cuda=12.1 -c pytorch -c nvidia
-```
-
-If needed, install the CUDA 11.8 PyTorch wheels explicitly:
-
-```bash
-pip install --no-cache-dir torch==2.1.2 torchvision==0.16.2 torchaudio==2.1.2 \
-  --index-url https://download.pytorch.org/whl/cu118
-```
-
-### Download Video-LLaMA Checkpoints
-
-```bash
-git clone https://huggingface.co/DAMO-NLP-SG/Video-LLaMA-2-7B-Finetuned
-```
-
-### Required Code Fixes
-
-Depending on your environment, you may need to patch `pytorchvideo`:
-
-```bash
-vim /home/maleeha2/miniconda3/envs/videollama/lib/python3.9/site-packages/pytorchvideo/transforms/augmentations.py
-```
-
-Remove `_tensor` from the imports.
-
-### Replace Required Files
-
-After cloning Video-LLaMA, replace the following files in the Video-LLaMA repository with the versions provided in this repository:
-
-```text
-eval_configs/video_llama_eval_withaudio.yaml
-video_llama/conversation/conversation_video.py
-```
-
-Then copy the embedding extraction script into the root of the Video-LLaMA repository:
-
-```bash
-cp video2embeddings.py /path/to/Video-LLaMA/
-```
-
-After this step, `video2embeddings.py` should be located at:
-
-```text
-Video-LLaMA/video2embeddings.py
-```
-
-<!-- ## TikTok Videos
-
-TikTok videos can be downloaded using the following URL format:
-
-```text
-https://www.tiktok.com/share/video/{video_id}
-```
-
-Replace `{video_id}` with the TikTok video ID.
-
-Example:
-
-```text
-https://www.tiktok.com/share/video/7313716511095442693
-``` -->
-
-### Run Embedding Extraction
-
-Run the embedding extraction script with a TikTok video ID:
-
-```bash
-python video2embeddings.py \
-  --cfg-path eval_configs/video_llama_eval_withaudio.yaml \
-  --model_type llama_v2 \
-  --gpu-id 0 \
-  --videoname {video_id}
-```
-Replace `{video_id}` with a 19-digit TikTok video ID.
-
-Example:
-
-```bash
-python video2embeddings.py \
-  --cfg-path eval_configs/video_llama_eval_withaudio.yaml \
-  --model_type llama_v2 \
-  --gpu-id 0 \
-  --videoname 7636001733549870369
-```
-
-The generated embeddings are saved under:
-
-```text
-embs/
-```
-
-Video-LLaMA's response to "What is happening in the video?" is saved under:
-
-```text
-videodesc/
-```
-
-### Embedding Dimensions
-
-For each TikTok video, the pipeline extracts both video and audio embeddings.
-
-```text
-Video embedding shape: torch.Size([1, 32, 4096])
-Audio embedding shape: torch.Size([1, 8, 4096])
-```
-
-## Generate VCA Vectors
-
-After generating the audio and video embeddings, concatenate them into a single VCA vector:
-
-```bash
-python make_vca_vector.py --videoname {video_id}
-```
-The output is saved as:
-
-```text
-vcavectors/vca_{video_id}.npy
-```
-
-The generated **Video Content Analysis (VCA)** vectors can be used for:
-
-- Content clustering
-- Feed diversity analysis
-- Temporal behavior analysis
-- Similarity search
-- User-interest modeling
-- Recommendation system analysis
-
 ## Citation
 
-If you use this repository or build upon this pipeline, please cite:
+If you use the original repository or its pipeline, please cite:
 
 ```bibtex
 @inproceedings{10.1145/3772318.3790311,

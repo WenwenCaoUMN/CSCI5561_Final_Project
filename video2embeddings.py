@@ -1,97 +1,82 @@
-"""
-Adapted from: https://github.com/Vision-CAIR/MiniGPT-4/blob/main/demo.py
-"""
-
-import warnings
-warnings.filterwarnings("ignore", category=UserWarning, module="torchvision.transforms._functional_video")
-warnings.filterwarnings("ignore", category=UserWarning, module="torchvision.transforms._transforms_video")
+"""Generate native Qwen2.5-Omni-3B audio/video/text features for one video."""
 
 import argparse
-import os
-import random
+from pathlib import Path
+import subprocess
+import sys
 
-import numpy as np
-import torch
-import torch.backends.cudnn as cudnn
-import gradio as gr
+from text_embeddings import get_video_title
 
-from video_llama.common.config import Config
-from video_llama.common.dist_utils import get_rank
-from video_llama.common.registry import registry
-from video_llama.conversation.conversation_video import Chat, Conversation, default_conversation,SeparatorStyle,conv_llava_llama_2
-import decord
-decord.bridge.set_bridge('torch')
+PROJECT_DIR = Path(__file__).resolve().parent
+SUPPORTED_VIDEO_EXTENSIONS = {".mp4", ".mov"}
 
-from video_llama.datasets.builders import *
-from video_llama.models import *
-from video_llama.processors import *
-from video_llama.runners import *
-from video_llama.tasks import *
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="Demo")
-    parser.add_argument("--cfg-path", default='eval_configs/video_llama_eval_withaudio.yaml', help="path to configuration file.")
-    parser.add_argument("--gpu-id", type=int, default=0, help="specify the gpu to load the model.")
-    parser.add_argument("--model_type", type=str, default='vicuna', help="The type of LLM")
-    parser.add_argument(
-        "--options",
-        nargs="+",
-        help="override some settings in the used config, the key-value pair "
-        "in xxx=yyy format will be merged into config file (deprecate), "
-        "change to --cfg-options instead.",
+    parser = argparse.ArgumentParser(description=__doc__)
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("--videoname", help="MP4/MOV filename, stem, or relative path inside Videos/.")
+    selection.add_argument("--video-path", type=Path, help="Explicit local MP4/MOV path, including an uploaded query video.")
+    parser.add_argument("--output-root", type=Path, default=PROJECT_DIR, help="Root for embs/, videodesc/, and vectors.")
+    parser.add_argument("--titles-file", type=Path, default=PROJECT_DIR / "video_titles.json")
+    parser.add_argument("--title", help="Override this video's English title.")
+    parser.add_argument("--device", choices=("auto", "cuda", "cpu"), default="auto")
+    parser.add_argument("--min-vram-gb", type=float, default=20)
+    return parser.parse_args()
+
+
+def resolve_video_path(videoname, project_dir=PROJECT_DIR):
+    filename = Path(videoname)
+    if filename.anchor or ".." in filename.parts or videoname in ("", ".", ".."):
+        raise ValueError("--videoname must be a filename or relative path inside Videos/.")
+    extension = filename.suffix.lower()
+    if extension and extension not in SUPPORTED_VIDEO_EXTENSIONS:
+        raise ValueError("Only MP4 and MOV videos are supported; use a .mp4 or .mov filename.")
+    extensions = {extension} if extension else SUPPORTED_VIDEO_EXTENSIONS
+    videos_dir = project_dir / "Videos"
+    if len(filename.parts) > 1:
+        search_dir = videos_dir / filename.parent
+        candidates = search_dir.iterdir() if search_dir.is_dir() else ()
+    else:
+        candidates = videos_dir.rglob("*")
+    matches = sorted(
+        path for path in candidates
+        if path.is_file() and path.suffix.lower() in extensions and path.stem == filename.stem
     )
-    parser.add_argument("--videoname", type=str, default='7313716511095442693', help="19 Digit TikTok Video ID")
-    args = parser.parse_args()
-    return args
+    if len(matches) == 1:
+        return matches[0]
+    if len(matches) > 1:
+        choices = ", ".join(str(path.relative_to(videos_dir)) for path in matches)
+        raise ValueError(
+            f"Multiple video files match {filename.name}. Specify a relative path "
+            f"including its extension inside Videos/: {choices}"
+        )
+    raise FileNotFoundError(f"Video not found in {videos_dir}: {filename}")
 
-def setup_seeds(config):
-    seed = config.run_cfg.seed + get_rank()
 
-    random.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
+def main():
+    args = parse_args()
+    try:
+        if args.video_path is not None:
+            video_path = args.video_path.resolve()
+            if not video_path.is_file() or video_path.suffix.lower() not in SUPPORTED_VIDEO_EXTENSIONS:
+                raise ValueError("--video-path must be an existing MP4 or MOV file.")
+        else:
+            video_path = resolve_video_path(args.videoname)
+        title = get_video_title(video_path, args.titles_file, args.title)
+    except (ValueError, FileNotFoundError) as exc:
+        raise SystemExit(str(exc)) from exc
 
-    cudnn.benchmark = False
-    cudnn.deterministic = True
+    command = [
+        sys.executable, str(PROJECT_DIR / "generate_all_vectors.py"),
+        "--project-dir", str(PROJECT_DIR),
+        "--output-dir", str(args.output_root.resolve()),
+        "--video-path", str(video_path),
+        "--title", title,
+        "--device", args.device,
+        "--min-vram-gb", str(args.min_vram_gb),
+    ]
+    subprocess.run(command, cwd=PROJECT_DIR, check=True)
 
-args = parse_args()
 
-if "audio_" + args.videoname + ".pth" not in os.listdir("embs"):
-    print('Initializing Chat')
-    cfg = Config(args)
-
-    model_config = cfg.model_cfg
-    model_config.device_8bit = args.gpu_id
-    model_cls = registry.get_model_class(model_config.arch)
-    model = model_cls.from_config(model_config).to('cuda:{}'.format(args.gpu_id))
-    model.eval()
-    vis_processor_cfg = cfg.datasets_cfg.webvid.vis_processor.train
-    vis_processor = registry.get_processor_class(vis_processor_cfg.name).from_config(vis_processor_cfg)
-    chat = Chat(model, vis_processor, device='cuda:{}'.format(args.gpu_id))
-    print('Initialization Finished')
-
-    with gr.Blocks() as demo:
-        video = gr.Video()
-        chat_state = gr.State()
-        img_list = gr.State()
-        chat_state = conv_llava_llama_2.copy(); videoname = args.videoname; command = f'yt-dlp --no-warnings --extractor-args "tiktok:api_hostname=api16-normal-c-useast1a.tiktokv.com;app_info=7355728856979392262" "https://www.tiktok.com/@/video/{videoname}" -o "{videoname}.mp4"'
-
-        print(f"Downloading Video {args.videoname} Temporarily")
-        os.system(command)
-
-        video = args.videoname + ".mp4"
-        gr_video = video
-        chat_state.system =  ""
-        img_list = []
-        llm_message = chat.upload_video(gr_video, chat_state, img_list)
-
-        user_message = "What is happening in the video?"
-        chat.ask(user_message, chat_state)
-
-        llm_message = chat.answer(conv=chat_state, img_list=img_list, max_new_tokens=300, max_length=20000)[0]
-
-        with open("videodesc/" + args.videoname + '.txt', 'w') as file:
-            file.write(llm_message)
-
-        os.system("rm " + args.videoname + ".mp4")
-        print("Deleted Video")
+if __name__ == "__main__":
+    main()

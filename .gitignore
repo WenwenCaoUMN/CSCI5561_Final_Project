@@ -1,6 +1,15 @@
-.DS_Store
+.venv/
+Videos/
 __pycache__/
-
+.model_cache/
+embs/
+videodesc/
+vcavectors/
+.search_cache/
+qwen_colab/
+.DS_Store
+results_qwen25omni3b/
+*_results.zip
 /data/original/
 /data/degraded/
 /data/**/*.[mM][oO][vV]

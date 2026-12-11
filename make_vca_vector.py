@@ -1,133 +1,98 @@
-#!/usr/bin/env python3
-"""
-Create one VCA vector by concatenating Video-LLaMA video and audio embeddings
-for the same video.
-
-Expected input files by default:
-  embs/video_<VIDEO_ID>.pth
-  embs/audio_<VIDEO_ID>.pth
-
-Expected tensor shapes:
-  video: [1, 32, 4096] or [32, 4096]
-  audio: [1, 8, 4096] or [8, 4096]
-
-Output:
-  default saves a flattened numpy vector of shape [40 * 4096] = [163840]
-"""
-
+"""Fuse validated 2048-D native Omni video, audio, and text blocks."""
 import argparse
-import os
+import json
+import math
 from pathlib import Path
-from typing import Tuple
-
 import numpy as np
 import torch
+from feature_schema import DIMENSIONS, MODEL_ID, PIPELINE_ID, digest_file, unit_vector, validate_components
 
 
-def _load_embedding(path: Path, expected_tokens: int, hidden_dim: int = 4096) -> torch.Tensor:
-    if not path.exists():
-        raise FileNotFoundError(f"Missing embedding file: {path}")
-
-    emb = torch.load(path, map_location="cpu")
-
-    # Some checkpoints may save dicts. Be conservative and support common keys.
-    if isinstance(emb, dict):
-        for key in ("embedding", "embeddings", "features", "feat"):
-            if key in emb:
-                emb = emb[key]
-                break
-        else:
-            raise ValueError(
-                f"{path} is a dict, but no known embedding key was found. "
-                f"Available keys: {list(emb.keys())}"
-            )
-
-    if not torch.is_tensor(emb):
-        emb = torch.as_tensor(emb)
-
-    emb = emb.detach().cpu()
-
-    # Accept [1, T, D], [T, D], or anything with the right total size.
-    if emb.ndim == 3 and emb.shape[0] == 1:
-        emb = emb.squeeze(0)
-
-    if emb.shape == (expected_tokens, hidden_dim):
-        return emb.float()
-
-    expected_numel = expected_tokens * hidden_dim
-    if emb.numel() == expected_numel:
-        return emb.reshape(expected_tokens, hidden_dim).float()
-
-    raise ValueError(
-        f"Unexpected shape for {path}: got {tuple(emb.shape)}, expected "
-        f"[1, {expected_tokens}, {hidden_dim}] or [{expected_tokens}, {hidden_dim}]"
-    )
+def load_components(video_id, embs_dir, include_text=True, source_sha256=None, title=None):
+    kinds = ("video", "audio", "text") if include_text else ("video", "audio")
+    payloads = {kind: torch.load(Path(embs_dir) / f"{kind}_{video_id}.pth", map_location="cpu", weights_only=True) for kind in kinds}
+    validate_components(payloads, source_sha256, title)
+    return payloads
 
 
-def make_vca_vector(
-    video_id: str,
-    embs_dir: Path,
-    flatten: bool = True,
-    video_prefix: str = "video_",
-    audio_prefix: str = "audio_",
-) -> Tuple[np.ndarray, torch.Tensor, torch.Tensor]:
-    video_path = embs_dir / f"{video_prefix}{video_id}.pth"
-    audio_path = embs_dir / f"{audio_prefix}{video_id}.pth"
+def make_vca_vector(video_id, embs_dir, flatten=True, include_text=True, text_weight=1.0,
+                    source_sha256=None, title=None):
+    if include_text and not flatten:
+        raise ValueError("Text features require a flat vector; --keep-2d requires --without-text.")
+    if not math.isfinite(text_weight) or text_weight < 0:
+        raise ValueError("Text weight must be finite and non-negative.")
+    payloads = load_components(video_id, embs_dir, include_text, source_sha256, title)
+    parts = [unit_vector(payloads[kind]["embedding"], DIMENSIONS[kind]) for kind in payloads]
+    if include_text:
+        parts[-1] = parts[-1] * text_weight
+    vector = torch.cat(parts).numpy()
+    if not flatten:
+        vector = vector.reshape(2, DIMENSIONS["video"])
+    return vector, payloads["video"]["embedding"], payloads["audio"]["embedding"]
 
-    video_emb = _load_embedding(video_path, expected_tokens=32)
-    audio_emb = _load_embedding(audio_path, expected_tokens=8)
 
-    # Concatenate along token/frame dimension: [32,4096] + [8,4096] -> [40,4096]
-    vca = torch.cat([video_emb, audio_emb], dim=0)
-
-    if flatten:
-        vca_np = vca.reshape(-1).numpy()  # [163840]
+def save_fused_vector(path, vector, embs_dir, video_id, include_text=True, text_weight=1.0):
+    from omni_pipeline import atomic_json
+    path = Path(path)
+    payloads = load_components(video_id, embs_dir, include_text)
+    first = payloads["video"]
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = path.with_name(path.name + ".tmp")
+    if path.suffix == ".npy":
+        with temporary.open("wb") as stream:
+            np.save(stream, vector)
     else:
-        vca_np = vca.numpy()             # [40,4096]
-
-    return vca_np, video_emb, audio_emb
-
-
-def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Create a VCA vector from one video/audio embedding pair.")
-    parser.add_argument("--videoname", required=True, help="Video ID/name without audio_ or video_ prefix and without .pth")
-    parser.add_argument("--embs-dir", default="embs", help="Directory containing audio_*.pth and video_*.pth files")
-    parser.add_argument("--output-dir", default="vcavectors", help="Directory to save VCA vectors")
-    parser.add_argument("--output-format", choices=["npy", "pth"], default="npy", help="Save format")
-    parser.add_argument("--keep-2d", action="store_true", help="Save as [40,4096] instead of flattened [163840]")
-    parser.add_argument("--overwrite", action="store_true", help="Overwrite existing output file")
-    return parser.parse_args()
+        torch.save(torch.from_numpy(vector), temporary)
+    temporary.replace(path)
+    atomic_json(path.with_suffix(".json"), dict(
+        pipeline_id=PIPELINE_ID, model=MODEL_ID, revision=first["revision"],
+        feature_signature=first["feature_signature"], source_sha256=first["source_sha256"],
+        title=payloads.get("text", {}).get("title"), vector_sha256=digest_file(path),
+        dimensions=int(vector.size), block_order=list(payloads), text_weight=text_weight,
+        components={kind: digest_file(Path(embs_dir) / f"{kind}_{video_id}.pth") for kind in payloads},
+    ))
 
 
-def main() -> None:
-    args = parse_args()
+def verify_fused_metadata(path, source_sha256=None, title=None, feature_signature=None):
+    path = Path(path)
+    metadata = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
+    if (metadata.get("pipeline_id") != PIPELINE_ID or metadata.get("model") != MODEL_ID
+            or metadata.get("dimensions") != DIMENSIONS["fused"]
+            or metadata.get("block_order") != ["video", "audio", "text"]
+            or metadata.get("text_weight") != 1.0 or not metadata.get("revision")
+            or not metadata.get("feature_signature") or not metadata.get("source_sha256")
+            or metadata.get("vector_sha256") != digest_file(path)):
+        raise ValueError("Invalid composite provenance or nondefault fusion weights; rebuild the index.")
+    for key, expected in (("source_sha256", source_sha256), ("title", title), ("feature_signature", feature_signature)):
+        if expected is not None and metadata.get(key) != expected:
+            raise ValueError(f"Stale composite {key}; regenerate this video.")
+    return metadata
 
-    embs_dir = Path(args.embs_dir)
-    output_dir = Path(args.output_dir)
-    output_dir.mkdir(parents=True, exist_ok=True)
 
-    suffix = args.output_format
-    output_path = output_dir / f"vca_{args.videoname}.{suffix}"
-
-    if output_path.exists() and not args.overwrite:
-        print(f"Output already exists, skipping: {output_path}")
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--videoname", required=True)
+    parser.add_argument("--embs-dir", type=Path, default=Path("embs"))
+    parser.add_argument("--output-dir", type=Path, default=Path("vcavectors"))
+    parser.add_argument("--output-format", choices=("npy", "pth"), default="npy")
+    parser.add_argument("--without-text", action="store_true")
+    parser.add_argument("--keep-2d", action="store_true")
+    parser.add_argument("--text-weight", type=float, default=1.0)
+    parser.add_argument("--overwrite", action="store_true")
+    args = parser.parse_args()
+    if args.keep_2d and not args.without_text:
+        parser.error("--keep-2d requires --without-text.")
+    if Path(args.videoname).name != args.videoname or args.videoname in (".", ".."):
+        parser.error("Use a video stem, not a path.")
+    prefix = "vca_" if args.without_text else "vca_with_text_"
+    path = args.output_dir / f"{prefix}{args.videoname}.{args.output_format}"
+    if path.exists() and not args.overwrite:
+        print(f"Output exists; use --overwrite: {path}")
         return
-
-    vca_np, video_emb, audio_emb = make_vca_vector(
-        video_id=args.videoname,
-        embs_dir=embs_dir,
-        flatten=not args.keep_2d,
-    )
-
-    if args.output_format == "npy":
-        np.save(output_path, vca_np)
-    else:
-        torch.save(torch.from_numpy(vca_np), output_path)
-
-    print(f"Loaded video embedding: {tuple(video_emb.shape)}")
-    print(f"Loaded audio embedding: {tuple(audio_emb.shape)}")
-    print(f"Saved VCA vector: {output_path}")
-    print(f"VCA shape: {vca_np.shape}")
+    vector, _, _ = make_vca_vector(args.videoname, args.embs_dir, flatten=not args.keep_2d,
+                                   include_text=not args.without_text, text_weight=args.text_weight)
+    save_fused_vector(path, vector, args.embs_dir, args.videoname, not args.without_text, args.text_weight)
+    print(f"Saved Omni vector: {path}; shape={vector.shape}")
 
 
 if __name__ == "__main__":

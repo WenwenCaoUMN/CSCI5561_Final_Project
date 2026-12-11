@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Framefind · Video Search</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e9a77d'/%3E%3Cpath d='m12 8 13 8-13 8z' fill='%231b1b1b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css?v=2">
+  <script src="/assets/cards.js?v=2" defer></script>
+  <script src="/assets/app.js?v=2" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Framefind home"><span class="brand-mark" aria-hidden="true">▶</span>framefind<span class="brand-dot">.</span></a>
+    <div class="library-pill"><span class="status-dot"></span><span id="library-count">Connecting to library…</span></div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="page-title">
+      <div class="eyebrow"><span></span> YOUR VIDEO LIBRARY, SEARCHABLE</div>
+      <h1 id="page-title">Find the right <em>moment.</em></h1>
+      <p class="intro">Search video titles and descriptions with English keywords.</p>
+      <div class="search-options"><label for="search-mode">Search mode</label><select id="search-mode" name="mode" form="search-form"><option value="keyword" selected>Keyword match</option><option value="semantic">Semantic (experimental)</option></select><span id="mode-note">All query words must appear in the title or description.</span></div>
+      <form id="search-form" class="search-box" role="search">
+        <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+        <label class="sr-only" for="query">Describe a video in English</label>
+        <input id="query" name="query" type="search" autocomplete="off" maxlength="600" placeholder="Try “someone pouring water into a glass”" required>
+        <button id="search-button" type="submit"><span>Find videos</span><span aria-hidden="true">↗</span></button>
+      </form>
+      <div class="suggestions"><span>Try a search</span><button type="button" data-query="pouring water into a glass">Pouring water</button><button type="button" data-query="typing on a keyboard">Typing</button><button type="button" data-query="turning the pages of a book">Turning pages</button><button type="button" data-query="background music">Background music</button></div>
+      <p class="index-note" id="index-note">Checking available videos…</p>
+    </section>
+
+    <section class="results-section" aria-labelledby="results-heading">
+      <div class="section-heading"><div><span class="section-label">THE COLLECTION</span><h2 id="results-heading">Your next discovery</h2></div><span id="result-count" class="result-count">TOP 5 MATCHES</span></div>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+      <div id="results" class="results-grid" aria-busy="false"></div>
+      <div id="empty-state" class="empty-state">
+        <div class="empty-art" aria-hidden="true"><span class="film one"></span><span class="film two"></span><span class="film three">▶</span></div>
+        <h3>A few words. A closer match.</h3>
+        <p>Search an action, a scene, or a detail.<br>Your closest matches will appear here.</p>
+        <span class="empty-shortcut"><kbd>Enter</kbd> to search</span>
+      </div>
+    </section>
+  </main>
+  <footer><span>FRAMEFIND / LOCAL VIDEO SEARCH</span><span>Made for finding, not scrolling.</span></footer>
+
+  <template id="video-card-template">
+    <article class="video-card">
+      <div class="video-frame"><video controls preload="none" playsinline hidden></video><img class="video-poster" alt=""><span class="poster-shade"></span><button class="play-preview" type="button" aria-label="Play video"><span aria-hidden="true">▶</span></button><span class="rank"></span><span class="format-tag"></span></div>
+      <div class="card-body"><div class="card-meta"><span class="category"></span><span class="similarity"></span></div><h3 class="video-title"></h3><p class="description"></p><div class="card-bottom"><span class="source-tag"></span><a class="download" download>Original file <span aria-hidden="true">↗</span></a></div><p class="playback-note" aria-live="polite"></p></div>
+    </article>
+  </template>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "dimensions": {
+    "video": 2048,
+    "audio": 2048,
+    "text": 2048,
+    "fused": 6144
+  },
+  "spec": {
+    "chunk_seconds": 8.0,
+    "frames_per_chunk": 4,
+    "frame_size": 224,
+    "audio_sampling_rate": 16000,
+    "caption_max_new_tokens": 96,
+    "text_chunk_tokens": 512,
+    "attention": "sdpa",
+    "precision": "bfloat16",
+    "video_pooling": "duration_weighted_mean_of_native_projected_token_means",
+    "audio_pooling": "sample_weighted_mean_of_native_projected_token_means",
+    "text_pooling": "token_weighted_mean_of_final_text_hidden_states_no_chat_template",
+    "caption_prompt": "Describe the visible actions, objects, and audible sounds in this video segment in concise English. Distinguish what is seen from what is heard. Do not invent details."
+  }
+}

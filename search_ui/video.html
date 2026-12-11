@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+  <title>Framefind · Video to Video</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e9a77d'/%3E%3Cpath d='m12 8 13 8-13 8z' fill='%231b1b1b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/video.css">
+  <script src="/assets/cards.js?v=2" defer></script><script src="/assets/video.js?v=3" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true">▶</span>framefind<span class="brand-dot">.</span></a><div class="library-pill"><span class="status-dot"></span><span id="library-count">Loading library…</span></div></header>
+  <main>
+    <section class="hero video-hero" aria-labelledby="page-title">
+      <div class="eyebrow"><span></span> VIDEO-TO-VIDEO DISCOVERY</div>
+      <h1 id="page-title">One video. <em>Five connections.</em></h1>
+      <p class="intro">Find similar videos by comparing their visuals, audio, and title + description.</p>
+      <div class="query-panel">
+        <form id="video-search-form" class="query-controls">
+          <div class="source-tabs" role="group" aria-label="Query source"><button type="button" data-mode="library" class="active" aria-pressed="true">Choose from library</button><button type="button" data-mode="upload" aria-pressed="false">Upload a video</button></div>
+          <div id="library-source"><label for="query-video">Query video</label><select id="query-video"><option>Loading videos…</option></select><p class="field-note" id="query-note">Select an original or degraded video.</p></div>
+          <div id="upload-source" hidden><label for="video-upload" class="upload-area"><span class="upload-symbol">↑</span><strong id="upload-label">Choose an MP4 or MOV</strong><span>Drop a video here, or click to browse · up to 512 MB</span><input id="video-upload" type="file" accept=".mp4,.mov,video/mp4,video/quicktime"></label><label for="query-title">English title <span class="optional">(optional)</span></label><input id="query-title" type="text" maxlength="200" placeholder="A short title for your query video"></div>
+          <label for="search-scope">Search within</label><select id="search-scope"><option value="originals">Original videos</option><option value="all">All videos, including degraded versions</option></select>
+          <button id="find-similar" type="submit" class="primary-action" disabled><span>Find similar videos</span><span aria-hidden="true">↗</span></button>
+          <p class="field-note">The query itself is excluded from the results.</p>
+        </form>
+        <div class="query-preview"><div class="preview-frame"><img id="query-poster" alt="Selected query video" hidden><video id="query-player" controls playsinline preload="none" hidden></video><span class="preview-placeholder" aria-hidden="true">▶</span><button id="play-query" type="button" class="play-preview" aria-label="Play query video" hidden><span aria-hidden="true">▶</span></button><span class="query-badge">QUERY VIDEO</span></div><div class="query-caption"><span id="query-group">YOUR STARTING POINT</span><h2 id="query-heading">Choose a video to begin</h2><p id="query-filename">Originals and degraded variants are kept distinct.</p></div></div>
+      </div>
+      <div class="index-bar"><div><strong id="index-count">Checking composite embeddings…</strong><p id="index-detail">Visual + audio + text features · cosine similarity</p></div><button id="build-index" type="button" disabled>Build index <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section class="results-section" aria-labelledby="results-heading"><div class="section-heading"><div><span class="section-label">COMPOSITE EMBEDDING SEARCH</span><h2 id="results-heading">Closest videos</h2></div><span class="result-count" id="result-count">TOP 5 MATCHES</span></div><div id="message" class="message" role="status" aria-live="polite"></div><div id="results" class="results-grid" aria-busy="false"></div><div id="empty-state" class="empty-state"><div class="empty-art" aria-hidden="true"><span class="film one"></span><span class="film two"></span><span class="film three">▶</span></div><h3>Similarity beyond the title.</h3><p>Choose a query video to compare the full composite representation.<br>Your five closest matches will appear here.</p></div></section>
+  </main>
+  <footer><span>FRAMEFIND / VIDEO-TO-VIDEO SEARCH</span><span>Visuals + audio + title and description</span></footer>
+  <template id="video-card-template"><article class="video-card"><div class="video-frame"><video controls preload="none" playsinline hidden></video><img class="video-poster" alt=""><span class="poster-shade"></span><button class="play-preview" type="button" aria-label="Play video"><span aria-hidden="true">▶</span></button><span class="rank"></span><span class="format-tag"></span></div><div class="card-body"><div class="card-meta"><span class="category"></span><span class="similarity"></span></div><h3 class="video-title"></h3><p class="description"></p><div class="card-bottom"><span class="source-tag"></span><a class="download" download>Original file <span aria-hidden="true">↗</span></a></div><p class="playback-note" aria-live="polite"></p></div></article></template>
+</body>
+</html>

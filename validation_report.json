@@ -1,0 +1,879 @@
+{
+  "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "expected": 144,
+  "passed": 144,
+  "failed": 0,
+  "dimensions": {
+    "video": 2048,
+    "audio": 2048,
+    "text": 2048,
+    "fused": 6144
+  },
+  "retrieval_tested": false,
+  "results": [
+    {
+      "stem": "pouring_water_add_bgm",
+      "source": "Videos/01 Pouring Water/pouring_water_add_bgm.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_angle",
+      "source": "Videos/01 Pouring Water/pouring_water_different_angle.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_scene",
+      "source": "Videos/01 Pouring Water/pouring_water_different_scene.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_lower_brightness",
+      "source": "Videos/01 Pouring Water/pouring_water_lower_brightness.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_reference_video",
+      "source": "Videos/01 Pouring Water/pouring_water_reference_video.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_zoom_in",
+      "source": "Videos/01 Pouring Water/pouring_water_zoom_in.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_angle",
+      "source": "Videos/02 Fast movement/fast_movement_angle.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_background",
+      "source": "Videos/02 Fast movement/fast_movement_background.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_baseline",
+      "source": "Videos/02 Fast movement/fast_movement_baseline.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_focus",
+      "source": "Videos/02 Fast movement/fast_movement_focus.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_light",
+      "source": "Videos/02 Fast movement/fast_movement_light.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_music",
+      "source": "Videos/02 Fast movement/fast_movement_music.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_add_bgm",
+      "source": "Videos/03 Typing/typing_add_bgm.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_angle",
+      "source": "Videos/03 Typing/typing_different_angle.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_scene",
+      "source": "Videos/03 Typing/typing_different_scene.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_lower_brightness",
+      "source": "Videos/03 Typing/typing_lower_brightness.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_reference_video",
+      "source": "Videos/03 Typing/typing_reference_video.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_zoom_in",
+      "source": "Videos/03 Typing/typing_zoom_in.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_angle",
+      "source": "Videos/04 Stirring/stirring_angle.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_background",
+      "source": "Videos/04 Stirring/stirring_background.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_baseline",
+      "source": "Videos/04 Stirring/stirring_baseline.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_focus",
+      "source": "Videos/04 Stirring/stirring_focus.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_light",
+      "source": "Videos/04 Stirring/stirring_light.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_music",
+      "source": "Videos/04 Stirring/stirring_music.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_add_bgm",
+      "source": "Videos/05 Crumpling paper/crumpling_paper_add_bgm.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_angle",
+      "source": "Videos/05 Crumpling paper/crumpling_paper_different_angle.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_scene",
+      "source": "Videos/05 Crumpling paper/crumpling_paper_different_scene.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness",
+      "source": "Videos/05 Crumpling paper/crumpling_paper_lower_brightness.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_reference_video",
+      "source": "Videos/05 Crumpling paper/crumpling_paper_reference_video.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_zoom_in",
+      "source": "Videos/05 Crumpling paper/crumpling_paper_zoom_in.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_angle",
+      "source": "Videos/06 Turning pages/turning_pages_angle.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_background",
+      "source": "Videos/06 Turning pages/turning_pages_background.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_baseline",
+      "source": "Videos/06 Turning pages/turning_pages_baseline.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_focus",
+      "source": "Videos/06 Turning pages/turning_pages_focus.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_light",
+      "source": "Videos/06 Turning pages/turning_pages_light.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_music",
+      "source": "Videos/06 Turning pages/turning_pages_music.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_add_bgm_aud_d",
+      "source": "Videos/degraded/audio/01 Pouring Water/pouring_water_add_bgm_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_angle_aud_d",
+      "source": "Videos/degraded/audio/01 Pouring Water/pouring_water_different_angle_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_scene_aud_d",
+      "source": "Videos/degraded/audio/01 Pouring Water/pouring_water_different_scene_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_lower_brightness_aud_d",
+      "source": "Videos/degraded/audio/01 Pouring Water/pouring_water_lower_brightness_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_reference_video_aud_d",
+      "source": "Videos/degraded/audio/01 Pouring Water/pouring_water_reference_video_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_zoom_in_aud_d",
+      "source": "Videos/degraded/audio/01 Pouring Water/pouring_water_zoom_in_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_angle_aud_d",
+      "source": "Videos/degraded/audio/02 Fast movement/fast_movement_angle_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_background_aud_d",
+      "source": "Videos/degraded/audio/02 Fast movement/fast_movement_background_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_baseline_aud_d",
+      "source": "Videos/degraded/audio/02 Fast movement/fast_movement_baseline_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_focus_aud_d",
+      "source": "Videos/degraded/audio/02 Fast movement/fast_movement_focus_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_light_aud_d",
+      "source": "Videos/degraded/audio/02 Fast movement/fast_movement_light_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_music_aud_d",
+      "source": "Videos/degraded/audio/02 Fast movement/fast_movement_music_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_add_bgm_aud_d",
+      "source": "Videos/degraded/audio/03 Typing/typing_add_bgm_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_angle_aud_d",
+      "source": "Videos/degraded/audio/03 Typing/typing_different_angle_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_scene_aud_d",
+      "source": "Videos/degraded/audio/03 Typing/typing_different_scene_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_lower_brightness_aud_d",
+      "source": "Videos/degraded/audio/03 Typing/typing_lower_brightness_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_reference_video_aud_d",
+      "source": "Videos/degraded/audio/03 Typing/typing_reference_video_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_zoom_in_aud_d",
+      "source": "Videos/degraded/audio/03 Typing/typing_zoom_in_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_angle_aud_d",
+      "source": "Videos/degraded/audio/04 Stirring/stirring_angle_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_background_aud_d",
+      "source": "Videos/degraded/audio/04 Stirring/stirring_background_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_baseline_aud_d",
+      "source": "Videos/degraded/audio/04 Stirring/stirring_baseline_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_focus_aud_d",
+      "source": "Videos/degraded/audio/04 Stirring/stirring_focus_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_light_aud_d",
+      "source": "Videos/degraded/audio/04 Stirring/stirring_light_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_music_aud_d",
+      "source": "Videos/degraded/audio/04 Stirring/stirring_music_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_aud_d",
+      "source": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_add_bgm_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_angle_aud_d",
+      "source": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_different_angle_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_scene_aud_d",
+      "source": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_different_scene_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness_aud_d",
+      "source": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_lower_brightness_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_reference_video_aud_d",
+      "source": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_reference_video_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_zoom_in_aud_d",
+      "source": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_zoom_in_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_angle_aud_d",
+      "source": "Videos/degraded/audio/06 Turning pages/turning_pages_angle_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_background_aud_d",
+      "source": "Videos/degraded/audio/06 Turning pages/turning_pages_background_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_baseline_aud_d",
+      "source": "Videos/degraded/audio/06 Turning pages/turning_pages_baseline_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_focus_aud_d",
+      "source": "Videos/degraded/audio/06 Turning pages/turning_pages_focus_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_light_aud_d",
+      "source": "Videos/degraded/audio/06 Turning pages/turning_pages_light_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_music_aud_d",
+      "source": "Videos/degraded/audio/06 Turning pages/turning_pages_music_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_add_bgm_vis_aud_d",
+      "source": "Videos/degraded/dual/01 Pouring Water/pouring_water_add_bgm_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_angle_vis_aud_d",
+      "source": "Videos/degraded/dual/01 Pouring Water/pouring_water_different_angle_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_scene_vis_aud_d",
+      "source": "Videos/degraded/dual/01 Pouring Water/pouring_water_different_scene_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_lower_brightness_vis_aud_d",
+      "source": "Videos/degraded/dual/01 Pouring Water/pouring_water_lower_brightness_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_reference_video_vis_aud_d",
+      "source": "Videos/degraded/dual/01 Pouring Water/pouring_water_reference_video_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_zoom_in_vis_aud_d",
+      "source": "Videos/degraded/dual/01 Pouring Water/pouring_water_zoom_in_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_angle_vis_aud_d",
+      "source": "Videos/degraded/dual/02 Fast movement/fast_movement_angle_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_background_vis_aud_d",
+      "source": "Videos/degraded/dual/02 Fast movement/fast_movement_background_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_baseline_vis_aud_d",
+      "source": "Videos/degraded/dual/02 Fast movement/fast_movement_baseline_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_focus_vis_aud_d",
+      "source": "Videos/degraded/dual/02 Fast movement/fast_movement_focus_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_light_vis_aud_d",
+      "source": "Videos/degraded/dual/02 Fast movement/fast_movement_light_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_music_vis_aud_d",
+      "source": "Videos/degraded/dual/02 Fast movement/fast_movement_music_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_add_bgm_vis_aud_d",
+      "source": "Videos/degraded/dual/03 Typing/typing_add_bgm_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_angle_vis_aud_d",
+      "source": "Videos/degraded/dual/03 Typing/typing_different_angle_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_scene_vis_aud_d",
+      "source": "Videos/degraded/dual/03 Typing/typing_different_scene_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_lower_brightness_vis_aud_d",
+      "source": "Videos/degraded/dual/03 Typing/typing_lower_brightness_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_reference_video_vis_aud_d",
+      "source": "Videos/degraded/dual/03 Typing/typing_reference_video_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_zoom_in_vis_aud_d",
+      "source": "Videos/degraded/dual/03 Typing/typing_zoom_in_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_angle_vis_aud_d",
+      "source": "Videos/degraded/dual/04 Stirring/stirring_angle_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_background_vis_aud_d",
+      "source": "Videos/degraded/dual/04 Stirring/stirring_background_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_baseline_vis_aud_d",
+      "source": "Videos/degraded/dual/04 Stirring/stirring_baseline_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_focus_vis_aud_d",
+      "source": "Videos/degraded/dual/04 Stirring/stirring_focus_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_light_vis_aud_d",
+      "source": "Videos/degraded/dual/04 Stirring/stirring_light_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_music_vis_aud_d",
+      "source": "Videos/degraded/dual/04 Stirring/stirring_music_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_vis_aud_d",
+      "source": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_angle_vis_aud_d",
+      "source": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_different_angle_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_scene_vis_aud_d",
+      "source": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_different_scene_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness_vis_aud_d",
+      "source": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_lower_brightness_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_reference_video_vis_aud_d",
+      "source": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_reference_video_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_zoom_in_vis_aud_d",
+      "source": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_zoom_in_vis_aud_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_angle_vis_aud_d",
+      "source": "Videos/degraded/dual/06 Turning pages/turning_pages_angle_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_background_vis_aud_d",
+      "source": "Videos/degraded/dual/06 Turning pages/turning_pages_background_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_baseline_vis_aud_d",
+      "source": "Videos/degraded/dual/06 Turning pages/turning_pages_baseline_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_focus_vis_aud_d",
+      "source": "Videos/degraded/dual/06 Turning pages/turning_pages_focus_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_light_vis_aud_d",
+      "source": "Videos/degraded/dual/06 Turning pages/turning_pages_light_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_music_vis_aud_d",
+      "source": "Videos/degraded/dual/06 Turning pages/turning_pages_music_vis_aud_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_add_bgm_vis_d",
+      "source": "Videos/degraded/visual/01 Pouring Water/pouring_water_add_bgm_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_angle_vis_d",
+      "source": "Videos/degraded/visual/01 Pouring Water/pouring_water_different_angle_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_different_scene_vis_d",
+      "source": "Videos/degraded/visual/01 Pouring Water/pouring_water_different_scene_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_lower_brightness_vis_d",
+      "source": "Videos/degraded/visual/01 Pouring Water/pouring_water_lower_brightness_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_reference_video_vis_d",
+      "source": "Videos/degraded/visual/01 Pouring Water/pouring_water_reference_video_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "pouring_water_zoom_in_vis_d",
+      "source": "Videos/degraded/visual/01 Pouring Water/pouring_water_zoom_in_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_angle_vis_d",
+      "source": "Videos/degraded/visual/02 Fast movement/fast_movement_angle_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_background_vis_d",
+      "source": "Videos/degraded/visual/02 Fast movement/fast_movement_background_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_baseline_vis_d",
+      "source": "Videos/degraded/visual/02 Fast movement/fast_movement_baseline_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_focus_vis_d",
+      "source": "Videos/degraded/visual/02 Fast movement/fast_movement_focus_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_light_vis_d",
+      "source": "Videos/degraded/visual/02 Fast movement/fast_movement_light_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "fast_movement_music_vis_d",
+      "source": "Videos/degraded/visual/02 Fast movement/fast_movement_music_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_add_bgm_vis_d",
+      "source": "Videos/degraded/visual/03 Typing/typing_add_bgm_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_angle_vis_d",
+      "source": "Videos/degraded/visual/03 Typing/typing_different_angle_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_different_scene_vis_d",
+      "source": "Videos/degraded/visual/03 Typing/typing_different_scene_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_lower_brightness_vis_d",
+      "source": "Videos/degraded/visual/03 Typing/typing_lower_brightness_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_reference_video_vis_d",
+      "source": "Videos/degraded/visual/03 Typing/typing_reference_video_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "typing_zoom_in_vis_d",
+      "source": "Videos/degraded/visual/03 Typing/typing_zoom_in_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_angle_vis_d",
+      "source": "Videos/degraded/visual/04 Stirring/stirring_angle_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_background_vis_d",
+      "source": "Videos/degraded/visual/04 Stirring/stirring_background_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_baseline_vis_d",
+      "source": "Videos/degraded/visual/04 Stirring/stirring_baseline_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_focus_vis_d",
+      "source": "Videos/degraded/visual/04 Stirring/stirring_focus_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_light_vis_d",
+      "source": "Videos/degraded/visual/04 Stirring/stirring_light_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "stirring_music_vis_d",
+      "source": "Videos/degraded/visual/04 Stirring/stirring_music_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_vis_d",
+      "source": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_add_bgm_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_angle_vis_d",
+      "source": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_different_angle_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_different_scene_vis_d",
+      "source": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_different_scene_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness_vis_d",
+      "source": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_lower_brightness_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_reference_video_vis_d",
+      "source": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_reference_video_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "crumpling_paper_zoom_in_vis_d",
+      "source": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_zoom_in_vis_d.MOV",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_angle_vis_d",
+      "source": "Videos/degraded/visual/06 Turning pages/turning_pages_angle_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_background_vis_d",
+      "source": "Videos/degraded/visual/06 Turning pages/turning_pages_background_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_baseline_vis_d",
+      "source": "Videos/degraded/visual/06 Turning pages/turning_pages_baseline_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_focus_vis_d",
+      "source": "Videos/degraded/visual/06 Turning pages/turning_pages_focus_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_light_vis_d",
+      "source": "Videos/degraded/visual/06 Turning pages/turning_pages_light_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "stem": "turning_pages_music_vis_d",
+      "source": "Videos/degraded/visual/06 Turning pages/turning_pages_music_vis_d.mp4",
+      "passed": true,
+      "errors": []
+    }
+  ]
+}

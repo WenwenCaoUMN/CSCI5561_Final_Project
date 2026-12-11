@@ -1,0 +1,895 @@
+{
+  "evaluation": "Match each degraded video to its source original among 36 original candidates.",
+  "overall": {
+    "queries": 108,
+    "top1": 0.9814814814814815,
+    "top5": 1.0,
+    "mean_reciprocal_rank": 0.9907407407407407
+  },
+  "by_group": {
+    "Audio degraded": {
+      "queries": 36,
+      "top1": 1.0,
+      "top5": 1.0,
+      "mean_reciprocal_rank": 1.0
+    },
+    "Visual + audio degraded": {
+      "queries": 36,
+      "top1": 0.9444444444444444,
+      "top5": 1.0,
+      "mean_reciprocal_rank": 0.9722222222222222
+    },
+    "Visual degraded": {
+      "queries": 36,
+      "top1": 1.0,
+      "top5": 1.0,
+      "mean_reciprocal_rank": 1.0
+    }
+  },
+  "results": [
+    {
+      "query": "Videos/degraded/audio/01 Pouring Water/pouring_water_add_bgm_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "pouring_water_add_bgm",
+      "rank": 1,
+      "top1": "pouring_water_add_bgm",
+      "top1_score": 0.9936379194259644
+    },
+    {
+      "query": "Videos/degraded/audio/01 Pouring Water/pouring_water_different_angle_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "pouring_water_different_angle",
+      "rank": 1,
+      "top1": "pouring_water_different_angle",
+      "top1_score": 0.9865143299102783
+    },
+    {
+      "query": "Videos/degraded/audio/01 Pouring Water/pouring_water_different_scene_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "pouring_water_different_scene",
+      "rank": 1,
+      "top1": "pouring_water_different_scene",
+      "top1_score": 0.9771565198898315
+    },
+    {
+      "query": "Videos/degraded/audio/01 Pouring Water/pouring_water_lower_brightness_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "pouring_water_lower_brightness",
+      "rank": 1,
+      "top1": "pouring_water_lower_brightness",
+      "top1_score": 0.9891435503959656
+    },
+    {
+      "query": "Videos/degraded/audio/01 Pouring Water/pouring_water_reference_video_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "pouring_water_reference_video",
+      "rank": 1,
+      "top1": "pouring_water_reference_video",
+      "top1_score": 0.9905295372009277
+    },
+    {
+      "query": "Videos/degraded/audio/01 Pouring Water/pouring_water_zoom_in_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "pouring_water_zoom_in",
+      "rank": 1,
+      "top1": "pouring_water_zoom_in",
+      "top1_score": 0.9864051342010498
+    },
+    {
+      "query": "Videos/degraded/audio/02 Fast movement/fast_movement_angle_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "fast_movement_angle",
+      "rank": 1,
+      "top1": "fast_movement_angle",
+      "top1_score": 0.9968047738075256
+    },
+    {
+      "query": "Videos/degraded/audio/02 Fast movement/fast_movement_background_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "fast_movement_background",
+      "rank": 1,
+      "top1": "fast_movement_background",
+      "top1_score": 0.970779538154602
+    },
+    {
+      "query": "Videos/degraded/audio/02 Fast movement/fast_movement_baseline_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "fast_movement_baseline",
+      "rank": 1,
+      "top1": "fast_movement_baseline",
+      "top1_score": 0.9920420050621033
+    },
+    {
+      "query": "Videos/degraded/audio/02 Fast movement/fast_movement_focus_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "fast_movement_focus",
+      "rank": 1,
+      "top1": "fast_movement_focus",
+      "top1_score": 0.9716163277626038
+    },
+    {
+      "query": "Videos/degraded/audio/02 Fast movement/fast_movement_light_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "fast_movement_light",
+      "rank": 1,
+      "top1": "fast_movement_light",
+      "top1_score": 0.9752760529518127
+    },
+    {
+      "query": "Videos/degraded/audio/02 Fast movement/fast_movement_music_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "fast_movement_music",
+      "rank": 1,
+      "top1": "fast_movement_music",
+      "top1_score": 0.937790036201477
+    },
+    {
+      "query": "Videos/degraded/audio/03 Typing/typing_add_bgm_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "typing_add_bgm",
+      "rank": 1,
+      "top1": "typing_add_bgm",
+      "top1_score": 0.9906386137008667
+    },
+    {
+      "query": "Videos/degraded/audio/03 Typing/typing_different_angle_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "typing_different_angle",
+      "rank": 1,
+      "top1": "typing_different_angle",
+      "top1_score": 0.9684439897537231
+    },
+    {
+      "query": "Videos/degraded/audio/03 Typing/typing_different_scene_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "typing_different_scene",
+      "rank": 1,
+      "top1": "typing_different_scene",
+      "top1_score": 0.9717307686805725
+    },
+    {
+      "query": "Videos/degraded/audio/03 Typing/typing_lower_brightness_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "typing_lower_brightness",
+      "rank": 1,
+      "top1": "typing_lower_brightness",
+      "top1_score": 0.9497925043106079
+    },
+    {
+      "query": "Videos/degraded/audio/03 Typing/typing_reference_video_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "typing_reference_video",
+      "rank": 1,
+      "top1": "typing_reference_video",
+      "top1_score": 0.9606144428253174
+    },
+    {
+      "query": "Videos/degraded/audio/03 Typing/typing_zoom_in_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "typing_zoom_in",
+      "rank": 1,
+      "top1": "typing_zoom_in",
+      "top1_score": 0.9788429141044617
+    },
+    {
+      "query": "Videos/degraded/audio/04 Stirring/stirring_angle_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "stirring_angle",
+      "rank": 1,
+      "top1": "stirring_angle",
+      "top1_score": 0.9615607261657715
+    },
+    {
+      "query": "Videos/degraded/audio/04 Stirring/stirring_background_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "stirring_background",
+      "rank": 1,
+      "top1": "stirring_background",
+      "top1_score": 0.9495285749435425
+    },
+    {
+      "query": "Videos/degraded/audio/04 Stirring/stirring_baseline_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "stirring_baseline",
+      "rank": 1,
+      "top1": "stirring_baseline",
+      "top1_score": 0.9563745260238647
+    },
+    {
+      "query": "Videos/degraded/audio/04 Stirring/stirring_focus_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "stirring_focus",
+      "rank": 1,
+      "top1": "stirring_focus",
+      "top1_score": 0.9647799134254456
+    },
+    {
+      "query": "Videos/degraded/audio/04 Stirring/stirring_light_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "stirring_light",
+      "rank": 1,
+      "top1": "stirring_light",
+      "top1_score": 0.9572834372520447
+    },
+    {
+      "query": "Videos/degraded/audio/04 Stirring/stirring_music_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "stirring_music",
+      "rank": 1,
+      "top1": "stirring_music",
+      "top1_score": 0.9569397568702698
+    },
+    {
+      "query": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_add_bgm_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "crumpling_paper_add_bgm",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm",
+      "top1_score": 0.9952985048294067
+    },
+    {
+      "query": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_different_angle_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "crumpling_paper_different_angle",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle",
+      "top1_score": 0.9727811813354492
+    },
+    {
+      "query": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_different_scene_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "crumpling_paper_different_scene",
+      "rank": 1,
+      "top1": "crumpling_paper_different_scene",
+      "top1_score": 0.9918971061706543
+    },
+    {
+      "query": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_lower_brightness_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "crumpling_paper_lower_brightness",
+      "rank": 1,
+      "top1": "crumpling_paper_lower_brightness",
+      "top1_score": 0.987066388130188
+    },
+    {
+      "query": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_reference_video_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "crumpling_paper_reference_video",
+      "rank": 1,
+      "top1": "crumpling_paper_reference_video",
+      "top1_score": 0.9813233017921448
+    },
+    {
+      "query": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_zoom_in_aud_d.MOV",
+      "group": "Audio degraded",
+      "expected_original": "crumpling_paper_zoom_in",
+      "rank": 1,
+      "top1": "crumpling_paper_zoom_in",
+      "top1_score": 0.9920299649238586
+    },
+    {
+      "query": "Videos/degraded/audio/06 Turning pages/turning_pages_angle_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "turning_pages_angle",
+      "rank": 1,
+      "top1": "turning_pages_angle",
+      "top1_score": 0.9675365090370178
+    },
+    {
+      "query": "Videos/degraded/audio/06 Turning pages/turning_pages_background_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "turning_pages_background",
+      "rank": 1,
+      "top1": "turning_pages_background",
+      "top1_score": 0.9556185603141785
+    },
+    {
+      "query": "Videos/degraded/audio/06 Turning pages/turning_pages_baseline_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "turning_pages_baseline",
+      "rank": 1,
+      "top1": "turning_pages_baseline",
+      "top1_score": 0.9525510668754578
+    },
+    {
+      "query": "Videos/degraded/audio/06 Turning pages/turning_pages_focus_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "turning_pages_focus",
+      "rank": 1,
+      "top1": "turning_pages_focus",
+      "top1_score": 0.9708678722381592
+    },
+    {
+      "query": "Videos/degraded/audio/06 Turning pages/turning_pages_light_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "turning_pages_light",
+      "rank": 1,
+      "top1": "turning_pages_light",
+      "top1_score": 0.9567227959632874
+    },
+    {
+      "query": "Videos/degraded/audio/06 Turning pages/turning_pages_music_aud_d.mp4",
+      "group": "Audio degraded",
+      "expected_original": "turning_pages_music",
+      "rank": 1,
+      "top1": "turning_pages_music",
+      "top1_score": 0.9433166980743408
+    },
+    {
+      "query": "Videos/degraded/dual/01 Pouring Water/pouring_water_add_bgm_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "pouring_water_add_bgm",
+      "rank": 1,
+      "top1": "pouring_water_add_bgm",
+      "top1_score": 0.9675936698913574
+    },
+    {
+      "query": "Videos/degraded/dual/01 Pouring Water/pouring_water_different_angle_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "pouring_water_different_angle",
+      "rank": 1,
+      "top1": "pouring_water_different_angle",
+      "top1_score": 0.9756821990013123
+    },
+    {
+      "query": "Videos/degraded/dual/01 Pouring Water/pouring_water_different_scene_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "pouring_water_different_scene",
+      "rank": 1,
+      "top1": "pouring_water_different_scene",
+      "top1_score": 0.9587963223457336
+    },
+    {
+      "query": "Videos/degraded/dual/01 Pouring Water/pouring_water_lower_brightness_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "pouring_water_lower_brightness",
+      "rank": 1,
+      "top1": "pouring_water_lower_brightness",
+      "top1_score": 0.959869384765625
+    },
+    {
+      "query": "Videos/degraded/dual/01 Pouring Water/pouring_water_reference_video_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "pouring_water_reference_video",
+      "rank": 1,
+      "top1": "pouring_water_reference_video",
+      "top1_score": 0.9712884426116943
+    },
+    {
+      "query": "Videos/degraded/dual/01 Pouring Water/pouring_water_zoom_in_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "pouring_water_zoom_in",
+      "rank": 1,
+      "top1": "pouring_water_zoom_in",
+      "top1_score": 0.9497739672660828
+    },
+    {
+      "query": "Videos/degraded/dual/02 Fast movement/fast_movement_angle_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "fast_movement_angle",
+      "rank": 1,
+      "top1": "fast_movement_angle",
+      "top1_score": 0.9710074067115784
+    },
+    {
+      "query": "Videos/degraded/dual/02 Fast movement/fast_movement_background_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "fast_movement_background",
+      "rank": 1,
+      "top1": "fast_movement_background",
+      "top1_score": 0.9186333417892456
+    },
+    {
+      "query": "Videos/degraded/dual/02 Fast movement/fast_movement_baseline_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "fast_movement_baseline",
+      "rank": 1,
+      "top1": "fast_movement_baseline",
+      "top1_score": 0.9437745809555054
+    },
+    {
+      "query": "Videos/degraded/dual/02 Fast movement/fast_movement_focus_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "fast_movement_focus",
+      "rank": 1,
+      "top1": "fast_movement_focus",
+      "top1_score": 0.9390128254890442
+    },
+    {
+      "query": "Videos/degraded/dual/02 Fast movement/fast_movement_light_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "fast_movement_light",
+      "rank": 1,
+      "top1": "fast_movement_light",
+      "top1_score": 0.9180532693862915
+    },
+    {
+      "query": "Videos/degraded/dual/02 Fast movement/fast_movement_music_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "fast_movement_music",
+      "rank": 1,
+      "top1": "fast_movement_music",
+      "top1_score": 0.8996156454086304
+    },
+    {
+      "query": "Videos/degraded/dual/03 Typing/typing_add_bgm_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "typing_add_bgm",
+      "rank": 1,
+      "top1": "typing_add_bgm",
+      "top1_score": 0.9621362686157227
+    },
+    {
+      "query": "Videos/degraded/dual/03 Typing/typing_different_angle_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "typing_different_angle",
+      "rank": 1,
+      "top1": "typing_different_angle",
+      "top1_score": 0.9575069546699524
+    },
+    {
+      "query": "Videos/degraded/dual/03 Typing/typing_different_scene_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "typing_different_scene",
+      "rank": 1,
+      "top1": "typing_different_scene",
+      "top1_score": 0.9605388641357422
+    },
+    {
+      "query": "Videos/degraded/dual/03 Typing/typing_lower_brightness_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "typing_lower_brightness",
+      "rank": 2,
+      "top1": "typing_reference_video",
+      "top1_score": 0.925957441329956
+    },
+    {
+      "query": "Videos/degraded/dual/03 Typing/typing_reference_video_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "typing_reference_video",
+      "rank": 1,
+      "top1": "typing_reference_video",
+      "top1_score": 0.9369688034057617
+    },
+    {
+      "query": "Videos/degraded/dual/03 Typing/typing_zoom_in_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "typing_zoom_in",
+      "rank": 1,
+      "top1": "typing_zoom_in",
+      "top1_score": 0.9535188674926758
+    },
+    {
+      "query": "Videos/degraded/dual/04 Stirring/stirring_angle_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "stirring_angle",
+      "rank": 1,
+      "top1": "stirring_angle",
+      "top1_score": 0.9437487721443176
+    },
+    {
+      "query": "Videos/degraded/dual/04 Stirring/stirring_background_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "stirring_background",
+      "rank": 1,
+      "top1": "stirring_background",
+      "top1_score": 0.9315513968467712
+    },
+    {
+      "query": "Videos/degraded/dual/04 Stirring/stirring_baseline_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "stirring_baseline",
+      "rank": 1,
+      "top1": "stirring_baseline",
+      "top1_score": 0.9380656480789185
+    },
+    {
+      "query": "Videos/degraded/dual/04 Stirring/stirring_focus_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "stirring_focus",
+      "rank": 2,
+      "top1": "stirring_angle",
+      "top1_score": 0.9372091889381409
+    },
+    {
+      "query": "Videos/degraded/dual/04 Stirring/stirring_light_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "stirring_light",
+      "rank": 1,
+      "top1": "stirring_light",
+      "top1_score": 0.9376665353775024
+    },
+    {
+      "query": "Videos/degraded/dual/04 Stirring/stirring_music_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "stirring_music",
+      "rank": 1,
+      "top1": "stirring_music",
+      "top1_score": 0.9401084184646606
+    },
+    {
+      "query": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "crumpling_paper_add_bgm",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm",
+      "top1_score": 0.9713741540908813
+    },
+    {
+      "query": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_different_angle_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "crumpling_paper_different_angle",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle",
+      "top1_score": 0.9593210816383362
+    },
+    {
+      "query": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_different_scene_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "crumpling_paper_different_scene",
+      "rank": 1,
+      "top1": "crumpling_paper_different_scene",
+      "top1_score": 0.9757484793663025
+    },
+    {
+      "query": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_lower_brightness_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "crumpling_paper_lower_brightness",
+      "rank": 1,
+      "top1": "crumpling_paper_lower_brightness",
+      "top1_score": 0.9707701206207275
+    },
+    {
+      "query": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_reference_video_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "crumpling_paper_reference_video",
+      "rank": 1,
+      "top1": "crumpling_paper_reference_video",
+      "top1_score": 0.9627920389175415
+    },
+    {
+      "query": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_zoom_in_vis_aud_d.MOV",
+      "group": "Visual + audio degraded",
+      "expected_original": "crumpling_paper_zoom_in",
+      "rank": 1,
+      "top1": "crumpling_paper_zoom_in",
+      "top1_score": 0.9781184196472168
+    },
+    {
+      "query": "Videos/degraded/dual/06 Turning pages/turning_pages_angle_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "turning_pages_angle",
+      "rank": 1,
+      "top1": "turning_pages_angle",
+      "top1_score": 0.9318709373474121
+    },
+    {
+      "query": "Videos/degraded/dual/06 Turning pages/turning_pages_background_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "turning_pages_background",
+      "rank": 1,
+      "top1": "turning_pages_background",
+      "top1_score": 0.9129105806350708
+    },
+    {
+      "query": "Videos/degraded/dual/06 Turning pages/turning_pages_baseline_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "turning_pages_baseline",
+      "rank": 1,
+      "top1": "turning_pages_baseline",
+      "top1_score": 0.9265924692153931
+    },
+    {
+      "query": "Videos/degraded/dual/06 Turning pages/turning_pages_focus_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "turning_pages_focus",
+      "rank": 1,
+      "top1": "turning_pages_focus",
+      "top1_score": 0.9227566719055176
+    },
+    {
+      "query": "Videos/degraded/dual/06 Turning pages/turning_pages_light_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "turning_pages_light",
+      "rank": 1,
+      "top1": "turning_pages_light",
+      "top1_score": 0.9198732376098633
+    },
+    {
+      "query": "Videos/degraded/dual/06 Turning pages/turning_pages_music_vis_aud_d.mp4",
+      "group": "Visual + audio degraded",
+      "expected_original": "turning_pages_music",
+      "rank": 1,
+      "top1": "turning_pages_music",
+      "top1_score": 0.9129296541213989
+    },
+    {
+      "query": "Videos/degraded/visual/01 Pouring Water/pouring_water_add_bgm_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "pouring_water_add_bgm",
+      "rank": 1,
+      "top1": "pouring_water_add_bgm",
+      "top1_score": 0.9780548810958862
+    },
+    {
+      "query": "Videos/degraded/visual/01 Pouring Water/pouring_water_different_angle_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "pouring_water_different_angle",
+      "rank": 1,
+      "top1": "pouring_water_different_angle",
+      "top1_score": 0.9891678094863892
+    },
+    {
+      "query": "Videos/degraded/visual/01 Pouring Water/pouring_water_different_scene_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "pouring_water_different_scene",
+      "rank": 1,
+      "top1": "pouring_water_different_scene",
+      "top1_score": 0.981640100479126
+    },
+    {
+      "query": "Videos/degraded/visual/01 Pouring Water/pouring_water_lower_brightness_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "pouring_water_lower_brightness",
+      "rank": 1,
+      "top1": "pouring_water_lower_brightness",
+      "top1_score": 0.970605194568634
+    },
+    {
+      "query": "Videos/degraded/visual/01 Pouring Water/pouring_water_reference_video_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "pouring_water_reference_video",
+      "rank": 1,
+      "top1": "pouring_water_reference_video",
+      "top1_score": 0.9807591438293457
+    },
+    {
+      "query": "Videos/degraded/visual/01 Pouring Water/pouring_water_zoom_in_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "pouring_water_zoom_in",
+      "rank": 1,
+      "top1": "pouring_water_zoom_in",
+      "top1_score": 0.9633501768112183
+    },
+    {
+      "query": "Videos/degraded/visual/02 Fast movement/fast_movement_angle_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "fast_movement_angle",
+      "rank": 1,
+      "top1": "fast_movement_angle",
+      "top1_score": 0.9742028117179871
+    },
+    {
+      "query": "Videos/degraded/visual/02 Fast movement/fast_movement_background_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "fast_movement_background",
+      "rank": 1,
+      "top1": "fast_movement_background",
+      "top1_score": 0.9478538036346436
+    },
+    {
+      "query": "Videos/degraded/visual/02 Fast movement/fast_movement_baseline_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "fast_movement_baseline",
+      "rank": 1,
+      "top1": "fast_movement_baseline",
+      "top1_score": 0.9517325758934021
+    },
+    {
+      "query": "Videos/degraded/visual/02 Fast movement/fast_movement_focus_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "fast_movement_focus",
+      "rank": 1,
+      "top1": "fast_movement_focus",
+      "top1_score": 0.9673964977264404
+    },
+    {
+      "query": "Videos/degraded/visual/02 Fast movement/fast_movement_light_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "fast_movement_light",
+      "rank": 1,
+      "top1": "fast_movement_light",
+      "top1_score": 0.9427770972251892
+    },
+    {
+      "query": "Videos/degraded/visual/02 Fast movement/fast_movement_music_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "fast_movement_music",
+      "rank": 1,
+      "top1": "fast_movement_music",
+      "top1_score": 0.9618256688117981
+    },
+    {
+      "query": "Videos/degraded/visual/03 Typing/typing_add_bgm_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "typing_add_bgm",
+      "rank": 1,
+      "top1": "typing_add_bgm",
+      "top1_score": 0.9698638916015625
+    },
+    {
+      "query": "Videos/degraded/visual/03 Typing/typing_different_angle_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "typing_different_angle",
+      "rank": 1,
+      "top1": "typing_different_angle",
+      "top1_score": 0.9884694814682007
+    },
+    {
+      "query": "Videos/degraded/visual/03 Typing/typing_different_scene_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "typing_different_scene",
+      "rank": 1,
+      "top1": "typing_different_scene",
+      "top1_score": 0.9888080358505249
+    },
+    {
+      "query": "Videos/degraded/visual/03 Typing/typing_lower_brightness_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "typing_lower_brightness",
+      "rank": 1,
+      "top1": "typing_lower_brightness",
+      "top1_score": 0.9756799340248108
+    },
+    {
+      "query": "Videos/degraded/visual/03 Typing/typing_reference_video_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "typing_reference_video",
+      "rank": 1,
+      "top1": "typing_reference_video",
+      "top1_score": 0.9763543605804443
+    },
+    {
+      "query": "Videos/degraded/visual/03 Typing/typing_zoom_in_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "typing_zoom_in",
+      "rank": 1,
+      "top1": "typing_zoom_in",
+      "top1_score": 0.9741605520248413
+    },
+    {
+      "query": "Videos/degraded/visual/04 Stirring/stirring_angle_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "stirring_angle",
+      "rank": 1,
+      "top1": "stirring_angle",
+      "top1_score": 0.9821880459785461
+    },
+    {
+      "query": "Videos/degraded/visual/04 Stirring/stirring_background_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "stirring_background",
+      "rank": 1,
+      "top1": "stirring_background",
+      "top1_score": 0.9820228815078735
+    },
+    {
+      "query": "Videos/degraded/visual/04 Stirring/stirring_baseline_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "stirring_baseline",
+      "rank": 1,
+      "top1": "stirring_baseline",
+      "top1_score": 0.9816908836364746
+    },
+    {
+      "query": "Videos/degraded/visual/04 Stirring/stirring_focus_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "stirring_focus",
+      "rank": 1,
+      "top1": "stirring_focus",
+      "top1_score": 0.9719476103782654
+    },
+    {
+      "query": "Videos/degraded/visual/04 Stirring/stirring_light_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "stirring_light",
+      "rank": 1,
+      "top1": "stirring_light",
+      "top1_score": 0.9803831577301025
+    },
+    {
+      "query": "Videos/degraded/visual/04 Stirring/stirring_music_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "stirring_music",
+      "rank": 1,
+      "top1": "stirring_music",
+      "top1_score": 0.9831684827804565
+    },
+    {
+      "query": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_add_bgm_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "crumpling_paper_add_bgm",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm",
+      "top1_score": 0.9742701649665833
+    },
+    {
+      "query": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_different_angle_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "crumpling_paper_different_angle",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle",
+      "top1_score": 0.9849027395248413
+    },
+    {
+      "query": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_different_scene_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "crumpling_paper_different_scene",
+      "rank": 1,
+      "top1": "crumpling_paper_different_scene",
+      "top1_score": 0.9835448265075684
+    },
+    {
+      "query": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_lower_brightness_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "crumpling_paper_lower_brightness",
+      "rank": 1,
+      "top1": "crumpling_paper_lower_brightness",
+      "top1_score": 0.9829181432723999
+    },
+    {
+      "query": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_reference_video_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "crumpling_paper_reference_video",
+      "rank": 1,
+      "top1": "crumpling_paper_reference_video",
+      "top1_score": 0.981468677520752
+    },
+    {
+      "query": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_zoom_in_vis_d.MOV",
+      "group": "Visual degraded",
+      "expected_original": "crumpling_paper_zoom_in",
+      "rank": 1,
+      "top1": "crumpling_paper_zoom_in",
+      "top1_score": 0.9860883951187134
+    },
+    {
+      "query": "Videos/degraded/visual/06 Turning pages/turning_pages_angle_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "turning_pages_angle",
+      "rank": 1,
+      "top1": "turning_pages_angle",
+      "top1_score": 0.9643346071243286
+    },
+    {
+      "query": "Videos/degraded/visual/06 Turning pages/turning_pages_background_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "turning_pages_background",
+      "rank": 1,
+      "top1": "turning_pages_background",
+      "top1_score": 0.9572921991348267
+    },
+    {
+      "query": "Videos/degraded/visual/06 Turning pages/turning_pages_baseline_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "turning_pages_baseline",
+      "rank": 1,
+      "top1": "turning_pages_baseline",
+      "top1_score": 0.9740415215492249
+    },
+    {
+      "query": "Videos/degraded/visual/06 Turning pages/turning_pages_focus_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "turning_pages_focus",
+      "rank": 1,
+      "top1": "turning_pages_focus",
+      "top1_score": 0.951888918876648
+    },
+    {
+      "query": "Videos/degraded/visual/06 Turning pages/turning_pages_light_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "turning_pages_light",
+      "rank": 1,
+      "top1": "turning_pages_light",
+      "top1_score": 0.9631503820419312
+    },
+    {
+      "query": "Videos/degraded/visual/06 Turning pages/turning_pages_music_vis_d.mp4",
+      "group": "Visual degraded",
+      "expected_original": "turning_pages_music",
+      "rank": 1,
+      "top1": "turning_pages_music",
+      "top1_score": 0.9696129560470581
+    }
+  ]
+}

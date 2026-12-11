@@ -1,0 +1,1157 @@
+{
+  "count": 144,
+  "videos": [
+    {
+      "stem": "pouring_water_add_bgm",
+      "relative_path": "Videos/01 Pouring Water/pouring_water_add_bgm.MOV",
+      "title": "Pouring water - Added background music",
+      "source_sha256": "4126a0e2e39abd13ea1ffa90d76932a5a2f566010e3f70afcd6914855071a3ab",
+      "size_bytes": 21270833,
+      "group": "original"
+    },
+    {
+      "stem": "pouring_water_different_angle",
+      "relative_path": "Videos/01 Pouring Water/pouring_water_different_angle.MOV",
+      "title": "Pouring water - Different camera angle",
+      "source_sha256": "caf967eff6255234066b78bdcb076982a5214460bab8a6c67000e0e42d0be38c",
+      "size_bytes": 15372362,
+      "group": "original"
+    },
+    {
+      "stem": "pouring_water_different_scene",
+      "relative_path": "Videos/01 Pouring Water/pouring_water_different_scene.MOV",
+      "title": "Pouring water - Different scene",
+      "source_sha256": "bb55a9fdb3c7b7a31e6b6eaeb752a5185fae853f4bd23bb133a081d746d63f7e",
+      "size_bytes": 20894827,
+      "group": "original"
+    },
+    {
+      "stem": "pouring_water_lower_brightness",
+      "relative_path": "Videos/01 Pouring Water/pouring_water_lower_brightness.MOV",
+      "title": "Pouring water - Lower brightness",
+      "source_sha256": "2f115f5c716e7160aa7805d1cd5c0af0e7b9186601b103d134ab3b9a6f07f45c",
+      "size_bytes": 13037715,
+      "group": "original"
+    },
+    {
+      "stem": "pouring_water_reference_video",
+      "relative_path": "Videos/01 Pouring Water/pouring_water_reference_video.MOV",
+      "title": "Pouring water - Reference video",
+      "source_sha256": "9d67bbefd204893b761f4c64ebfcb25bc07b377de305180899742be6ed4b1b34",
+      "size_bytes": 15192349,
+      "group": "original"
+    },
+    {
+      "stem": "pouring_water_zoom_in",
+      "relative_path": "Videos/01 Pouring Water/pouring_water_zoom_in.MOV",
+      "title": "Pouring water - Zoomed in",
+      "source_sha256": "d3a8b2c332199c26ee316eedaa91b17dfebb48f04afcf88bc301fe32a90a3ff8",
+      "size_bytes": 17830569,
+      "group": "original"
+    },
+    {
+      "stem": "fast_movement_angle",
+      "relative_path": "Videos/02 Fast movement/fast_movement_angle.mp4",
+      "title": "Fast movement - Camera angle adjustment",
+      "source_sha256": "a55a5fe8586ebb2c001a72bc23dcb70ab9873ee5781570fb80a6a24768a17caa",
+      "size_bytes": 742665,
+      "group": "original"
+    },
+    {
+      "stem": "fast_movement_background",
+      "relative_path": "Videos/02 Fast movement/fast_movement_background.mp4",
+      "title": "Fast movement - Background adjustment",
+      "source_sha256": "95f97e9348e768a34e14480635b30a0e1da902552feecc6509b62eae7895fb2b",
+      "size_bytes": 793296,
+      "group": "original"
+    },
+    {
+      "stem": "fast_movement_baseline",
+      "relative_path": "Videos/02 Fast movement/fast_movement_baseline.mp4",
+      "title": "Fast movement - Baseline",
+      "source_sha256": "8e6d560f0ecc0d0c9de9395e46d0f4dd3de719c8c88d1b44e00cbabd705be488",
+      "size_bytes": 835142,
+      "group": "original"
+    },
+    {
+      "stem": "fast_movement_focus",
+      "relative_path": "Videos/02 Fast movement/fast_movement_focus.mp4",
+      "title": "Fast movement - Focus adjustment",
+      "source_sha256": "07d6703f7e4c5975db08e7b30c93c38c2eb13bd6baee4af0239b7405bcb76d25",
+      "size_bytes": 1143838,
+      "group": "original"
+    },
+    {
+      "stem": "fast_movement_light",
+      "relative_path": "Videos/02 Fast movement/fast_movement_light.mp4",
+      "title": "Fast movement - Lighting adjustment",
+      "source_sha256": "ed8e37f90ceede3dda7e1be386f89b03e22258a4c5a93d0109885ece26c4b641",
+      "size_bytes": 964974,
+      "group": "original"
+    },
+    {
+      "stem": "fast_movement_music",
+      "relative_path": "Videos/02 Fast movement/fast_movement_music.mp4",
+      "title": "Fast movement - Background music",
+      "source_sha256": "0a3f6f742b45a7241ecb9c0ef264b72ef2399f35e11b3c73be57ca5021315221",
+      "size_bytes": 674269,
+      "group": "original"
+    },
+    {
+      "stem": "typing_add_bgm",
+      "relative_path": "Videos/03 Typing/typing_add_bgm.MOV",
+      "title": "Typing - Added background music",
+      "source_sha256": "7776c4fc05374f25516b6b08526559abbe3db6aa4f52127bdc2af9c8cbabe90a",
+      "size_bytes": 20835411,
+      "group": "original"
+    },
+    {
+      "stem": "typing_different_angle",
+      "relative_path": "Videos/03 Typing/typing_different_angle.MOV",
+      "title": "Typing - Different camera angle",
+      "source_sha256": "2c661dc831ecffddcf649841e58e513cf894555db3eb9bca0eacea46e41e73bc",
+      "size_bytes": 16303687,
+      "group": "original"
+    },
+    {
+      "stem": "typing_different_scene",
+      "relative_path": "Videos/03 Typing/typing_different_scene.MOV",
+      "title": "Typing - Different scene",
+      "source_sha256": "d5a76367a36d5cdef7bc867da96e2e61f23a78185e1dad0b849b7b1b2dc49a14",
+      "size_bytes": 19356561,
+      "group": "original"
+    },
+    {
+      "stem": "typing_lower_brightness",
+      "relative_path": "Videos/03 Typing/typing_lower_brightness.MOV",
+      "title": "Typing - Lower brightness",
+      "source_sha256": "2a3c21cda38efe9c5b72a5b732d5896269d14d5e3bdef3af33c05040519fa417",
+      "size_bytes": 18189280,
+      "group": "original"
+    },
+    {
+      "stem": "typing_reference_video",
+      "relative_path": "Videos/03 Typing/typing_reference_video.MOV",
+      "title": "Typing - Reference video",
+      "source_sha256": "61120c4014e9cfde317a02741d0a17bafd8a23777f206839991344dbddda5d12",
+      "size_bytes": 19030907,
+      "group": "original"
+    },
+    {
+      "stem": "typing_zoom_in",
+      "relative_path": "Videos/03 Typing/typing_zoom_in.MOV",
+      "title": "Typing - Zoomed in",
+      "source_sha256": "e506c7bad13cbb516d3212f509876d1a9fcc45e8b80e9293eae36b81efd9698e",
+      "size_bytes": 13161194,
+      "group": "original"
+    },
+    {
+      "stem": "stirring_angle",
+      "relative_path": "Videos/04 Stirring/stirring_angle.mp4",
+      "title": "Stirring - Camera angle adjustment",
+      "source_sha256": "df0f3d3d09538cf48cb36fac2c27ccf3f73da0804819e8737f8a1891c2dfca19",
+      "size_bytes": 1455186,
+      "group": "original"
+    },
+    {
+      "stem": "stirring_background",
+      "relative_path": "Videos/04 Stirring/stirring_background.mp4",
+      "title": "Stirring - Background adjustment",
+      "source_sha256": "1e7855c9cda49ce06139c2d7725529bd4496fca970e57b4bd95e21464f7e4111",
+      "size_bytes": 1334767,
+      "group": "original"
+    },
+    {
+      "stem": "stirring_baseline",
+      "relative_path": "Videos/04 Stirring/stirring_baseline.mp4",
+      "title": "Stirring - Baseline",
+      "source_sha256": "27ed74e8fed85fd1456bb51105429ccb8332c5cbe51453bb54fc5004e896f4d3",
+      "size_bytes": 1353855,
+      "group": "original"
+    },
+    {
+      "stem": "stirring_focus",
+      "relative_path": "Videos/04 Stirring/stirring_focus.mp4",
+      "title": "Stirring - Focus adjustment",
+      "source_sha256": "bd9467513883b520ad3451d330d32a33141df4c6f9935e0729e4cec02e3faf3c",
+      "size_bytes": 1751045,
+      "group": "original"
+    },
+    {
+      "stem": "stirring_light",
+      "relative_path": "Videos/04 Stirring/stirring_light.mp4",
+      "title": "Stirring - Lighting adjustment",
+      "source_sha256": "5d2c32d7b8c91f8c14e2fb9683c95b0604ddc36311c07f0ee826dab38575de0d",
+      "size_bytes": 1305536,
+      "group": "original"
+    },
+    {
+      "stem": "stirring_music",
+      "relative_path": "Videos/04 Stirring/stirring_music.mp4",
+      "title": "Stirring - Background music",
+      "source_sha256": "7cb67ca351fd639a16ce667aac15f2588b54d2bc343293153e3fc0aa6d913414",
+      "size_bytes": 1480375,
+      "group": "original"
+    },
+    {
+      "stem": "crumpling_paper_add_bgm",
+      "relative_path": "Videos/05 Crumpling paper/crumpling_paper_add_bgm.MOV",
+      "title": "Crumpling paper - Added background music",
+      "source_sha256": "6f20e21eb22b051c179d6189d15f874898375add0264ba430c170868aafc5f34",
+      "size_bytes": 15839491,
+      "group": "original"
+    },
+    {
+      "stem": "crumpling_paper_different_angle",
+      "relative_path": "Videos/05 Crumpling paper/crumpling_paper_different_angle.MOV",
+      "title": "Crumpling paper - Different camera angle",
+      "source_sha256": "5231491ec155db9b8cfbcdfa45a6ff61a9ddb3602f76b6e661e5878c2f07c1fa",
+      "size_bytes": 15797488,
+      "group": "original"
+    },
+    {
+      "stem": "crumpling_paper_different_scene",
+      "relative_path": "Videos/05 Crumpling paper/crumpling_paper_different_scene.MOV",
+      "title": "Crumpling paper - Different scene",
+      "source_sha256": "9901454a1914d9d8105460acdfd6ca1e8aec274aa52c2f2f0f018d309d80c7ab",
+      "size_bytes": 16610540,
+      "group": "original"
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness",
+      "relative_path": "Videos/05 Crumpling paper/crumpling_paper_lower_brightness.MOV",
+      "title": "Crumpling paper - Lower brightness",
+      "source_sha256": "0d544854e712fc783b6f790030b00ba6798de9cce987e995866475c21faf0e6c",
+      "size_bytes": 22414742,
+      "group": "original"
+    },
+    {
+      "stem": "crumpling_paper_reference_video",
+      "relative_path": "Videos/05 Crumpling paper/crumpling_paper_reference_video.MOV",
+      "title": "Crumpling paper - Reference video",
+      "source_sha256": "e15018db2c7dba4ede63c4d8c875d20a1582c1e9eb40581b36743dab530acb0f",
+      "size_bytes": 13060496,
+      "group": "original"
+    },
+    {
+      "stem": "crumpling_paper_zoom_in",
+      "relative_path": "Videos/05 Crumpling paper/crumpling_paper_zoom_in.MOV",
+      "title": "Crumpling paper - Zoomed in",
+      "source_sha256": "af7e476235201f40d82f5eb760748b29285eb763036b709fe2d4d60b66efd9cc",
+      "size_bytes": 14278116,
+      "group": "original"
+    },
+    {
+      "stem": "turning_pages_angle",
+      "relative_path": "Videos/06 Turning pages/turning_pages_angle.mp4",
+      "title": "Turning pages - Camera angle adjustment",
+      "source_sha256": "81afba5b2f67787d19c2124d045aca6e4ed724ed0afcd52a025f4af140587a7b",
+      "size_bytes": 1946351,
+      "group": "original"
+    },
+    {
+      "stem": "turning_pages_background",
+      "relative_path": "Videos/06 Turning pages/turning_pages_background.mp4",
+      "title": "Turning pages - Background adjustment",
+      "source_sha256": "5636aae25b37f48e1c282ccbab93fb4a2f964b445802fbfaf00435c3043b9cd9",
+      "size_bytes": 2058401,
+      "group": "original"
+    },
+    {
+      "stem": "turning_pages_baseline",
+      "relative_path": "Videos/06 Turning pages/turning_pages_baseline.mp4",
+      "title": "Turning pages - Baseline",
+      "source_sha256": "3ce56e418ccffdd8a2df8946bf3cb7d5d0913803c0ed61024f5a0c58e16c7455",
+      "size_bytes": 1746023,
+      "group": "original"
+    },
+    {
+      "stem": "turning_pages_focus",
+      "relative_path": "Videos/06 Turning pages/turning_pages_focus.mp4",
+      "title": "Turning pages - Focus adjustment",
+      "source_sha256": "2cb9ed74b14b18d2744feab35d71ee663229ebfb304f9503f94a5b0bc1b54dde",
+      "size_bytes": 2131810,
+      "group": "original"
+    },
+    {
+      "stem": "turning_pages_light",
+      "relative_path": "Videos/06 Turning pages/turning_pages_light.mp4",
+      "title": "Turning pages - Lighting adjustment",
+      "source_sha256": "d8c2b817d183911424c7ccf6eaf63a7e56aac24e955d90d07b72f880fcbe99d8",
+      "size_bytes": 1916495,
+      "group": "original"
+    },
+    {
+      "stem": "turning_pages_music",
+      "relative_path": "Videos/06 Turning pages/turning_pages_music.mp4",
+      "title": "Turning pages - Background music",
+      "source_sha256": "3fd4d26395b328380c645a814ab59d547444222ad1439fa0e789d3bd5523c140",
+      "size_bytes": 1994704,
+      "group": "original"
+    },
+    {
+      "stem": "pouring_water_add_bgm_aud_d",
+      "relative_path": "Videos/degraded/audio/01 Pouring Water/pouring_water_add_bgm_aud_d.MOV",
+      "title": "Pouring water - Added background music",
+      "source_sha256": "749430f7e0051488a7164c479bdf3a2ed0a22b41f6f9400a387b5110c19b7cc7",
+      "size_bytes": 23756745,
+      "group": "audio"
+    },
+    {
+      "stem": "pouring_water_different_angle_aud_d",
+      "relative_path": "Videos/degraded/audio/01 Pouring Water/pouring_water_different_angle_aud_d.MOV",
+      "title": "Pouring water - Different camera angle",
+      "source_sha256": "3eb4637b88201ba6e32585706c56552c9bb08302a4960b94fcde0d71b14f2765",
+      "size_bytes": 16983299,
+      "group": "audio"
+    },
+    {
+      "stem": "pouring_water_different_scene_aud_d",
+      "relative_path": "Videos/degraded/audio/01 Pouring Water/pouring_water_different_scene_aud_d.MOV",
+      "title": "Pouring water - Different scene",
+      "source_sha256": "5d3119595cf5ebae4f34791c618a2d66de6adb54ee0d3b91893ef3b9edb0af22",
+      "size_bytes": 23134128,
+      "group": "audio"
+    },
+    {
+      "stem": "pouring_water_lower_brightness_aud_d",
+      "relative_path": "Videos/degraded/audio/01 Pouring Water/pouring_water_lower_brightness_aud_d.MOV",
+      "title": "Pouring water - Lower brightness",
+      "source_sha256": "f6e8562b8b1aef4ed7a276c3e11d5b1671d5adbea1d62c4aa5d097ce9b2a7ade",
+      "size_bytes": 14914206,
+      "group": "audio"
+    },
+    {
+      "stem": "pouring_water_reference_video_aud_d",
+      "relative_path": "Videos/degraded/audio/01 Pouring Water/pouring_water_reference_video_aud_d.MOV",
+      "title": "Pouring water - Reference video",
+      "source_sha256": "bfe7009aa0783f111dfeade239a1fcad968c9d2902f1760b4f9f5cb5830e216b",
+      "size_bytes": 16879091,
+      "group": "audio"
+    },
+    {
+      "stem": "pouring_water_zoom_in_aud_d",
+      "relative_path": "Videos/degraded/audio/01 Pouring Water/pouring_water_zoom_in_aud_d.MOV",
+      "title": "Pouring water - Zoomed in",
+      "source_sha256": "9cc1d166e079c1242cd65356befae7a512b3bc8a986ff2880d8dd4a82cd4890d",
+      "size_bytes": 19820121,
+      "group": "audio"
+    },
+    {
+      "stem": "fast_movement_angle_aud_d",
+      "relative_path": "Videos/degraded/audio/02 Fast movement/fast_movement_angle_aud_d.mp4",
+      "title": "Fast movement - Camera angle adjustment",
+      "source_sha256": "6916bc7edc1b726427c1b18b06853248740b5b6783d056153aa74cf97a5fd352",
+      "size_bytes": 1204428,
+      "group": "audio"
+    },
+    {
+      "stem": "fast_movement_background_aud_d",
+      "relative_path": "Videos/degraded/audio/02 Fast movement/fast_movement_background_aud_d.mp4",
+      "title": "Fast movement - Background adjustment",
+      "source_sha256": "a4040f7b0652a346a3f7633af23fdc446bcf96ab8ceef7ffa7494fe9c33b67b8",
+      "size_bytes": 1248113,
+      "group": "audio"
+    },
+    {
+      "stem": "fast_movement_baseline_aud_d",
+      "relative_path": "Videos/degraded/audio/02 Fast movement/fast_movement_baseline_aud_d.mp4",
+      "title": "Fast movement - Baseline",
+      "source_sha256": "928c55bed59121993b4d518694c1b5b773be2cfc12c6acb5ace0a62a2503cd4f",
+      "size_bytes": 1293114,
+      "group": "audio"
+    },
+    {
+      "stem": "fast_movement_focus_aud_d",
+      "relative_path": "Videos/degraded/audio/02 Fast movement/fast_movement_focus_aud_d.mp4",
+      "title": "Fast movement - Focus adjustment",
+      "source_sha256": "6a6b79eaaa894ac36f3b0d0916c8900de2c8ea6a62b7e03cbca76cf8fd19f212",
+      "size_bytes": 1617606,
+      "group": "audio"
+    },
+    {
+      "stem": "fast_movement_light_aud_d",
+      "relative_path": "Videos/degraded/audio/02 Fast movement/fast_movement_light_aud_d.mp4",
+      "title": "Fast movement - Lighting adjustment",
+      "source_sha256": "8bdec4ebf95c7f4d1b34eac10177e93ea9e856f254cb2959744f4b3239b1304c",
+      "size_bytes": 1358617,
+      "group": "audio"
+    },
+    {
+      "stem": "fast_movement_music_aud_d",
+      "relative_path": "Videos/degraded/audio/02 Fast movement/fast_movement_music_aud_d.mp4",
+      "title": "Fast movement - Background music",
+      "source_sha256": "9086437bf66dcf2f6b9f3a9f6b07e80cc60b4c1ceb9c3de817173997d364db32",
+      "size_bytes": 1128876,
+      "group": "audio"
+    },
+    {
+      "stem": "typing_add_bgm_aud_d",
+      "relative_path": "Videos/degraded/audio/03 Typing/typing_add_bgm_aud_d.MOV",
+      "title": "Typing - Added background music",
+      "source_sha256": "99bd4311e643a94f5cff2010034fe619925b4f11c98f6d838d71ac0202b81a15",
+      "size_bytes": 22979137,
+      "group": "audio"
+    },
+    {
+      "stem": "typing_different_angle_aud_d",
+      "relative_path": "Videos/degraded/audio/03 Typing/typing_different_angle_aud_d.MOV",
+      "title": "Typing - Different camera angle",
+      "source_sha256": "f527e31e86c3b5d23637b5b7ed1c0349ec62db6487c52fefaeac0a6cbab8a3fc",
+      "size_bytes": 17839162,
+      "group": "audio"
+    },
+    {
+      "stem": "typing_different_scene_aud_d",
+      "relative_path": "Videos/degraded/audio/03 Typing/typing_different_scene_aud_d.MOV",
+      "title": "Typing - Different scene",
+      "source_sha256": "d34b55fc6f1701596f8482f1872247ecc5c4237d16b0b3531a3bc76506273f2d",
+      "size_bytes": 21045942,
+      "group": "audio"
+    },
+    {
+      "stem": "typing_lower_brightness_aud_d",
+      "relative_path": "Videos/degraded/audio/03 Typing/typing_lower_brightness_aud_d.MOV",
+      "title": "Typing - Lower brightness",
+      "source_sha256": "3161da9cafa234a52e5123dfa021be7d0ee9af5bc31f2786404da71f56145419",
+      "size_bytes": 19872583,
+      "group": "audio"
+    },
+    {
+      "stem": "typing_reference_video_aud_d",
+      "relative_path": "Videos/degraded/audio/03 Typing/typing_reference_video_aud_d.MOV",
+      "title": "Typing - Reference video",
+      "source_sha256": "b11cde4abe3a4f6516d6dc56b3f3c3a69a3eec186f4e52c5eb7989807af28322",
+      "size_bytes": 20697579,
+      "group": "audio"
+    },
+    {
+      "stem": "typing_zoom_in_aud_d",
+      "relative_path": "Videos/degraded/audio/03 Typing/typing_zoom_in_aud_d.MOV",
+      "title": "Typing - Zoomed in",
+      "source_sha256": "4d24b617334a7dc06b73e25b494ba1ea171a14fbdec5b6f0afcaa9c97dd794c9",
+      "size_bytes": 14317678,
+      "group": "audio"
+    },
+    {
+      "stem": "stirring_angle_aud_d",
+      "relative_path": "Videos/degraded/audio/04 Stirring/stirring_angle_aud_d.mp4",
+      "title": "Stirring - Camera angle adjustment",
+      "source_sha256": "cf105b71d3778c728127faf3727e1732062de2178f2a8c4b1ca6a0637a6360da",
+      "size_bytes": 2522074,
+      "group": "audio"
+    },
+    {
+      "stem": "stirring_background_aud_d",
+      "relative_path": "Videos/degraded/audio/04 Stirring/stirring_background_aud_d.mp4",
+      "title": "Stirring - Background adjustment",
+      "source_sha256": "3f2b5f9743c9f4d0a8498328a88e06083d20073d5543f14ff3f17a8712ebc72d",
+      "size_bytes": 2394710,
+      "group": "audio"
+    },
+    {
+      "stem": "stirring_baseline_aud_d",
+      "relative_path": "Videos/degraded/audio/04 Stirring/stirring_baseline_aud_d.mp4",
+      "title": "Stirring - Baseline",
+      "source_sha256": "ae6a3efee8cbc8c227bb9b072d238239abaf6c1784d15a4d530e2a361f6a080b",
+      "size_bytes": 2410747,
+      "group": "audio"
+    },
+    {
+      "stem": "stirring_focus_aud_d",
+      "relative_path": "Videos/degraded/audio/04 Stirring/stirring_focus_aud_d.mp4",
+      "title": "Stirring - Focus adjustment",
+      "source_sha256": "52cee090f60280aaddc7b906a8a335232acd1157144cbd063d62a474fb64e724",
+      "size_bytes": 2814497,
+      "group": "audio"
+    },
+    {
+      "stem": "stirring_light_aud_d",
+      "relative_path": "Videos/degraded/audio/04 Stirring/stirring_light_aud_d.mp4",
+      "title": "Stirring - Lighting adjustment",
+      "source_sha256": "3e2d1a76fdbfcf362c71192e68258f81edcec0af92f2467b3e2cf3f9e8f531f9",
+      "size_bytes": 2277518,
+      "group": "audio"
+    },
+    {
+      "stem": "stirring_music_aud_d",
+      "relative_path": "Videos/degraded/audio/04 Stirring/stirring_music_aud_d.mp4",
+      "title": "Stirring - Background music",
+      "source_sha256": "f5de992ab89cdcaa70340ea7f2ad9a96ed08056c420eff4d41c5311e6edc6522",
+      "size_bytes": 2659208,
+      "group": "audio"
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_aud_d",
+      "relative_path": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_add_bgm_aud_d.MOV",
+      "title": "Crumpling paper - Added background music",
+      "source_sha256": "ff61a4de365bde9802ef183851894ed52c056e63f056509a87ba2e1d5574c6a4",
+      "size_bytes": 17837202,
+      "group": "audio"
+    },
+    {
+      "stem": "crumpling_paper_different_angle_aud_d",
+      "relative_path": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_different_angle_aud_d.MOV",
+      "title": "Crumpling paper - Different camera angle",
+      "source_sha256": "54759125db0b6b6e811d76cf0036518a87b47992543b684debeb0001f31fdccc",
+      "size_bytes": 17845622,
+      "group": "audio"
+    },
+    {
+      "stem": "crumpling_paper_different_scene_aud_d",
+      "relative_path": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_different_scene_aud_d.MOV",
+      "title": "Crumpling paper - Different scene",
+      "source_sha256": "d899b70b2999d0cd0344cdf9037d5303006005b71637930707475c680fdcc97a",
+      "size_bytes": 18623082,
+      "group": "audio"
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness_aud_d",
+      "relative_path": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_lower_brightness_aud_d.MOV",
+      "title": "Crumpling paper - Lower brightness",
+      "source_sha256": "a18d15d2e35ce0253ff3cac1c4073389ba9dfb8b22c3cad66ab4d2ed1184ecc6",
+      "size_bytes": 24312428,
+      "group": "audio"
+    },
+    {
+      "stem": "crumpling_paper_reference_video_aud_d",
+      "relative_path": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_reference_video_aud_d.MOV",
+      "title": "Crumpling paper - Reference video",
+      "source_sha256": "4aa0f9ce781b240b02175cf4e65ff6cd4a60baa2a8dcb846b9b8f163b64bb356",
+      "size_bytes": 14698943,
+      "group": "audio"
+    },
+    {
+      "stem": "crumpling_paper_zoom_in_aud_d",
+      "relative_path": "Videos/degraded/audio/05 Crumpling paper/crumpling_paper_zoom_in_aud_d.MOV",
+      "title": "Crumpling paper - Zoomed in",
+      "source_sha256": "84e2514c35faf553462e7a215993ee0deaa604de904e7eab62487148f1e8993c",
+      "size_bytes": 16122449,
+      "group": "audio"
+    },
+    {
+      "stem": "turning_pages_angle_aud_d",
+      "relative_path": "Videos/degraded/audio/06 Turning pages/turning_pages_angle_aud_d.mp4",
+      "title": "Turning pages - Camera angle adjustment",
+      "source_sha256": "39a1a29d797287958da9f824726f090d58a487740ae736c532a6c68248f76f28",
+      "size_bytes": 2752791,
+      "group": "audio"
+    },
+    {
+      "stem": "turning_pages_background_aud_d",
+      "relative_path": "Videos/degraded/audio/06 Turning pages/turning_pages_background_aud_d.mp4",
+      "title": "Turning pages - Background adjustment",
+      "source_sha256": "6ce20da0ce2cf2f61f45052965a8dc05885285e3ed2e4f97e46278394a4345fa",
+      "size_bytes": 2948421,
+      "group": "audio"
+    },
+    {
+      "stem": "turning_pages_baseline_aud_d",
+      "relative_path": "Videos/degraded/audio/06 Turning pages/turning_pages_baseline_aud_d.mp4",
+      "title": "Turning pages - Baseline",
+      "source_sha256": "cd05cbd76072cae7ea2aeecc9bdc48ec025d6afc9dd3be3acbf338f6803dd342",
+      "size_bytes": 2673335,
+      "group": "audio"
+    },
+    {
+      "stem": "turning_pages_focus_aud_d",
+      "relative_path": "Videos/degraded/audio/06 Turning pages/turning_pages_focus_aud_d.mp4",
+      "title": "Turning pages - Focus adjustment",
+      "source_sha256": "faadebb2c5d23e4c90d1011e7e38c996bb47bc853dabf49829fe30dfe8c4b6c1",
+      "size_bytes": 2949694,
+      "group": "audio"
+    },
+    {
+      "stem": "turning_pages_light_aud_d",
+      "relative_path": "Videos/degraded/audio/06 Turning pages/turning_pages_light_aud_d.mp4",
+      "title": "Turning pages - Lighting adjustment",
+      "source_sha256": "7a355dfa97abb8a98c505e95361909268b6de04d215fc8d7d90c920873259029",
+      "size_bytes": 2837001,
+      "group": "audio"
+    },
+    {
+      "stem": "turning_pages_music_aud_d",
+      "relative_path": "Videos/degraded/audio/06 Turning pages/turning_pages_music_aud_d.mp4",
+      "title": "Turning pages - Background music",
+      "source_sha256": "30ecdcd9c7c9ec3ec95f06d564efe759a534217bd9872304213b017b77291cf4",
+      "size_bytes": 3088987,
+      "group": "audio"
+    },
+    {
+      "stem": "pouring_water_add_bgm_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/01 Pouring Water/pouring_water_add_bgm_vis_aud_d.MOV",
+      "title": "Pouring water - Added background music",
+      "source_sha256": "1b52bfdbb40a6a3358509515930497a5b3cb52dcb4d735b0b39e290725770eb7",
+      "size_bytes": 5535755,
+      "group": "dual"
+    },
+    {
+      "stem": "pouring_water_different_angle_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/01 Pouring Water/pouring_water_different_angle_vis_aud_d.MOV",
+      "title": "Pouring water - Different camera angle",
+      "source_sha256": "356479f14d7184c03598daa31aca6096ed527ab453eb198b30b21470a0da7ddd",
+      "size_bytes": 4301097,
+      "group": "dual"
+    },
+    {
+      "stem": "pouring_water_different_scene_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/01 Pouring Water/pouring_water_different_scene_vis_aud_d.MOV",
+      "title": "Pouring water - Different scene",
+      "source_sha256": "304d62a3f907afd30708c9796ed504307eb67f9c23171cb592e7a3307b095053",
+      "size_bytes": 5477716,
+      "group": "dual"
+    },
+    {
+      "stem": "pouring_water_lower_brightness_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/01 Pouring Water/pouring_water_lower_brightness_vis_aud_d.MOV",
+      "title": "Pouring water - Lower brightness",
+      "source_sha256": "6b4753f9076d3a96524a95b5fe91dbe9571b63bd88e9274b61b1df2bd2bba7ff",
+      "size_bytes": 4216957,
+      "group": "dual"
+    },
+    {
+      "stem": "pouring_water_reference_video_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/01 Pouring Water/pouring_water_reference_video_vis_aud_d.MOV",
+      "title": "Pouring water - Reference video",
+      "source_sha256": "70d2b138d90ef3047936958d157ea9a1895d246a10774815dbdfdd18d016e0a7",
+      "size_bytes": 4219888,
+      "group": "dual"
+    },
+    {
+      "stem": "pouring_water_zoom_in_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/01 Pouring Water/pouring_water_zoom_in_vis_aud_d.MOV",
+      "title": "Pouring water - Zoomed in",
+      "source_sha256": "282c31c6c2ff505c66881901dfa39a37140efd678495af21e091b15b6facfe1f",
+      "size_bytes": 5765416,
+      "group": "dual"
+    },
+    {
+      "stem": "fast_movement_angle_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/02 Fast movement/fast_movement_angle_vis_aud_d.mp4",
+      "title": "Fast movement - Camera angle adjustment",
+      "source_sha256": "c10e4fa71cad5bc22919f926a6ebafdb8e64d134114b2c791a0b0c916f31d4e8",
+      "size_bytes": 2408217,
+      "group": "dual"
+    },
+    {
+      "stem": "fast_movement_background_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/02 Fast movement/fast_movement_background_vis_aud_d.mp4",
+      "title": "Fast movement - Background adjustment",
+      "source_sha256": "917d2076cb5a423157f1b04cd119530a75bac85daccfecfb282a8f018d0fa69f",
+      "size_bytes": 1993533,
+      "group": "dual"
+    },
+    {
+      "stem": "fast_movement_baseline_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/02 Fast movement/fast_movement_baseline_vis_aud_d.mp4",
+      "title": "Fast movement - Baseline",
+      "source_sha256": "a9c359a8f1fc10c3a7e72c8f0dd8fc88fdeb4cf192186c834bf26bd05eb1462d",
+      "size_bytes": 2606558,
+      "group": "dual"
+    },
+    {
+      "stem": "fast_movement_focus_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/02 Fast movement/fast_movement_focus_vis_aud_d.mp4",
+      "title": "Fast movement - Focus adjustment",
+      "source_sha256": "1bb0cfff4f48f5c24d96fa6a26ad83b978c575ca74edfd89f498adac7df052ee",
+      "size_bytes": 2803930,
+      "group": "dual"
+    },
+    {
+      "stem": "fast_movement_light_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/02 Fast movement/fast_movement_light_vis_aud_d.mp4",
+      "title": "Fast movement - Lighting adjustment",
+      "source_sha256": "8c35ad6e4b1439fdcb98c66cedd8ff43c30df7e32314e3c01ba3cd1c94a3a6d6",
+      "size_bytes": 2390445,
+      "group": "dual"
+    },
+    {
+      "stem": "fast_movement_music_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/02 Fast movement/fast_movement_music_vis_aud_d.mp4",
+      "title": "Fast movement - Background music",
+      "source_sha256": "896e270f95e750ac91de3ab34344e321a65134094c746b93fa81a5652f4e16c4",
+      "size_bytes": 2241621,
+      "group": "dual"
+    },
+    {
+      "stem": "typing_add_bgm_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/03 Typing/typing_add_bgm_vis_aud_d.MOV",
+      "title": "Typing - Added background music",
+      "source_sha256": "189cbfd7f348a15fccf9f300508b365df04558ab315b9362d9f8da2ca12824a8",
+      "size_bytes": 5204396,
+      "group": "dual"
+    },
+    {
+      "stem": "typing_different_angle_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/03 Typing/typing_different_angle_vis_aud_d.MOV",
+      "title": "Typing - Different camera angle",
+      "source_sha256": "897a60d76c7e5bdde0daeef3f8d1bbc7ac1c5c295f6be62ca15ff63a4c33d64e",
+      "size_bytes": 4469110,
+      "group": "dual"
+    },
+    {
+      "stem": "typing_different_scene_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/03 Typing/typing_different_scene_vis_aud_d.MOV",
+      "title": "Typing - Different scene",
+      "source_sha256": "a1d824c435b29275f424d722209828472ad5f0780591baa06ac0211be6f402a1",
+      "size_bytes": 5313887,
+      "group": "dual"
+    },
+    {
+      "stem": "typing_lower_brightness_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/03 Typing/typing_lower_brightness_vis_aud_d.MOV",
+      "title": "Typing - Lower brightness",
+      "source_sha256": "4141ecdbbc7e3cafa48d6fc996267dafe41a5b0f5569ad757dd9e0f1a7ed148f",
+      "size_bytes": 4412877,
+      "group": "dual"
+    },
+    {
+      "stem": "typing_reference_video_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/03 Typing/typing_reference_video_vis_aud_d.MOV",
+      "title": "Typing - Reference video",
+      "source_sha256": "a04b715b40d7fd6cf7bb16f2aed99145840d4de85af8afdb471dbe924dc34109",
+      "size_bytes": 4197381,
+      "group": "dual"
+    },
+    {
+      "stem": "typing_zoom_in_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/03 Typing/typing_zoom_in_vis_aud_d.MOV",
+      "title": "Typing - Zoomed in",
+      "source_sha256": "cb4888cdad57a8c922acd232de1489ae8e80ebe594dadebc0a7f34efe9f3302d",
+      "size_bytes": 4007469,
+      "group": "dual"
+    },
+    {
+      "stem": "stirring_angle_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/04 Stirring/stirring_angle_vis_aud_d.mp4",
+      "title": "Stirring - Camera angle adjustment",
+      "source_sha256": "b045a8ee1f0d5d1f96c598f91f457fefa9c2b473863b05b964a9f10bd528d64b",
+      "size_bytes": 3655262,
+      "group": "dual"
+    },
+    {
+      "stem": "stirring_background_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/04 Stirring/stirring_background_vis_aud_d.mp4",
+      "title": "Stirring - Background adjustment",
+      "source_sha256": "67287ab59cd472ef58c2304accd2a00cdf207ee971e601162abebaecd121c1a2",
+      "size_bytes": 3780511,
+      "group": "dual"
+    },
+    {
+      "stem": "stirring_baseline_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/04 Stirring/stirring_baseline_vis_aud_d.mp4",
+      "title": "Stirring - Baseline",
+      "source_sha256": "c36c12daa366ca4d1e431ab9ae12201a2f2617e8f1604986a037a164e187de1b",
+      "size_bytes": 4028003,
+      "group": "dual"
+    },
+    {
+      "stem": "stirring_focus_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/04 Stirring/stirring_focus_vis_aud_d.mp4",
+      "title": "Stirring - Focus adjustment",
+      "source_sha256": "2269ee448c9202b55102491403468ca767468e240127880282ab3f3ede03963e",
+      "size_bytes": 3918454,
+      "group": "dual"
+    },
+    {
+      "stem": "stirring_light_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/04 Stirring/stirring_light_vis_aud_d.mp4",
+      "title": "Stirring - Lighting adjustment",
+      "source_sha256": "333d8409ea7f675acf9e88684a0f6100054b8630961933ef25b266ec8223d736",
+      "size_bytes": 3964142,
+      "group": "dual"
+    },
+    {
+      "stem": "stirring_music_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/04 Stirring/stirring_music_vis_aud_d.mp4",
+      "title": "Stirring - Background music",
+      "source_sha256": "3acb333d7941b7b37c3869c56810c260ddeb25eecdd411bd595da88d2b7a4c81",
+      "size_bytes": 4200305,
+      "group": "dual"
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "title": "Crumpling paper - Added background music",
+      "source_sha256": "8beca69b20fad2167cd35ec33a44a9dfca6ddd4fbafd209965d8ebdf500d3bd7",
+      "size_bytes": 6674222,
+      "group": "dual"
+    },
+    {
+      "stem": "crumpling_paper_different_angle_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_different_angle_vis_aud_d.MOV",
+      "title": "Crumpling paper - Different camera angle",
+      "source_sha256": "417ef9406319c13304793c1c6dfad08c97905d1e2a738ffe03b80267fb42b006",
+      "size_bytes": 6641821,
+      "group": "dual"
+    },
+    {
+      "stem": "crumpling_paper_different_scene_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_different_scene_vis_aud_d.MOV",
+      "title": "Crumpling paper - Different scene",
+      "source_sha256": "00853b64fb99031d639092eccfbbf61177506c2d9c67f9614f310205182a2db3",
+      "size_bytes": 6795215,
+      "group": "dual"
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_lower_brightness_vis_aud_d.MOV",
+      "title": "Crumpling paper - Lower brightness",
+      "source_sha256": "7e823975fa0bd889a48cf7af4274a3621cc4380d26771488d75c3ee696139def",
+      "size_bytes": 5812592,
+      "group": "dual"
+    },
+    {
+      "stem": "crumpling_paper_reference_video_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_reference_video_vis_aud_d.MOV",
+      "title": "Crumpling paper - Reference video",
+      "source_sha256": "4c9c1691b9bc7b9de4b8519b9d09b3b0a27e791c4820cbcf463bbf470602dbb9",
+      "size_bytes": 4876946,
+      "group": "dual"
+    },
+    {
+      "stem": "crumpling_paper_zoom_in_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/05 Crumpling paper/crumpling_paper_zoom_in_vis_aud_d.MOV",
+      "title": "Crumpling paper - Zoomed in",
+      "source_sha256": "60a1a66589c04e75cb6f31f04b101f799622fdc1cd4159009d28e9f922361333",
+      "size_bytes": 7502307,
+      "group": "dual"
+    },
+    {
+      "stem": "turning_pages_angle_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/06 Turning pages/turning_pages_angle_vis_aud_d.mp4",
+      "title": "Turning pages - Camera angle adjustment",
+      "source_sha256": "2cf4622a7cff076cca70c9f4fb3c832e6ea513a43876bf933131eb1b56b69b33",
+      "size_bytes": 3859339,
+      "group": "dual"
+    },
+    {
+      "stem": "turning_pages_background_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/06 Turning pages/turning_pages_background_vis_aud_d.mp4",
+      "title": "Turning pages - Background adjustment",
+      "source_sha256": "c8f26ff335facc3627522424e9c814cba187a902fe7ab7e7c57ff460a96a98ed",
+      "size_bytes": 4187238,
+      "group": "dual"
+    },
+    {
+      "stem": "turning_pages_baseline_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/06 Turning pages/turning_pages_baseline_vis_aud_d.mp4",
+      "title": "Turning pages - Baseline",
+      "source_sha256": "e3edaa5e3258da2c918de2c0326e5a97ac7cb486cd3ccce399ceba86b1686453",
+      "size_bytes": 3844474,
+      "group": "dual"
+    },
+    {
+      "stem": "turning_pages_focus_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/06 Turning pages/turning_pages_focus_vis_aud_d.mp4",
+      "title": "Turning pages - Focus adjustment",
+      "source_sha256": "6758663065719b680ba1bc76d3f38426b501ee0b25a726e971558bbcc5a87758",
+      "size_bytes": 3631667,
+      "group": "dual"
+    },
+    {
+      "stem": "turning_pages_light_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/06 Turning pages/turning_pages_light_vis_aud_d.mp4",
+      "title": "Turning pages - Lighting adjustment",
+      "source_sha256": "675dbbbf4118a17871722c73ec3947cda10e854ba37ce4eaf4f55e03f3e148a0",
+      "size_bytes": 4600953,
+      "group": "dual"
+    },
+    {
+      "stem": "turning_pages_music_vis_aud_d",
+      "relative_path": "Videos/degraded/dual/06 Turning pages/turning_pages_music_vis_aud_d.mp4",
+      "title": "Turning pages - Background music",
+      "source_sha256": "a744f9faccb72bb3383549284dd377d8a0525cce1ac3f63f695653f889107af0",
+      "size_bytes": 4473716,
+      "group": "dual"
+    },
+    {
+      "stem": "pouring_water_add_bgm_vis_d",
+      "relative_path": "Videos/degraded/visual/01 Pouring Water/pouring_water_add_bgm_vis_d.MOV",
+      "title": "Pouring water - Added background music",
+      "source_sha256": "e879a6a815dc59b5e6336015f48194395edc7b7cf224bca20ff4285362cdb451",
+      "size_bytes": 2927923,
+      "group": "visual"
+    },
+    {
+      "stem": "pouring_water_different_angle_vis_d",
+      "relative_path": "Videos/degraded/visual/01 Pouring Water/pouring_water_different_angle_vis_d.MOV",
+      "title": "Pouring water - Different camera angle",
+      "source_sha256": "e1517bd22e84af11fa901c3f6b1c5f7741eda8ae69563497ca28c92c6db5dc74",
+      "size_bytes": 2596260,
+      "group": "visual"
+    },
+    {
+      "stem": "pouring_water_different_scene_vis_d",
+      "relative_path": "Videos/degraded/visual/01 Pouring Water/pouring_water_different_scene_vis_d.MOV",
+      "title": "Pouring water - Different scene",
+      "source_sha256": "e391550e0b7efc4e8e6e9b36420daf0eb7bc80933ccec47c533d2c0b098f19a4",
+      "size_bytes": 3117842,
+      "group": "visual"
+    },
+    {
+      "stem": "pouring_water_lower_brightness_vis_d",
+      "relative_path": "Videos/degraded/visual/01 Pouring Water/pouring_water_lower_brightness_vis_d.MOV",
+      "title": "Pouring water - Lower brightness",
+      "source_sha256": "5e74b3cc664d4426281f75f2ee3afa9245448f17b14e68b61f8f7e2e95e36c6d",
+      "size_bytes": 2236337,
+      "group": "visual"
+    },
+    {
+      "stem": "pouring_water_reference_video_vis_d",
+      "relative_path": "Videos/degraded/visual/01 Pouring Water/pouring_water_reference_video_vis_d.MOV",
+      "title": "Pouring water - Reference video",
+      "source_sha256": "c7e75208f85eeee30258f8f0c1afc1b507f8de240ee6dad6b8d57e81a8b74464",
+      "size_bytes": 2439320,
+      "group": "visual"
+    },
+    {
+      "stem": "pouring_water_zoom_in_vis_d",
+      "relative_path": "Videos/degraded/visual/01 Pouring Water/pouring_water_zoom_in_vis_d.MOV",
+      "title": "Pouring water - Zoomed in",
+      "source_sha256": "41d3090e8c8b6cfda9d5422ca6d4372da8dfe8ce547d9f9a265b87fbd6b4fb48",
+      "size_bytes": 3670957,
+      "group": "visual"
+    },
+    {
+      "stem": "fast_movement_angle_vis_d",
+      "relative_path": "Videos/degraded/visual/02 Fast movement/fast_movement_angle_vis_d.mp4",
+      "title": "Fast movement - Camera angle adjustment",
+      "source_sha256": "a039f2e3650f7a839d86cac82a0f84242e464657a299dccdafd3a8882b09e1c6",
+      "size_bytes": 1949437,
+      "group": "visual"
+    },
+    {
+      "stem": "fast_movement_background_vis_d",
+      "relative_path": "Videos/degraded/visual/02 Fast movement/fast_movement_background_vis_d.mp4",
+      "title": "Fast movement - Background adjustment",
+      "source_sha256": "0409d623664374f08d4f71b91c057a73ad5fbfb9ad2a0cd0e7289bf08f467d35",
+      "size_bytes": 1541884,
+      "group": "visual"
+    },
+    {
+      "stem": "fast_movement_baseline_vis_d",
+      "relative_path": "Videos/degraded/visual/02 Fast movement/fast_movement_baseline_vis_d.mp4",
+      "title": "Fast movement - Baseline",
+      "source_sha256": "b37d8fea4b5ae849c39c715180887e48a42c049527763b980386d1366ddef364",
+      "size_bytes": 2151575,
+      "group": "visual"
+    },
+    {
+      "stem": "fast_movement_focus_vis_d",
+      "relative_path": "Videos/degraded/visual/02 Fast movement/fast_movement_focus_vis_d.mp4",
+      "title": "Fast movement - Focus adjustment",
+      "source_sha256": "32ea8c996a517737aac80e06cef14d7c208a493a8c2c99b0d35f42fe6b4c544c",
+      "size_bytes": 2333514,
+      "group": "visual"
+    },
+    {
+      "stem": "fast_movement_light_vis_d",
+      "relative_path": "Videos/degraded/visual/02 Fast movement/fast_movement_light_vis_d.mp4",
+      "title": "Fast movement - Lighting adjustment",
+      "source_sha256": "1e3d861d02694d3971985cc18ceabcc3948eee01ba3a9410d2b05c626d6559e2",
+      "size_bytes": 1999556,
+      "group": "visual"
+    },
+    {
+      "stem": "fast_movement_music_vis_d",
+      "relative_path": "Videos/degraded/visual/02 Fast movement/fast_movement_music_vis_d.mp4",
+      "title": "Fast movement - Background music",
+      "source_sha256": "0a970055d1fc2f5b278b9e4381093391d035441d728f775f0f61b48335cf419f",
+      "size_bytes": 1789300,
+      "group": "visual"
+    },
+    {
+      "stem": "typing_add_bgm_vis_d",
+      "relative_path": "Videos/degraded/visual/03 Typing/typing_add_bgm_vis_d.MOV",
+      "title": "Typing - Added background music",
+      "source_sha256": "f166aaf0c49f60088e5f9271e5dd1757b57695b10f765a380c0b0b90cef226f2",
+      "size_bytes": 2941027,
+      "group": "visual"
+    },
+    {
+      "stem": "typing_different_angle_vis_d",
+      "relative_path": "Videos/degraded/visual/03 Typing/typing_different_angle_vis_d.MOV",
+      "title": "Typing - Different camera angle",
+      "source_sha256": "ce7481d37d6602f8e9d5a3ccbb9dc515ffedb113cbba19baadd7c4482e7bd5e5",
+      "size_bytes": 2835708,
+      "group": "visual"
+    },
+    {
+      "stem": "typing_different_scene_vis_d",
+      "relative_path": "Videos/degraded/visual/03 Typing/typing_different_scene_vis_d.MOV",
+      "title": "Typing - Different scene",
+      "source_sha256": "a8623d114803c51d3e4400e612e360dd4b4430d232d9286f0c94ae2683857b17",
+      "size_bytes": 3511726,
+      "group": "visual"
+    },
+    {
+      "stem": "typing_lower_brightness_vis_d",
+      "relative_path": "Videos/degraded/visual/03 Typing/typing_lower_brightness_vis_d.MOV",
+      "title": "Typing - Lower brightness",
+      "source_sha256": "0e98754e70d4592ad23be36ab61f3130b86f7bd92fe69d779abbb5cdb0d98431",
+      "size_bytes": 2622775,
+      "group": "visual"
+    },
+    {
+      "stem": "typing_reference_video_vis_d",
+      "relative_path": "Videos/degraded/visual/03 Typing/typing_reference_video_vis_d.MOV",
+      "title": "Typing - Reference video",
+      "source_sha256": "af6c01dc4e67802bdbc5af1181a88fcb77c72ec4a1ee1c318d18d8d2dca86cc4",
+      "size_bytes": 2419712,
+      "group": "visual"
+    },
+    {
+      "stem": "typing_zoom_in_vis_d",
+      "relative_path": "Videos/degraded/visual/03 Typing/typing_zoom_in_vis_d.MOV",
+      "title": "Typing - Zoomed in",
+      "source_sha256": "63ea30caac50117ed950d090cd519aede647bfc292033b43f0ec1cfcc1023fbc",
+      "size_bytes": 2769768,
+      "group": "visual"
+    },
+    {
+      "stem": "stirring_angle_vis_d",
+      "relative_path": "Videos/degraded/visual/04 Stirring/stirring_angle_vis_d.mp4",
+      "title": "Stirring - Camera angle adjustment",
+      "source_sha256": "5dc923ed87e0e29f94e185a2a95e7686ff8291c0c728dfaa9ea21e483f6b16bc",
+      "size_bytes": 2594089,
+      "group": "visual"
+    },
+    {
+      "stem": "stirring_background_vis_d",
+      "relative_path": "Videos/degraded/visual/04 Stirring/stirring_background_vis_d.mp4",
+      "title": "Stirring - Background adjustment",
+      "source_sha256": "fe796b92e050b9d3953ab4b61802a8fc0cde3fa9852e31cea13496ddac3d7c46",
+      "size_bytes": 2726347,
+      "group": "visual"
+    },
+    {
+      "stem": "stirring_baseline_vis_d",
+      "relative_path": "Videos/degraded/visual/04 Stirring/stirring_baseline_vis_d.mp4",
+      "title": "Stirring - Baseline",
+      "source_sha256": "1efa47d64bc60d248b3f0ddbd06bfca5e8a9e6ee98b1e4bb3a077845ae12bab5",
+      "size_bytes": 2976891,
+      "group": "visual"
+    },
+    {
+      "stem": "stirring_focus_vis_d",
+      "relative_path": "Videos/degraded/visual/04 Stirring/stirring_focus_vis_d.mp4",
+      "title": "Stirring - Focus adjustment",
+      "source_sha256": "39dfdd3e3771a9dbc6910631f5166bc9f2b476f6171cbe06d75eb9adcacff41f",
+      "size_bytes": 2860690,
+      "group": "visual"
+    },
+    {
+      "stem": "stirring_light_vis_d",
+      "relative_path": "Videos/degraded/visual/04 Stirring/stirring_light_vis_d.mp4",
+      "title": "Stirring - Lighting adjustment",
+      "source_sha256": "3028b5d9329a327e5cf44c4d6d2791417a0e0ab6b1b8f5e0fb50487471a21cca",
+      "size_bytes": 2997701,
+      "group": "visual"
+    },
+    {
+      "stem": "stirring_music_vis_d",
+      "relative_path": "Videos/degraded/visual/04 Stirring/stirring_music_vis_d.mp4",
+      "title": "Stirring - Background music",
+      "source_sha256": "19d8ea1b8c6d7c51141e35398476dde1049820792a02382b89b778ac499fc91e",
+      "size_bytes": 3027732,
+      "group": "visual"
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_vis_d",
+      "relative_path": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_add_bgm_vis_d.MOV",
+      "title": "Crumpling paper - Added background music",
+      "source_sha256": "a2937da1266c8830a38164c4a21d9a4ef20237b18f18fbc7270b2da036ae5a46",
+      "size_bytes": 4580131,
+      "group": "visual"
+    },
+    {
+      "stem": "crumpling_paper_different_angle_vis_d",
+      "relative_path": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_different_angle_vis_d.MOV",
+      "title": "Crumpling paper - Different camera angle",
+      "source_sha256": "69102a2aa8e5f554bcfbf7ed4187d2505eb564eab93f98cb970c43e40f56e8e9",
+      "size_bytes": 4496786,
+      "group": "visual"
+    },
+    {
+      "stem": "crumpling_paper_different_scene_vis_d",
+      "relative_path": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_different_scene_vis_d.MOV",
+      "title": "Crumpling paper - Different scene",
+      "source_sha256": "f1df93a193ac2a88d6b50c5215c31f0233ee41122e430d184189bfa068493c84",
+      "size_bytes": 4682539,
+      "group": "visual"
+    },
+    {
+      "stem": "crumpling_paper_lower_brightness_vis_d",
+      "relative_path": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_lower_brightness_vis_d.MOV",
+      "title": "Crumpling paper - Lower brightness",
+      "source_sha256": "83758d75795b3de049edf42de769b8b8f096e3b017e0c6f2ab2131f34f2b463c",
+      "size_bytes": 3814961,
+      "group": "visual"
+    },
+    {
+      "stem": "crumpling_paper_reference_video_vis_d",
+      "relative_path": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_reference_video_vis_d.MOV",
+      "title": "Crumpling paper - Reference video",
+      "source_sha256": "5db0e5a355c33e8e2d36ba5b465fe2cbaf4f04c7b244ec2fbcf2470cb67cf010",
+      "size_bytes": 3153932,
+      "group": "visual"
+    },
+    {
+      "stem": "crumpling_paper_zoom_in_vis_d",
+      "relative_path": "Videos/degraded/visual/05 Crumpling paper/crumpling_paper_zoom_in_vis_d.MOV",
+      "title": "Crumpling paper - Zoomed in",
+      "source_sha256": "421a474d6745d56772417770f6596c3113c0a45c12e1ee02922c86967f4c5d8a",
+      "size_bytes": 5570298,
+      "group": "visual"
+    },
+    {
+      "stem": "turning_pages_angle_vis_d",
+      "relative_path": "Videos/degraded/visual/06 Turning pages/turning_pages_angle_vis_d.mp4",
+      "title": "Turning pages - Camera angle adjustment",
+      "source_sha256": "7bac8e973b74ebcf85558ded418af2621779bcdc5041cc7b909570fd547d8eae",
+      "size_bytes": 3058344,
+      "group": "visual"
+    },
+    {
+      "stem": "turning_pages_background_vis_d",
+      "relative_path": "Videos/degraded/visual/06 Turning pages/turning_pages_background_vis_d.mp4",
+      "title": "Turning pages - Background adjustment",
+      "source_sha256": "e404a5d4f5eb1d06644ddd826ea83b61696633a5446578ac563cac8630d8c824",
+      "size_bytes": 3302661,
+      "group": "visual"
+    },
+    {
+      "stem": "turning_pages_baseline_vis_d",
+      "relative_path": "Videos/degraded/visual/06 Turning pages/turning_pages_baseline_vis_d.mp4",
+      "title": "Turning pages - Baseline",
+      "source_sha256": "d0f94ec237e39112bbaa2b81c3ef86e868a933eedc943b677554030cbaf9ee7c",
+      "size_bytes": 2922541,
+      "group": "visual"
+    },
+    {
+      "stem": "turning_pages_focus_vis_d",
+      "relative_path": "Videos/degraded/visual/06 Turning pages/turning_pages_focus_vis_d.mp4",
+      "title": "Turning pages - Focus adjustment",
+      "source_sha256": "78862bc9c2632615b7314dcd025d02a6e23a0b02c45886064c53641752b2c1ad",
+      "size_bytes": 2819228,
+      "group": "visual"
+    },
+    {
+      "stem": "turning_pages_light_vis_d",
+      "relative_path": "Videos/degraded/visual/06 Turning pages/turning_pages_light_vis_d.mp4",
+      "title": "Turning pages - Lighting adjustment",
+      "source_sha256": "3188c63c67240836bda388c6f17ad11781ca85603bb4911d98d3911cd2f1986f",
+      "size_bytes": 3685795,
+      "group": "visual"
+    },
+    {
+      "stem": "turning_pages_music_vis_d",
+      "relative_path": "Videos/degraded/visual/06 Turning pages/turning_pages_music_vis_d.mp4",
+      "title": "Turning pages - Background music",
+      "source_sha256": "33307e39a172baa73141cd776f18a66c0fe2460ea2ae5b12cb46e862ce328012",
+      "size_bytes": 3385079,
+      "group": "visual"
+    }
+  ]
+}
