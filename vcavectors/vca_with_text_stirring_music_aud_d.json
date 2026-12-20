@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "f5de992ab89cdcaa70340ea7f2ad9a96ed08056c420eff4d41c5311e6edc6522",
   "title": "Stirring - Background music",
-  "vector_sha256": "3026534182b3b61049fa831d6db3f1600b2f384c12791a8ab29b910fe9f39464",
+  "vector_sha256": "9be1b7b770f9650b5abaf7d702629efe2d4aa8ef704ffb9c88d390aecd032de1",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "eb2d872af71f71c56bf1b9a813497cb28eab596b5ef88a713829ee6567615237",
     "audio": "2ec307669d76197476317aa671296ebc411edff6b0729deefca1556ab0ee57a6",
-    "text": "70527069ec17249aa4bb56b464ca7250bc24079f7d3ed78b53630cacec78f120"
+    "text": "e22157aa8659e46cab603092bfda7219e163b31be23657008390c3001d6b49d7"
   }
 }

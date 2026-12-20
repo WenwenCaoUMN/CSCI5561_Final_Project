@@ -175,7 +175,7 @@ class QwenPipelineTests(unittest.TestCase):
         audio = np.zeros(128000, np.float32)
         encoder.prepare_segment(frames, audio, 8, self.config["spec"])
         kwargs = encoder.processor.call_args.kwargs
-        self.assertTrue(kwargs["use_audio_in_video"])
+        self.assertTrue(kwargs["videos_kwargs"]["use_audio_in_video"])
         self.assertIs(kwargs["audio"][0], audio)
         self.assertEqual(kwargs["audio_kwargs"]["max_length"], len(audio))
         self.assertEqual(kwargs["videos_kwargs"]["fps"], 0.5)

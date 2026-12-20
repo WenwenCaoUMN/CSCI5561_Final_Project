@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "d8c2b817d183911424c7ccf6eaf63a7e56aac24e955d90d07b72f880fcbe99d8",
   "title": "Turning pages - Lighting adjustment",
-  "vector_sha256": "488d5cd7c3bc9913d7a07e18990496fba0b2417ad6da1bebf0dfd6178c64f54f",
+  "vector_sha256": "3a8ed5357aa33f598dcb655c6034f9b6af107ca71ec2292246b406f489b27f99",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "0bcabaeb0a5889448df3d1f966d0a3ecf60f9485c10d83283292d8d96a2e7fc7",
     "audio": "f711e71f463db0016068bba410c87d39f79c9fa5e774af0aea1e0170ca686586",
-    "text": "e9b10bc551f31738d240b2faa52c412c82715ec4b14e6be913027b5bc994375a"
+    "text": "6e83b50ddf3df831963d55cf5a2dc99498dc749e9adfae478e3dbbfa37f38bec"
   }
 }

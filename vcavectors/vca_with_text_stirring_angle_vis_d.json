@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "5dc923ed87e0e29f94e185a2a95e7686ff8291c0c728dfaa9ea21e483f6b16bc",
   "title": "Stirring - Camera angle adjustment",
-  "vector_sha256": "5eff3c64430941ff45313e81839d6ad5c0f3238e4dc9a858f974c894b184880d",
+  "vector_sha256": "25b6a1e5e094d44f84b32e1bd21b86d04d07ae18d259bd8f5836ddd54a96fde7",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "1e75c6205683283709a65f8a460233035ca5bc95c418b4d4ea535041b0d70f38",
     "audio": "d4a20df837619eb58d71ad96762f831861954803bf74fb6fc6017a213967354e",
-    "text": "e5c20595a77cb77d0e0a9a06414d657ad64b3649264e1bce34470a50b9115b45"
+    "text": "f68a3c1434c12fe2b185195bfe05f36d7bdd7bf21c143b66faf49e41abd61e0a"
   }
 }

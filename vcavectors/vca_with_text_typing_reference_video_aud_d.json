@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "b11cde4abe3a4f6516d6dc56b3f3c3a69a3eec186f4e52c5eb7989807af28322",
   "title": "Typing - Reference video",
-  "vector_sha256": "b43073c6feb936b7ccd739d97dcd6ce5286635f16bd6bc27e6984d9b7c616884",
+  "vector_sha256": "797f82e360461273c66dd02688ea841cb9f6569c2fa789136b354d408fdc8246",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "baa11e537acef9f66186cb237ea0a67a13b90c1017b15aca344066e05dee59bc",
     "audio": "8398e6ae32d28b73893dbd22c19fed401544f3226188534de2ed9b25a57bc4b0",
-    "text": "235405b2f2740866402654b08500c29efecf806a3ff8c280c3d9111dc3edbb08"
+    "text": "d44c72f47a0168cdb46227fcff6416f8a6d35cbf115bb75fc8aaa8c49d8488ef"
   }
 }

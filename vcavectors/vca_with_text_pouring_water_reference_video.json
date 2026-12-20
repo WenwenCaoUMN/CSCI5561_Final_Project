@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "9d67bbefd204893b761f4c64ebfcb25bc07b377de305180899742be6ed4b1b34",
   "title": "Pouring water - Reference video",
-  "vector_sha256": "18b0c7c1c53d2e4df6cf085e7eaabc64be75b3beaabcdcd8847c030103abcf25",
+  "vector_sha256": "d3e53a1d4653dfbb81afb47af2050a3af0ac24eca8e78c25d5bb7c9cfea7baa2",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "5554add5b830d0dbb89cc337f6b4d533576824ebe1b525fe2315d774705bee25",
     "audio": "ed25a29f0c8daed46febe37fcc2090237b61411e117b2ae84f1a36bc67942064",
-    "text": "c4209cc7372d48040a6add287789844c8c2cbecbb81dcee436c0a85326fca2c9"
+    "text": "8126a8895e20c871bb4ce729b6ce5caaf8d5574545855b0f99bce63f67824b06"
   }
 }

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "ed8e37f90ceede3dda7e1be386f89b03e22258a4c5a93d0109885ece26c4b641",
   "title": "Fast movement - Lighting adjustment",
-  "vector_sha256": "622403021e2aef7be59dfdfa13d791d2e5e3894e74c232ded9ec68d3551e2b46",
+  "vector_sha256": "001c4b10cbe1658a7605f9840429c9efd144d5942cba00695890d79c71ec59e6",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "1b08db13f70f1987ac105082a9a54854e70abdb7b92d0587b65a4923db054512",
     "audio": "29f19db92418581a48b4200cb7fadfb63d5788c296cee1de3207d118f8d4b1e1",
-    "text": "da65b7f141236788807401857def15d204837b2c609874ba23d230f7874ac7d1"
+    "text": "f8e31cb9c5749f7ffed1a2cfdaf80540cc6903cba33721ea81d6b274149e9963"
   }
 }

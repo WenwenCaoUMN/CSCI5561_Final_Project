@@ -1,0 +1,187 @@
+[
+  {
+    "query": "water",
+    "mode": "semantic",
+    "count": 144,
+    "results": [
+      {
+        "filename": "pouring_water_different_angle.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8999999999999999,
+        "variant_count": 4
+      },
+      {
+        "filename": "pouring_water_lower_brightness.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8516666666666667,
+        "variant_count": 4
+      },
+      {
+        "filename": "pouring_water_zoom_in.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8422459893048129,
+        "variant_count": 4
+      },
+      {
+        "filename": "pouring_water_different_scene.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8184615384615386,
+        "variant_count": 4
+      },
+      {
+        "filename": "pouring_water_reference_video.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8020833333333333,
+        "variant_count": 4
+      }
+    ]
+  },
+  {
+    "query": "keyboard",
+    "mode": "semantic",
+    "count": 144,
+    "results": [
+      {
+        "filename": "typing_add_bgm.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.9055944055944056,
+        "variant_count": 4
+      },
+      {
+        "filename": "typing_reference_video.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8787878787878788,
+        "variant_count": 4
+      },
+      {
+        "filename": "fast_movement_focus.mp4",
+        "score_label": "Hybrid score",
+        "score": 0.8367003367003367,
+        "variant_count": 4
+      },
+      {
+        "filename": "typing_different_scene.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8274456521739131,
+        "variant_count": 4
+      },
+      {
+        "filename": "typing_lower_brightness.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8247126436781609,
+        "variant_count": 4
+      }
+    ]
+  },
+  {
+    "query": "pressing computer keys",
+    "mode": "semantic",
+    "count": 144,
+    "results": [
+      {
+        "filename": "typing_different_scene.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8777429467084639,
+        "variant_count": 4
+      },
+      {
+        "filename": "typing_add_bgm.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8679549114331723,
+        "variant_count": 4
+      },
+      {
+        "filename": "typing_zoom_in.MOV",
+        "score_label": "Hybrid score",
+        "score": 0.8666666666666666,
+        "variant_count": 4
+      },
+      {
+        "filename": "fast_movement_background.mp4",
+        "score_label": "Hybrid score",
+        "score": 0.3333333333333333,
+        "variant_count": 4
+      },
+      {
+        "filename": "fast_movement_focus.mp4",
+        "score_label": "Hybrid score",
+        "score": 0.3181818181818182,
+        "variant_count": 4
+      }
+    ]
+  },
+  {
+    "query": "water",
+    "mode": "semantic_raw",
+    "count": 144,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "score_label": "Similarity",
+        "score": 0.6198405027389526,
+        "variant_count": null
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "score_label": "Similarity",
+        "score": 0.6198405027389526,
+        "variant_count": null
+      },
+      {
+        "filename": "fast_movement_baseline.mp4",
+        "score_label": "Similarity",
+        "score": 0.6028844118118286,
+        "variant_count": null
+      },
+      {
+        "filename": "fast_movement_baseline_aud_d.mp4",
+        "score_label": "Similarity",
+        "score": 0.6028844118118286,
+        "variant_count": null
+      },
+      {
+        "filename": "crumpling_paper_different_angle_vis_d.MOV",
+        "score_label": "Similarity",
+        "score": 0.5861489772796631,
+        "variant_count": null
+      }
+    ]
+  },
+  {
+    "query": "water",
+    "mode": "keyword",
+    "count": 144,
+    "results": [
+      {
+        "filename": "pouring_water_add_bgm.MOV",
+        "score_label": "Keyword score",
+        "score": 2.0,
+        "variant_count": null
+      },
+      {
+        "filename": "pouring_water_different_angle.MOV",
+        "score_label": "Keyword score",
+        "score": 2.0,
+        "variant_count": null
+      },
+      {
+        "filename": "pouring_water_different_scene.MOV",
+        "score_label": "Keyword score",
+        "score": 2.0,
+        "variant_count": null
+      },
+      {
+        "filename": "pouring_water_lower_brightness.MOV",
+        "score_label": "Keyword score",
+        "score": 2.0,
+        "variant_count": null
+      },
+      {
+        "filename": "pouring_water_reference_video.MOV",
+        "score_label": "Keyword score",
+        "score": 2.0,
+        "variant_count": null
+      }
+    ]
+  }
+]

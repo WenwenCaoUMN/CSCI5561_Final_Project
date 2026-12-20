@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "5db0e5a355c33e8e2d36ba5b465fe2cbaf4f04c7b244ec2fbcf2470cb67cf010",
   "title": "Crumpling paper - Reference video",
-  "vector_sha256": "8c13ff8f69fb7c647f45a3817e851cd41d115e0b298776ced970af6bf81fb6b1",
+  "vector_sha256": "cace4afb997f7e2cee6de0f77c29c5e776bf98f089d1087c52ba5ec75610572c",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "24ecdb3a1580d935c8910e922985b9dc20f2266f254752935778dd559a92eabc",
     "audio": "97c1eecad5df7dd908368693f3bb0e6361fcf8000abe8603cfeda29b0ba951e9",
-    "text": "f32068dadb626fe25c6ea419ba8c9a5ebaca34109aeb9315f433ed85d146a769"
+    "text": "0f18999d2fddd6cf6b3ea987f5a02ef11177b651be56e6b97b6a51d2a5f8acbc"
   }
 }

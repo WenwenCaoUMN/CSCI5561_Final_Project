@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "af7e476235201f40d82f5eb760748b29285eb763036b709fe2d4d60b66efd9cc",
   "title": "Crumpling paper - Zoomed in",
-  "vector_sha256": "c87949410ecb47dfe1834835c5e40b20e3ff1804c1a89d36b454ae9c762aba23",
+  "vector_sha256": "4d0e76471ab2cba0d67c89758f56915f21653e1d818f19688f2350bf594acd47",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "01dd9d7b34be4f8cb935ca265cdd24aded5e8e7975fad42ba031ac24934e19eb",
     "audio": "e3db84ca62daa9918d15729fac2315734028a1bd296d23e1c8ccd605a9c07ad0",
-    "text": "d049f60ff6c81ea4122f2ba9a7227dfae877f28c7cf22b8d3faaddfe72aaf30e"
+    "text": "75b0f332cad0d594d4908174eb3559988bc988ec321690375ab1e4a1822487c1"
   }
 }

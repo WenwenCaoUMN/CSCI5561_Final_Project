@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "f1df93a193ac2a88d6b50c5215c31f0233ee41122e430d184189bfa068493c84",
   "title": "Crumpling paper - Different scene",
-  "vector_sha256": "f518b719e938d1b63ab7c1dc05bf89e64ea68666e1401a6e4cbcc55a5b470c18",
+  "vector_sha256": "1e1ac453c24fdaa09ebbadfe33b585bc0062b7a591f4e70f58c8eba3f19c9eb5",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "744aac38f4d881b4878da536236b0206ec9537c304cc10cbe91f664f32ea070d",
     "audio": "39464650b5f66aa35e164dd44d456ebc5fda420588288857526c08b6ef8ec68f",
-    "text": "ced3ffb11d522d40762a0e4cb49589784d9cfe1cad69e5931b5ead2a3d44baaa"
+    "text": "bc62a279142121abd8d12e2341e40c648f65eb4f4f69c3de39002a9c83ebe394"
   }
 }

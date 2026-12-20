@@ -1,0 +1,12 @@
+{
+  "videos": 144,
+  "unique_text_vectors": 83,
+  "pairwise_cosine": {
+    "min": 0.874489134189681,
+    "mean": 0.9568958644380121,
+    "max": 1.0000000000000009
+  },
+  "within_topic_mean": 0.9798376643929446,
+  "between_topic_mean": 0.9524986861133168,
+  "centroid_norm": 0.9783635309601175
+}

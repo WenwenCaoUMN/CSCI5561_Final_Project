@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "a18d15d2e35ce0253ff3cac1c4073389ba9dfb8b22c3cad66ab4d2ed1184ecc6",
   "title": "Crumpling paper - Lower brightness",
-  "vector_sha256": "feb5f8d46bef406d38c489009a773926df1e7ab9d23b4f71d0273fb6ad3b6f09",
+  "vector_sha256": "b1baf94d8808ff6e035eb78ec0ad913bccb54c08d13cf4609aa9cb7bafe914c0",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "12e66c81c08f366146627880f9f1b7409e6fcff209e2068300681019eadb62c8",
     "audio": "b36712237cea54534220cd30af4a159aee693c9f9ca4f017b99b6b655b1b22fd",
-    "text": "2beaccdf5f3686d8014d20db9e92f9bdd5c156b28f2d2f2901ddae605977b4cd"
+    "text": "8d3cd9896b071ce4793db6e016119d5f92d7d09bad36a339cf4510261a77fc0f"
   }
 }

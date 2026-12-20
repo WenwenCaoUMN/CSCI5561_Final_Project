@@ -1,0 +1,188 @@
+[
+  {
+    "query": "water",
+    "seconds": 0.34,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.6198405027389526
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.6198405027389526
+      },
+      {
+        "filename": "fast_movement_baseline.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.6028844118118286
+      },
+      {
+        "filename": "fast_movement_baseline_aud_d.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.6028844118118286
+      },
+      {
+        "filename": "crumpling_paper_different_angle_vis_d.MOV",
+        "title": "Crumpling paper - Different camera angle",
+        "score": 0.5861489772796631
+      }
+    ]
+  },
+  {
+    "query": "keyboard",
+    "seconds": 0.28,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.43174082040786743
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.43174082040786743
+      },
+      {
+        "filename": "fast_movement_baseline.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.42342162132263184
+      },
+      {
+        "filename": "fast_movement_baseline_aud_d.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.42342162132263184
+      },
+      {
+        "filename": "fast_movement_focus.mp4",
+        "title": "Fast movement - Focus adjustment",
+        "score": 0.4184856414794922
+      }
+    ]
+  },
+  {
+    "query": "crumpling paper",
+    "seconds": 0.5,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.49214503169059753
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.49214503169059753
+      },
+      {
+        "filename": "crumpling_paper_different_angle_vis_d.MOV",
+        "title": "Crumpling paper - Different camera angle",
+        "score": 0.47478076815605164
+      },
+      {
+        "filename": "fast_movement_background.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.46966397762298584
+      },
+      {
+        "filename": "fast_movement_background_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.46966397762298584
+      }
+    ]
+  },
+  {
+    "query": "turning pages",
+    "seconds": 0.47,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.7808888554573059
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.7808888554573059
+      },
+      {
+        "filename": "fast_movement_baseline.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.7702629566192627
+      },
+      {
+        "filename": "fast_movement_baseline_aud_d.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.7702629566192627
+      },
+      {
+        "filename": "fast_movement_focus_vis_aud_d.mp4",
+        "title": "Fast movement - Focus adjustment",
+        "score": 0.759628176689148
+      }
+    ]
+  },
+  {
+    "query": "stirring",
+    "seconds": 0.47,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.5794948935508728
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.5794948935508728
+      },
+      {
+        "filename": "fast_movement_baseline.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.5655806064605713
+      },
+      {
+        "filename": "fast_movement_baseline_aud_d.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.5655806064605713
+      },
+      {
+        "filename": "stirring_baseline_vis_aud_d.mp4",
+        "title": "Stirring - Baseline",
+        "score": 0.5560005307197571
+      }
+    ]
+  },
+  {
+    "query": "fast movement",
+    "seconds": 0.45,
+    "results": [
+      {
+        "filename": "fast_movement_background_vis_aud_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.6627144813537598
+      },
+      {
+        "filename": "fast_movement_background_vis_d.mp4",
+        "title": "Fast movement - Background adjustment",
+        "score": 0.6627144813537598
+      },
+      {
+        "filename": "fast_movement_baseline.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.6446759700775146
+      },
+      {
+        "filename": "fast_movement_baseline_aud_d.mp4",
+        "title": "Fast movement - Baseline",
+        "score": 0.6446759700775146
+      },
+      {
+        "filename": "fast_movement_focus.mp4",
+        "title": "Fast movement - Focus adjustment",
+        "score": 0.6366329193115234
+      }
+    ]
+  }
+]

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "333d8409ea7f675acf9e88684a0f6100054b8630961933ef25b266ec8223d736",
   "title": "Stirring - Lighting adjustment",
-  "vector_sha256": "fca81b022f658defea90623426437d491f48d2e0be655c33fa6e145a20801312",
+  "vector_sha256": "a69182df8b57a663377b62866fb793e47eed185effbd21145825ec501defd6fb",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "308536121ad7c0cfe667969e0dc5b1eb60237493eca33d54c77afc8b1b367086",
     "audio": "5f9f072e5af47a6075230c54502d070847b2df5cdf439ba0c8d0c61fcfe65b87",
-    "text": "ed309d962144a4f5bec55f38584ea0826447a8b2959e604b4cdd93aef4445d87"
+    "text": "b9eadb26824c0666fb4b4a42b2489e934b117642e9de92bd402f07086a6489d1"
   }
 }

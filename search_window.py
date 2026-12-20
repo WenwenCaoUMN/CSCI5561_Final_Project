@@ -90,13 +90,16 @@ class VideoLibrary:
         self.refresh()
         with self.lock:
             for record in self.records:
-                if mode == "semantic" and record["embedding"] is None:
+                if mode in ("semantic", "semantic_raw") and record["embedding"] is None:
                     record["embedding"] = _title_vector(record["title"], record["model"], record.get("revision"))
             results = search(query, self.records, top_k=5, mode=mode)
             return [dict(id=record["id"], title=record["title"], description=record["description"],
                          score=record["score"], category=record["category"], format=record["format"],
                           has_description=record["has_description"], filename=record["path"].name,
-                          score_label="Keyword score" if mode == "keyword" else "Similarity")
+                          score_label={"keyword": "Keyword score", "semantic": "Hybrid score", "semantic_raw": "Similarity"}[mode],
+                          source_label=("Semantic + text matching" if record["has_description"] else "Semantic + title matching") if mode == "semantic" else ("Title + description" if record["has_description"] else "Title match"),
+                          **({"semantic_score": record["semantic_score"], "lexical_score": record["lexical_score"],
+                              "variant_count": record["variant_count"]} if mode == "semantic" else {}))
                     for record in results]
 
     def get(self, identifier):
@@ -167,8 +170,8 @@ def create_app(project_dir=PROJECT_DIR):
         if not isinstance(payload, dict) or not isinstance(payload.get("query"), str) or not payload["query"].strip():
             return jsonify(error="Enter an English keyword or sentence to search."), 400
         mode = payload.get("mode", "keyword")
-        if mode not in ("keyword", "semantic"):
-            raise ValueError("Search mode must be keyword or semantic.")
+        if mode not in ("keyword", "semantic", "semantic_raw"):
+            raise ValueError("Search mode must be keyword, semantic, or semantic_raw.")
         return jsonify(results=library.find(payload["query"], mode=mode), mode=mode, **library.status())
 
     @app.get("/api/video/<identifier>")

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "4d24b617334a7dc06b73e25b494ba1ea171a14fbdec5b6f0afcaa9c97dd794c9",
   "title": "Typing - Zoomed in",
-  "vector_sha256": "78bcb0f86d56bd05a24e7e7dcdb313c0e4a10b2ad158c3ff94f18932d829c77d",
+  "vector_sha256": "b21c8ceceaa2dc0e30c32a648cfb59869df0df782e50a146d0c0a5ce87185402",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "a8db232f03c1215b25373be143f81b5a6991c6bff80f30409398c7f176b7df4b",
     "audio": "b57afc10f6a6fe49a35e0c7be3e8345173f11b891e1fe8f646a30fde9543582a",
-    "text": "e1b631de1411d10e097e4de598bf9c73e8c2ff61a8d30d16c4d834912e5d0415"
+    "text": "f028b96e64bc1133ebfb4202124f128a59558a50913e1536067fbc6cd4727fd4"
   }
 }

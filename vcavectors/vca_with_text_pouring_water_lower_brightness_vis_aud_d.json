@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "6b4753f9076d3a96524a95b5fe91dbe9571b63bd88e9274b61b1df2bd2bba7ff",
   "title": "Pouring water - Lower brightness",
-  "vector_sha256": "54e8b7c6310267126e85f767c927f7e84e2d653f5795bf76a5d21813b7e3ffe0",
+  "vector_sha256": "0ec966eea47ce643c8e5971e305a2dbb588bd76210f2dbb4c20a2430fe8fc7b6",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "89befa1e18c256d9d9e48ba12545da75236b8eca94ed23d85df88dc549ed736a",
     "audio": "7db0f3a77724342f16eb08af7393afd42c301caaf8763b245d931c0eb650e57c",
-    "text": "8bb31a9e295f62313faeecd8544f9997193440b9d93cb26ee34cdc217e33844c"
+    "text": "a35a2d615029eec5b5a2402174d69fb668b1c3785200b7f92b8052193298aaa3"
   }
 }

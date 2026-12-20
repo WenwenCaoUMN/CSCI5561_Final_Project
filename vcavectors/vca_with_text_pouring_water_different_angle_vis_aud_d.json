@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "356479f14d7184c03598daa31aca6096ed527ab453eb198b30b21470a0da7ddd",
   "title": "Pouring water - Different camera angle",
-  "vector_sha256": "525a9b7c52b7071834d30970581821f528c63bd834a2f3a79e7f0361de9c52f9",
+  "vector_sha256": "9a150670c4828317b185080242feaee13d16a37d80511ad8f8a2353b64622324",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "02df7baf7807615d3bd421596e6fc5d5fd162c19537022c7c9663a630d779d35",
     "audio": "ff14ff1176c0627f4ac59649c4dc23bcb6240ba1d8987c3375808e749cfefc06",
-    "text": "940b9b130ff7ea863cc166cc4bb43ef299ea4bad0884b67662af0ef62399055c"
+    "text": "d2c1effd621f2c5ba5ac9e3ca4be2e1f8b2440c1fc31dcf6d6395034342472d4"
   }
 }

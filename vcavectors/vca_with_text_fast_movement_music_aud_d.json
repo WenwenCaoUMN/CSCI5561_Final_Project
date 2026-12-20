@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "9086437bf66dcf2f6b9f3a9f6b07e80cc60b4c1ceb9c3de817173997d364db32",
   "title": "Fast movement - Background music",
-  "vector_sha256": "a198ab0c788f14104b787255897fba40f20fc74b4fff1d60e6b759cd595959eb",
+  "vector_sha256": "3ec99252dbff416561c8a674cc751c4c2ba35f1170b68f00f1a18ef17e74e11d",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "4adf66e52092d9472ba320a8726f38c0c7dbcd265169048d82e42c7184ab4e6b",
     "audio": "b932e96e3d237c5607cb2f17d4aa8b1b096cdcc92cd52876258621557480e7de",
-    "text": "df3ed8d44be1737cfc807bff4d1adfb9c351bbdcf6bba6ef3b6759bfb5af15e7"
+    "text": "dfeb7159dbfe4c66db1b3c69787fa058a4ec4877ba7f4fa7bcbb59c342eeeff5"
   }
 }

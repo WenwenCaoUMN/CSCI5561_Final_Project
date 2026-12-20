@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "d5a76367a36d5cdef7bc867da96e2e61f23a78185e1dad0b849b7b1b2dc49a14",
   "title": "Typing - Different scene",
-  "vector_sha256": "28cf2edc9ddf28e4a7a1f3fc436114e6f616544b8621b6bc733beebe9b99e058",
+  "vector_sha256": "3815beab9526c731fb1f2d169cfc38c7385106e26832cb71ac35e4449e0d72b1",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "2fd0f470bd6ffd87c851f5d505373f45d2555f9e1e73dbe876c96f1e35d7e427",
     "audio": "5f7b1704ac8701afad14491db64cbc732977e7664c9a073343e27cca8b2152da",
-    "text": "8a2689325f73258d9cab16fab2b364ef4ad98316f072d082c6f3f690e0a3e663"
+    "text": "0b5be633dbb8034a842592ab4b96b82f32a5a7886e7c2130a586fb8aefe4da9d"
   }
 }

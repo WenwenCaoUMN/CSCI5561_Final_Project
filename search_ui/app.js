@@ -10,7 +10,9 @@ let busy = false;
 function updateModeNote() {
   document.querySelector('#mode-note').textContent = searchMode.value === 'keyword'
     ? 'All query words must appear in the title or description.'
-    : 'Experimental: current Omni feature rankings can be unreliable.';
+    : searchMode.value === 'semantic'
+      ? 'Combines semantic similarity with title and description matching; source variants are grouped.'
+      : 'Baseline: raw Omni cosine similarity; results may be unreliable.';
 }
 searchMode.addEventListener('change', updateModeNote);
 updateModeNote();

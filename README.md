@@ -15,6 +15,8 @@ This replaces the former 1408-D CLIP/CLAP/MiniLM and 164224-D Video-LLaMA repres
 
 ## Generate all 144 videos in Colab L4
 
+To regenerate only constrained single-paragraph descriptions, title + description embeddings and fused vectors while preserving the existing native audio/video features, use [Refresh_Text_Embeddings_Colab.ipynb](Refresh_Text_Embeddings_Colab.ipynb). See [the text-refresh instructions](TEXT_REFRESH_COLAB.md) for the three upload packages, Drive resume behavior, result download and validated local import. The complete native-feature workflow below remains available separately.
+
 The GitHub repository contains source code, the notebook, launchers, configuration, run reports, the prepared 144-video dataset, generated embeddings, and descriptions. Videos and feature files are stored directly in Git as binary files. Model weights, local environments, caches, and duplicate upload/result ZIPs are excluded.
 
 Clone the repository to retrieve the video library and precomputed features:
@@ -25,6 +27,8 @@ cd CSCI5561_Final_Project
 ```
 
 The included `embs/`, `videodesc/`, `vcavectors/`, and provenance JSON files enable existing-video search without regenerating the dataset features. Keyword text search does not load a model. New video extraction and experimental semantic text queries still require the appropriate Omni runtime and model download.
+
+The current index contains the complete 144-video text refresh; all 144 records passed local consistency validation after import. Native video/audio files were preserved. Dated analysis snapshots and the root retrieval evaluation predate this refresh; see [saved output notes](outputs/README.md) before interpreting their text or fused scores. Import rollback backups remain local and are excluded from Git.
 
 1. Build the current upload packages locally:
 
@@ -45,7 +49,7 @@ Titles are withheld from audiovisual caption generation. Omni describes visible 
 
 If the smoke run encounters OOM, select a **new output directory**, reduce `CHUNK_SECONDS` to 4 and/or `FRAMES_PER_CHUNK` to 2, and repeat the smoke run. Model commit and feature settings are pinned after the first model load; incompatible settings cannot share an output directory.
 
-**Full pretrained-model GPU inference has not been run in this CPU-only checkout.** The notebook is prepared for Colab execution; preflight thresholds are not measured memory or throughput guarantees. Local tests use fixture vectors and a tiny randomly initialized Omni model, without downloading pretrained weights.
+**Full pretrained-model GPU inference has not been run in this CPU-only checkout.** The notebook is prepared for Colab execution; preflight thresholds are not measured memory or throughput guarantees. Automated tests use fixture vectors and a tiny randomly initialized Omni model. The two captions documented below were also regenerated locally using the pinned full pretrained Thinker on CPU in BF16.
 
 Official references: [Qwen2.5-Omni-3B model and memory guidance](https://huggingface.co/Qwen/Qwen2.5-Omni-3B), [Transformers model implementation](https://github.com/huggingface/transformers/tree/v4.57.6/src/transformers/models/qwen2_5_omni).
 
@@ -124,7 +128,7 @@ python -m pip install -r requirements-ui.txt
 ```
 
 - **Video search:** `Start_Video_Search.cmd` or `python video_search_window.py --open-browser`; open http://127.0.0.1:7861. Library/uploaded MP4/MOV queries use the 6144-D composite. Choose originals or all videos; the query itself is excluded.
-- **Text search:** `Start_Search.cmd` or `python search_window.py --open-browser`; open http://127.0.0.1:7860. The default **Keyword match** mode requires all query words to appear in the title or description, gives title matches higher priority, and returns no results when nothing matches. It does not load a model. The explicitly selected **Semantic (experimental)** mode uses Omni's same 2048-D text pooling and pinned checkpoint; current raw Omni features can produce unreliable rankings. Missing description features use a labeled, memory-only title fallback in semantic mode.
+- **Text search:** `Start_Search.cmd` or `python search_window.py --open-browser`; open http://127.0.0.1:7860. The default **Keyword match** mode requires all query words to appear in the title or description, gives title matches higher priority, and returns no results when nothing matches. It does not load a model. **Semantic + text matching** reuses saved Omni embeddings and existing titles/descriptions, combining source-averaged cosine rankings with title-weighted BM25 using reciprocal rank fusion (lexical:semantic weights 2:1, rank constant 20). Dialogue continuations are removed from the lexical view per timestamped segment. Source originals and their degraded variants share one result, preferring the original for playback. **Raw semantic (baseline)** preserves the former uncorrected cosine ranking for comparison. Missing description features use a labeled, memory-only title fallback in either semantic mode. Hybrid scores are ranking scores, not cosine values or probabilities.
 - **CLI:** `python search_videos.py --query "pouring water" --top-k 5`. `--mode keyword` does not load a model.
 
 Text semantic queries load only the original Omni text decoder and tokenizer in BF16, using the same checkpoint and pooling as the indexed text features. Audio/video encoders and their processors are not loaded for text queries. First-load time, host memory use, and CPU latency remain substantially greater than MiniLM. Install `requirements-ui.txt` in addition to PyTorch/Transformers to include Accelerate. Existing video vectors can be ranked without loading the model. New uploaded video extraction requires CUDA/BF16. The UI checks its interpreter before advertising extraction availability; use `--model-python` for a separate CUDA environment. Uploaded queries inherit the library's pinned configuration.
@@ -141,7 +145,11 @@ Tests need PyTorch/Transformers, Flask, and media dependencies, but do not downl
 
 Titles containing experimental conditions are human metadata, not evidence of model detection. Descriptions can omit or misstate details. The notebook's retrieval smoke check proves loading/ranking, not task accuracy. Evaluate original-versus-degraded retrieval and modality ablations before drawing conclusions.
 
-The imported 144-video text index has mean pairwise cosine similarity approximately 0.957, and its descriptions contain generated dialogue continuations. Raw decoder pooling is not a trained text retrieval space. Keyword mode provides literal matching; exposing it does not repair the experimental semantic embeddings or change existing video vectors.
+The imported text index contains strongly similar vectors and many descriptions have generated dialogue continuations. Raw decoder pooling is not a trained text retrieval space. The hybrid search layer improves ranking using existing metadata without rewriting embeddings, descriptions, or fused video vectors. It does not turn the underlying decoder features into trained retrieval embeddings; queries with no useful word overlap can still fail. `--mode semantic_raw` retains the baseline, and `--mode semantic` uses hybrid ranking. A small manual diagnostic uses six action queries and twelve additional English paraphrases; per-query results for the current index are in `outputs/semantic_diagnostics_20261218/hybrid_evaluation.json` when generated locally. This is not a general retrieval benchmark.
+
+Before the complete text refresh, two imported captions (`crumpling_paper_add_bgm_vis_d` and `crumpling_paper_add_bgm_vis_aud_d`) contained Chinese dialogue continuations and an unsupported cat description. Following an initial assistant-reviewed correction, these two captions were replaced again with **Qwen2.5-Omni-3B audiovisual generations**, using the same pinned checkpoint, BF16 CPU inference, original video frames and primary audio. Assistant-authored descriptions were not supplied as input or fallback. The historical run audit preserves raw model outputs and generated token IDs. `regenerate_qwen_captions.py --apply` stages model outputs, text embeddings and fused vectors, preserves native video/audio features, and backs up replaced files. These earlier correction runs are historical records; the current captions and text features come from the complete refresh documented above.
+
+Caption generation now requests a single English caption, sets explicit EOS/role stopping conditions, and rejects empty, CJK or question-like outputs with one model retry. `Human:` is ordinary generated dialogue text, so `skip_special_tokens=True` alone does not remove it. In the local Transformers 4.57.6 runtime, passing `use_audio_in_video` only at the top level while also supplying nested video kwargs resulted in zero audio placeholder tokens; it is now set inside `videos_kwargs`, and generation requires both video and audio placeholders. The generation policy ID and actual prompts/stops are audited separately from the preserved native feature definition. Existing cached captions are not silently rewritten.
 
 ## Prepare the modality degradation dataset
 

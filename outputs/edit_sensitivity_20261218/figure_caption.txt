@@ -1,0 +1,8 @@
+Six-panel plot of manipulation effects on 2048-D video embeddings.
+Delta = 1 - cosine(reference, edited), paired within each condition.
+Points show mean and bars show sample SD over original, visual-degraded, audio-degraded and dual-degraded conditions.
+Each panel/edit has n=4 matched-condition observations; each edit has 24 pairs across six topics.
+Conditions are related observations. Error bars are descriptive SD, not confidence intervals.
+Manipulation names: camera angle, scene, lightling, zoom, add music.
+The label lightling follows the requested spelling and groups light / lower_brightness.
+Style: Arial, black panel frames, consistent blue/green/ochre/purple/vermillion manipulation colors; 300 dpi PNG and embedded-font vector PDF.

@@ -1,8 +1,11 @@
 {
   "pipeline_id": "qwen25omni3b_native_av_text_v1",
+  "policy_id": "qwen25omni_title_description_single_paragraph_v1",
+  "run_signature": "743addc842bc2d4465ab8681324f96d9f19ddc4d6e1eed457d5e355acc8dfd87",
   "expected": 144,
   "passed": 144,
   "failed": 0,
+  "run_total": 144,
   "dimensions": {
     "video": 2048,
     "audio": 2048,

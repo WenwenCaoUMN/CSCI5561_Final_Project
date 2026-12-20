@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-18T17:17:21.735028+00:00",
+  "video_count": 144,
+  "group_counts": {
+    "audio": 36,
+    "dual": 36,
+    "original": 36,
+    "visual": 36
+  },
+  "unique_pairs": 10296,
+  "matrix_shape": [
+    144,
+    144
+  ],
+  "method": "cosine(a,b) = dot(a,b) / (norm(a)*norm(b)); float64 computation",
+  "fused_method": "Equal-weight normalized video/audio/text concatenation; cosine equals mean of component cosines",
+  "diagonal": 1,
+  "pair_table_order": "Descending video cosine, excluding self-pairs and mirrored duplicates",
+  "checks": "All source hashes, component schemas/config, fused provenance, symmetry, unit diagonal, finite/range checks passed",
+  "off_diagonal_statistics": {
+    "video": {
+      "min": 0.6941951811808744,
+      "max": 1.0,
+      "mean": 0.8291199669535765
+    },
+    "audio": {
+      "min": 0.4762084859183933,
+      "max": 1.0,
+      "mean": 0.7207071986047925
+    },
+    "text": {
+      "min": 0.8126375941651954,
+      "max": 1.0,
+      "mean": 0.9537978426370927
+    },
+    "fused": {
+      "min": 0.7260624456126913,
+      "max": 0.9968046316947646,
+      "mean": 0.8345416718519862
+    }
+  }
+}

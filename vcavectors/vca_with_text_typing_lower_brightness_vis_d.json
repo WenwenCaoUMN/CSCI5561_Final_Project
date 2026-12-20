@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "0e98754e70d4592ad23be36ab61f3130b86f7bd92fe69d779abbb5cdb0d98431",
   "title": "Typing - Lower brightness",
-  "vector_sha256": "ff4a9d092a600be8fe2d56dbef90168991ca2e8d7062ce309f629c572ed01001",
+  "vector_sha256": "a5cf2686120765b5941d12b0c96d50f5c7e0c7b6ed3aa0fc925ec87e4e6a6187",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "b4e76154fb6424440fa3762becd281c5d10297703851430456cea403ed88be1b",
     "audio": "9c909e37391995c039da07060b4870a8df06b2b305b981e29e555e599df30c22",
-    "text": "51180137851e6202ebe5c2843a5e6e02d103d422471e69635db761f6c7163248"
+    "text": "2004c31d4be13fb6e1fec203bd82e7b6403b408d2bfe517a07647f0c2435bdc2"
   }
 }

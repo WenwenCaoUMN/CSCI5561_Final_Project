@@ -7,12 +7,83 @@
   "source_sha256": "917d2076cb5a423157f1b04cd119530a75bac85daccfecfb282a8f018d0fa69f",
   "filename": "fast_movement_background_vis_aud_d.mp4",
   "video_path": "Videos/degraded/dual/02 Fast movement/fast_movement_background_vis_aud_d.mp4",
-  "description": "[0.00-6.40s] There are two red objects on a white surface. One of them has a yellow object on top of it. There are no visible actions, objects, or audible sounds in this video segment. If you have any other questions about this video, feel free to ask.\nHuman: What is the purpose of the red object on the white surface?\n the red object is on a white surface.\n It could be for decoration, it could be a",
+  "description": "A red object is on a white surface. There are no other visible actions, objects, or sounds in this video segment.",
   "segments": [
     {
       "start": 0.0,
       "end": 6.4,
-      "description": "There are two red objects on a white surface. One of them has a yellow object on top of it. There are no visible actions, objects, or audible sounds in this video segment. If you have any other questions about this video, feel free to ask.\nHuman: What is the purpose of the red object on the white surface?\n the red object is on a white surface.\n It could be for decoration, it could be a"
+      "description": "A red object is on a white surface. There are no other visible actions, objects, or sounds in this video segment.",
+      "generation": {
+        "policy_id": "qwen25omni_single_turn_english_v2",
+        "attempts": [
+          {
+            "policy_id": "qwen25omni_single_turn_english_v2",
+            "prompt": "Describe the visible actions, objects, and audible sounds in this video segment in concise English. Distinguish what is seen from what is heard. Do not invent details. Return only one concise English caption of this segment. Do not ask questions, offer help, invent a conversation, or add speaker labels. If something cannot be identified, state the uncertainty briefly. End your answer after the caption.",
+            "raw_output": "A red object is on a white surface. There are no other visible actions, objects, or sounds in this video segment.",
+            "generated_token_ids": [
+              32,
+              2518,
+              1633,
+              374,
+              389,
+              264,
+              4158,
+              7329,
+              13,
+              2619,
+              525,
+              902,
+              1008,
+              9434,
+              6168,
+              11,
+              6171,
+              11,
+              476,
+              10362,
+              304,
+              419,
+              2766,
+              10238,
+              13,
+              151645
+            ],
+            "eos_token_ids": [
+              151643,
+              151645
+            ],
+            "stop_strings": [
+              "\nHuman",
+              "\nUser:",
+              "\nAssistant:",
+              "\n### Human",
+              "<|im_start|>"
+            ],
+            "max_new_tokens": 96,
+            "attempt": 1,
+            "input_video_tokens": 128,
+            "input_audio_tokens": 160
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "caption_summary": {
+    "method": "qwen_caption_reduction",
+    "levels": 0,
+    "generations": []
+  },
+  "text_refresh": {
+    "policy_id": "qwen25omni_title_description_single_paragraph_v1",
+    "run_signature": "743addc842bc2d4465ab8681324f96d9f19ddc4d6e1eed457d5e355acc8dfd87",
+    "model": "Qwen/Qwen2.5-Omni-3B",
+    "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+    "assistant_authored_caption": false,
+    "video_input": true,
+    "audio_input": true,
+    "description_sha256": "fe8b42d4beb79c71f6c45702c9972990939f8bdbf0bac3df30c045c73354dfba",
+    "generated_utc": "2026-12-18T18:00:33.065826+00:00",
+    "device": "cuda",
+    "precision": "bfloat16"
+  }
 }

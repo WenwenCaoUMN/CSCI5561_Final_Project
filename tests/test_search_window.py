@@ -68,7 +68,11 @@ class SearchWindowTests(unittest.TestCase):
         response = self.client.post("/api/search", json={"query": "action", "mode": "semantic"})
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.json["mode"], "semantic")
-        self.assertEqual(response.json["results"][0]["score_label"], "Similarity")
+        self.assertEqual(response.json["results"][0]["score_label"], "Hybrid score")
+        self.assertEqual(response.json["results"][0]["source_label"], "Semantic + title matching")
+        baseline = self.client.post("/api/search", json={"query": "action", "mode": "semantic_raw"})
+        self.assertEqual(baseline.status_code, 200)
+        self.assertEqual(baseline.json["results"][0]["score_label"], "Similarity")
         self.assertEqual(self.client.post("/api/search", json={"query": "action", "mode": "invalid"}).status_code, 400)
 
     def test_empty_query_and_unknown_file_are_rejected(self):

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "a2937da1266c8830a38164c4a21d9a4ef20237b18f18fbc7270b2da036ae5a46",
   "title": "Crumpling paper - Added background music",
-  "vector_sha256": "0ed69abadd686873513ff49eb4f4828e8b2e352c481c055b38e6d11cb16982f8",
+  "vector_sha256": "9cb34fddeb246b1db959b53848f00419f33de7a0d4a9a25030ebdabb7a3954db",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "3c06bcc259c7d2b2aba27bd5ea9e17aa5e73d328c8c7d417285d3402841a8263",
     "audio": "4a9a03210e22e1f09f3cd4853c3d60f6ac501e670bbcd99b01f54fa7c6e7218c",
-    "text": "6b9837cd106174e3d7eb9acb52e9d4f8b383a1a81db59cdff52325f4aef70131"
+    "text": "9e74010e52c9ad1497909f8532cb0d77ecb349f42b0f24d4fa5f8cc2eb13f08d"
   }
 }

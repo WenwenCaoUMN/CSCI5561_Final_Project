@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "6a6b79eaaa894ac36f3b0d0916c8900de2c8ea6a62b7e03cbca76cf8fd19f212",
   "title": "Fast movement - Focus adjustment",
-  "vector_sha256": "51b882bf39afd037d667a9280b8b8e49baf4a57543f734cf2915f96077be1750",
+  "vector_sha256": "ec34894dc81456269e8dd5c6c0fe03cd71106f1b28c841c8b2dfb996e8bb2bc7",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "5066f751cb38a1d5fa0388ce9d3fb7f619da76d416e211166b77b0308d2622f5",
     "audio": "c473521c1bf899e693e5c24900dee0009ca12dbf72b2965194c6388476b1b481",
-    "text": "e55ee44a38ce75e0bf7203bda6f793b3036354e0f4b7cc6aa5125498bbaaf0fe"
+    "text": "848bd20d399cf54476310e3a172ff77068369e43b7f4e1132910ddbac547f685"
   }
 }

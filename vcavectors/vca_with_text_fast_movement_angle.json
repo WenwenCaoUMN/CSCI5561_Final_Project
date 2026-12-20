@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "a55a5fe8586ebb2c001a72bc23dcb70ab9873ee5781570fb80a6a24768a17caa",
   "title": "Fast movement - Camera angle adjustment",
-  "vector_sha256": "cf2adfd8d22e76ae15668da0038da582b140dd81b3437248da18c972d25b5355",
+  "vector_sha256": "09188a3b7f0754f24c95ea36392a697a6f16a9a6c24a5e97b34fb2e917866781",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "d9ff72ebc486a69754958fae2b61309ee68471672cf67f5237d4f2348a148567",
     "audio": "0ed4b6b9619c3f3996dc32437079b8fe0437c2f3ff8c792f2155b6b1f0110435",
-    "text": "a12865da95a2bbbf62c5919c3082cc8c21d8cc78cebc3954cbb834f3e8c0ff0b"
+    "text": "e1f67723d2ca84b2acb12d85bc55047f6d562355a9ac45e8e18fde18f6e7bcb1"
   }
 }

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "4126a0e2e39abd13ea1ffa90d76932a5a2f566010e3f70afcd6914855071a3ab",
   "title": "Pouring water - Added background music",
-  "vector_sha256": "b50fd335c17a2b1a103f58abcff839bcf8af4aeb0c597c3fc85e0a89f4f6f977",
+  "vector_sha256": "97878f04d74f6df4fdac4add395cca7abb6ba78f440ed8091745f17abb964542",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "0be8d1f4339a5fdefd1e9c2f2da88e34099c8d24118ccb169f914d2b565cee1c",
     "audio": "a4df4176f071a30b54a7dac6f2fc656f2eea73309ba7bb924adc52a67ceae0f0",
-    "text": "81adef0798f8f70e355186b7a02c915a40cea0c7f81988f45a039041831ca11c"
+    "text": "abb1a9df67a4d95dcba40fd798d64f75342cb1590377db273838a177d363fbf1"
   }
 }

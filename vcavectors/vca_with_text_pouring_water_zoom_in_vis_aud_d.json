@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "282c31c6c2ff505c66881901dfa39a37140efd678495af21e091b15b6facfe1f",
   "title": "Pouring water - Zoomed in",
-  "vector_sha256": "bee0bd393925ee7534582b464d0a7275446abd3dfe434d8f706acdbe40b87ff1",
+  "vector_sha256": "adae5eef613c1639d96f34f559431a9f19143bfee3ee81b87ba371ca0e8599dd",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "344ec3ae01c368e3b2b256a77204cb7459030c02ab6cc66fefc412243982d014",
     "audio": "7c9f1d8b37418834a0e02162ed0d3574d16ff823233f23a3e2bdc52892e9b917",
-    "text": "f302393dc4c8663b8ed81973c5859aaef8477a63656dfdfaa80a40dca3362345"
+    "text": "4ad754a1df56543cb8dbb0d5f9399c2e0697e6bacdaa5aa9b39e51165fa17f9b"
   }
 }

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "54759125db0b6b6e811d76cf0036518a87b47992543b684debeb0001f31fdccc",
   "title": "Crumpling paper - Different camera angle",
-  "vector_sha256": "699761e119c69f529b829ce6c95e0314bfb4e41a8423bc1acbd15694e0340bbd",
+  "vector_sha256": "861794f56d0e34510aa7562b21b351246a72e085536f0f75832bb84401ac69aa",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "ed08b0cd9fa121c9d47a87fd96c82363a6dc85575b7832564c43455ad5d7a5b1",
     "audio": "1886f603487270a887a3021213a92d0d71a4b9560607f5a3e895c8f2a461d7b0",
-    "text": "6d381c0896d566b112d45ceb587d0cbda9273510c00fdd673014e3b5a1c51ba7"
+    "text": "67240a7bed33bb2914cfdaf8f1133b603d72cd501ea25e4bc4dd507e9bf7746a"
   }
 }

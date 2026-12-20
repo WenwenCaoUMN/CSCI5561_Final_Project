@@ -1,0 +1,121 @@
+topic_order,topic,edit_order,edit,source_edit,condition,reference,edited,delta
+1,Pouring water,1,camera angle,different_angle,Original,pouring_water_reference_video,pouring_water_different_angle,0.12362255419292445
+1,Pouring water,1,camera angle,different_angle,Visual degraded,pouring_water_reference_video_vis_d,pouring_water_different_angle_vis_d,0.16815167597441572
+1,Pouring water,1,camera angle,different_angle,Audio degraded,pouring_water_reference_video_aud_d,pouring_water_different_angle_aud_d,0.12362255419292445
+1,Pouring water,1,camera angle,different_angle,Dual degraded,pouring_water_reference_video_vis_aud_d,pouring_water_different_angle_vis_aud_d,0.16815167597441572
+1,Pouring water,2,scene,different_scene,Original,pouring_water_reference_video,pouring_water_different_scene,0.05517814857916514
+1,Pouring water,2,scene,different_scene,Visual degraded,pouring_water_reference_video_vis_d,pouring_water_different_scene_vis_d,0.07070413972347533
+1,Pouring water,2,scene,different_scene,Audio degraded,pouring_water_reference_video_aud_d,pouring_water_different_scene_aud_d,0.05517814857916514
+1,Pouring water,2,scene,different_scene,Dual degraded,pouring_water_reference_video_vis_aud_d,pouring_water_different_scene_vis_aud_d,0.07070413972347533
+1,Pouring water,3,lightling,lower_brightness,Original,pouring_water_reference_video,pouring_water_lower_brightness,0.04455859404025053
+1,Pouring water,3,lightling,lower_brightness,Visual degraded,pouring_water_reference_video_vis_d,pouring_water_lower_brightness_vis_d,0.041596861534165086
+1,Pouring water,3,lightling,lower_brightness,Audio degraded,pouring_water_reference_video_aud_d,pouring_water_lower_brightness_aud_d,0.04455859404025053
+1,Pouring water,3,lightling,lower_brightness,Dual degraded,pouring_water_reference_video_vis_aud_d,pouring_water_lower_brightness_vis_aud_d,0.04159686187784728
+1,Pouring water,4,zoom,zoom_in,Original,pouring_water_reference_video,pouring_water_zoom_in,0.03075891536406128
+1,Pouring water,4,zoom,zoom_in,Visual degraded,pouring_water_reference_video_vis_d,pouring_water_zoom_in_vis_d,0.04122336948345118
+1,Pouring water,4,zoom,zoom_in,Audio degraded,pouring_water_reference_video_aud_d,pouring_water_zoom_in_aud_d,0.03075891536406128
+1,Pouring water,4,zoom,zoom_in,Dual degraded,pouring_water_reference_video_vis_aud_d,pouring_water_zoom_in_vis_aud_d,0.04122336923841097
+1,Pouring water,5,add music,add_bgm,Original,pouring_water_reference_video,pouring_water_add_bgm,0.02430715904556424
+1,Pouring water,5,add music,add_bgm,Visual degraded,pouring_water_reference_video_vis_d,pouring_water_add_bgm_vis_d,0.0403270616949295
+1,Pouring water,5,add music,add_bgm,Audio degraded,pouring_water_reference_video_aud_d,pouring_water_add_bgm_aud_d,0.02430715904556424
+1,Pouring water,5,add music,add_bgm,Dual degraded,pouring_water_reference_video_vis_aud_d,pouring_water_add_bgm_vis_aud_d,0.0389639465977083
+2,Fast movement,1,camera angle,angle,Original,fast_movement_baseline,fast_movement_angle,0.09644128560883636
+2,Fast movement,1,camera angle,angle,Visual degraded,fast_movement_baseline_vis_d,fast_movement_angle_vis_d,0.06656707162446418
+2,Fast movement,1,camera angle,angle,Audio degraded,fast_movement_baseline_aud_d,fast_movement_angle_aud_d,0.09644128560883636
+2,Fast movement,1,camera angle,angle,Dual degraded,fast_movement_baseline_vis_aud_d,fast_movement_angle_vis_aud_d,0.06656707162446418
+2,Fast movement,2,scene,background,Original,fast_movement_baseline,fast_movement_background,0.070708023926635
+2,Fast movement,2,scene,background,Visual degraded,fast_movement_baseline_vis_d,fast_movement_background_vis_d,0.06792774140732316
+2,Fast movement,2,scene,background,Audio degraded,fast_movement_baseline_aud_d,fast_movement_background_aud_d,0.070708023926635
+2,Fast movement,2,scene,background,Dual degraded,fast_movement_baseline_vis_aud_d,fast_movement_background_vis_aud_d,0.06792774140732316
+2,Fast movement,3,lightling,light,Original,fast_movement_baseline,fast_movement_light,0.03313369563138513
+2,Fast movement,3,lightling,light,Visual degraded,fast_movement_baseline_vis_d,fast_movement_light_vis_d,0.026160312868588442
+2,Fast movement,3,lightling,light,Audio degraded,fast_movement_baseline_aud_d,fast_movement_light_aud_d,0.03313369563138513
+2,Fast movement,3,lightling,light,Dual degraded,fast_movement_baseline_vis_aud_d,fast_movement_light_vis_aud_d,0.026160312868588442
+2,Fast movement,4,zoom,focus,Original,fast_movement_baseline,fast_movement_focus,0.1252109970522869
+2,Fast movement,4,zoom,focus,Visual degraded,fast_movement_baseline_vis_d,fast_movement_focus_vis_d,0.08124748744640253
+2,Fast movement,4,zoom,focus,Audio degraded,fast_movement_baseline_aud_d,fast_movement_focus_aud_d,0.1252109970522869
+2,Fast movement,4,zoom,focus,Dual degraded,fast_movement_baseline_vis_aud_d,fast_movement_focus_vis_aud_d,0.08124748744640253
+2,Fast movement,5,add music,music,Original,fast_movement_baseline,fast_movement_music,0.05286116105927807
+2,Fast movement,5,add music,music,Visual degraded,fast_movement_baseline_vis_d,fast_movement_music_vis_d,0.04030735430378052
+2,Fast movement,5,add music,music,Audio degraded,fast_movement_baseline_aud_d,fast_movement_music_aud_d,0.05286116105927807
+2,Fast movement,5,add music,music,Dual degraded,fast_movement_baseline_vis_aud_d,fast_movement_music_vis_aud_d,0.04030735430378052
+3,Typing,1,camera angle,different_angle,Original,typing_reference_video,typing_different_angle,0.03543659753760886
+3,Typing,1,camera angle,different_angle,Visual degraded,typing_reference_video_vis_d,typing_different_angle_vis_d,0.03968468156798943
+3,Typing,1,camera angle,different_angle,Audio degraded,typing_reference_video_aud_d,typing_different_angle_aud_d,0.03543659753760886
+3,Typing,1,camera angle,different_angle,Dual degraded,typing_reference_video_vis_aud_d,typing_different_angle_vis_aud_d,0.039322670531185655
+3,Typing,2,scene,different_scene,Original,typing_reference_video,typing_different_scene,0.07025012950428822
+3,Typing,2,scene,different_scene,Visual degraded,typing_reference_video_vis_d,typing_different_scene_vis_d,0.07163977601001437
+3,Typing,2,scene,different_scene,Audio degraded,typing_reference_video_aud_d,typing_different_scene_aud_d,0.07025012950428822
+3,Typing,2,scene,different_scene,Dual degraded,typing_reference_video_vis_aud_d,typing_different_scene_vis_aud_d,0.07163977601001437
+3,Typing,3,lightling,lower_brightness,Original,typing_reference_video,typing_lower_brightness,0.014231639349794767
+3,Typing,3,lightling,lower_brightness,Visual degraded,typing_reference_video_vis_d,typing_lower_brightness_vis_d,0.015113122038097337
+3,Typing,3,lightling,lower_brightness,Audio degraded,typing_reference_video_aud_d,typing_lower_brightness_aud_d,0.014231639349794767
+3,Typing,3,lightling,lower_brightness,Dual degraded,typing_reference_video_vis_aud_d,typing_lower_brightness_vis_aud_d,0.014189258587901765
+3,Typing,4,zoom,zoom_in,Original,typing_reference_video,typing_zoom_in,0.07374785305602305
+3,Typing,4,zoom,zoom_in,Visual degraded,typing_reference_video_vis_d,typing_zoom_in_vis_d,0.07054830424969794
+3,Typing,4,zoom,zoom_in,Audio degraded,typing_reference_video_aud_d,typing_zoom_in_aud_d,0.07374785305602305
+3,Typing,4,zoom,zoom_in,Dual degraded,typing_reference_video_vis_aud_d,typing_zoom_in_vis_aud_d,0.06873643931131335
+3,Typing,5,add music,add_bgm,Original,typing_reference_video,typing_add_bgm,0.009560358876033459
+3,Typing,5,add music,add_bgm,Visual degraded,typing_reference_video_vis_d,typing_add_bgm_vis_d,0.009327523139376015
+3,Typing,5,add music,add_bgm,Audio degraded,typing_reference_video_aud_d,typing_add_bgm_aud_d,0.009560358876033459
+3,Typing,5,add music,add_bgm,Dual degraded,typing_reference_video_vis_aud_d,typing_add_bgm_vis_aud_d,0.009339787672742461
+4,Stirring,1,camera angle,angle,Original,stirring_baseline,stirring_angle,0.03400514725833581
+4,Stirring,1,camera angle,angle,Visual degraded,stirring_baseline_vis_d,stirring_angle_vis_d,0.036690784976200486
+4,Stirring,1,camera angle,angle,Audio degraded,stirring_baseline_aud_d,stirring_angle_aud_d,0.03400514725833581
+4,Stirring,1,camera angle,angle,Dual degraded,stirring_baseline_vis_aud_d,stirring_angle_vis_aud_d,0.036690784976200486
+4,Stirring,2,scene,background,Original,stirring_baseline,stirring_background,0.03225601774643139
+4,Stirring,2,scene,background,Visual degraded,stirring_baseline_vis_d,stirring_background_vis_d,0.028511353101222436
+4,Stirring,2,scene,background,Audio degraded,stirring_baseline_aud_d,stirring_background_aud_d,0.03225601774643139
+4,Stirring,2,scene,background,Dual degraded,stirring_baseline_vis_aud_d,stirring_background_vis_aud_d,0.028511353101222436
+4,Stirring,3,lightling,light,Original,stirring_baseline,stirring_light,0.023474443992127614
+4,Stirring,3,lightling,light,Visual degraded,stirring_baseline_vis_d,stirring_light_vis_d,0.02512975846657317
+4,Stirring,3,lightling,light,Audio degraded,stirring_baseline_aud_d,stirring_light_aud_d,0.023474443992127614
+4,Stirring,3,lightling,light,Dual degraded,stirring_baseline_vis_aud_d,stirring_light_vis_aud_d,0.02512975846657317
+4,Stirring,4,zoom,focus,Original,stirring_baseline,stirring_focus,0.02395345204807453
+4,Stirring,4,zoom,focus,Visual degraded,stirring_baseline_vis_d,stirring_focus_vis_d,0.030216751147002063
+4,Stirring,4,zoom,focus,Audio degraded,stirring_baseline_aud_d,stirring_focus_aud_d,0.02395345204807453
+4,Stirring,4,zoom,focus,Dual degraded,stirring_baseline_vis_aud_d,stirring_focus_vis_aud_d,0.030216751147002063
+4,Stirring,5,add music,music,Original,stirring_baseline,stirring_music,0.007388971882221207
+4,Stirring,5,add music,music,Visual degraded,stirring_baseline_vis_d,stirring_music_vis_d,0.00916772429375945
+4,Stirring,5,add music,music,Audio degraded,stirring_baseline_aud_d,stirring_music_aud_d,0.007388971882221207
+4,Stirring,5,add music,music,Dual degraded,stirring_baseline_vis_aud_d,stirring_music_vis_aud_d,0.00916772429375945
+5,Crumpling paper,1,camera angle,different_angle,Original,crumpling_paper_reference_video,crumpling_paper_different_angle,0.04893197328919929
+5,Crumpling paper,1,camera angle,different_angle,Visual degraded,crumpling_paper_reference_video_vis_d,crumpling_paper_different_angle_vis_d,0.052771077041564585
+5,Crumpling paper,1,camera angle,different_angle,Audio degraded,crumpling_paper_reference_video_aud_d,crumpling_paper_different_angle_aud_d,0.04893197328919929
+5,Crumpling paper,1,camera angle,different_angle,Dual degraded,crumpling_paper_reference_video_vis_aud_d,crumpling_paper_different_angle_vis_aud_d,0.052923581763639316
+5,Crumpling paper,2,scene,different_scene,Original,crumpling_paper_reference_video,crumpling_paper_different_scene,0.05380029609701309
+5,Crumpling paper,2,scene,different_scene,Visual degraded,crumpling_paper_reference_video_vis_d,crumpling_paper_different_scene_vis_d,0.05718529243470183
+5,Crumpling paper,2,scene,different_scene,Audio degraded,crumpling_paper_reference_video_aud_d,crumpling_paper_different_scene_aud_d,0.05380029609701309
+5,Crumpling paper,2,scene,different_scene,Dual degraded,crumpling_paper_reference_video_vis_aud_d,crumpling_paper_different_scene_vis_aud_d,0.057185292056939674
+5,Crumpling paper,3,lightling,lower_brightness,Original,crumpling_paper_reference_video,crumpling_paper_lower_brightness,0.052206141447732834
+5,Crumpling paper,3,lightling,lower_brightness,Visual degraded,crumpling_paper_reference_video_vis_d,crumpling_paper_lower_brightness_vis_d,0.04031392811053025
+5,Crumpling paper,3,lightling,lower_brightness,Audio degraded,crumpling_paper_reference_video_aud_d,crumpling_paper_lower_brightness_aud_d,0.052206141447732834
+5,Crumpling paper,3,lightling,lower_brightness,Dual degraded,crumpling_paper_reference_video_vis_aud_d,crumpling_paper_lower_brightness_vis_aud_d,0.04258717290244873
+5,Crumpling paper,4,zoom,zoom_in,Original,crumpling_paper_reference_video,crumpling_paper_zoom_in,0.0461515193847164
+5,Crumpling paper,4,zoom,zoom_in,Visual degraded,crumpling_paper_reference_video_vis_d,crumpling_paper_zoom_in_vis_d,0.03941495850212395
+5,Crumpling paper,4,zoom,zoom_in,Audio degraded,crumpling_paper_reference_video_aud_d,crumpling_paper_zoom_in_aud_d,0.0461515193847164
+5,Crumpling paper,4,zoom,zoom_in,Dual degraded,crumpling_paper_reference_video_vis_aud_d,crumpling_paper_zoom_in_vis_aud_d,0.03941495850212395
+5,Crumpling paper,5,add music,add_bgm,Original,crumpling_paper_reference_video,crumpling_paper_add_bgm,0.04532989103038554
+5,Crumpling paper,5,add music,add_bgm,Visual degraded,crumpling_paper_reference_video_vis_d,crumpling_paper_add_bgm_vis_d,0.0653424841586484
+5,Crumpling paper,5,add music,add_bgm,Audio degraded,crumpling_paper_reference_video_aud_d,crumpling_paper_add_bgm_aud_d,0.04532989103038554
+5,Crumpling paper,5,add music,add_bgm,Dual degraded,crumpling_paper_reference_video_vis_aud_d,crumpling_paper_add_bgm_vis_aud_d,0.06377758512475551
+6,Turning pages,1,camera angle,angle,Original,turning_pages_baseline,turning_pages_angle,0.057411595794758186
+6,Turning pages,1,camera angle,angle,Visual degraded,turning_pages_baseline_vis_d,turning_pages_angle_vis_d,0.06977836069327603
+6,Turning pages,1,camera angle,angle,Audio degraded,turning_pages_baseline_aud_d,turning_pages_angle_aud_d,0.057411595794758186
+6,Turning pages,1,camera angle,angle,Dual degraded,turning_pages_baseline_vis_aud_d,turning_pages_angle_vis_aud_d,0.06977836069327603
+6,Turning pages,2,scene,background,Original,turning_pages_baseline,turning_pages_background,0.03518762021211941
+6,Turning pages,2,scene,background,Visual degraded,turning_pages_baseline_vis_d,turning_pages_background_vis_d,0.04917558017623658
+6,Turning pages,2,scene,background,Audio degraded,turning_pages_baseline_aud_d,turning_pages_background_aud_d,0.03518762021211941
+6,Turning pages,2,scene,background,Dual degraded,turning_pages_baseline_vis_aud_d,turning_pages_background_vis_aud_d,0.04917558017623658
+6,Turning pages,3,lightling,light,Original,turning_pages_baseline,turning_pages_light,0.019723090634230278
+6,Turning pages,3,lightling,light,Visual degraded,turning_pages_baseline_vis_d,turning_pages_light_vis_d,0.025468114190536517
+6,Turning pages,3,lightling,light,Audio degraded,turning_pages_baseline_aud_d,turning_pages_light_aud_d,0.019723090634230278
+6,Turning pages,3,lightling,light,Dual degraded,turning_pages_baseline_vis_aud_d,turning_pages_light_vis_aud_d,0.025468114190536517
+6,Turning pages,4,zoom,focus,Original,turning_pages_baseline,turning_pages_focus,0.04490229331160012
+6,Turning pages,4,zoom,focus,Visual degraded,turning_pages_baseline_vis_d,turning_pages_focus_vis_d,0.06705977997246604
+6,Turning pages,4,zoom,focus,Audio degraded,turning_pages_baseline_aud_d,turning_pages_focus_aud_d,0.04490229331160012
+6,Turning pages,4,zoom,focus,Dual degraded,turning_pages_baseline_vis_aud_d,turning_pages_focus_vis_aud_d,0.06705977997246604
+6,Turning pages,5,add music,music,Original,turning_pages_baseline,turning_pages_music,0.009051979179471203
+6,Turning pages,5,add music,music,Visual degraded,turning_pages_baseline_vis_d,turning_pages_music_vis_d,0.008513140831932997
+6,Turning pages,5,add music,music,Audio degraded,turning_pages_baseline_aud_d,turning_pages_music_aud_d,0.009051979179471203
+6,Turning pages,5,add music,music,Dual degraded,turning_pages_baseline_vis_aud_d,turning_pages_music_vis_aud_d,0.008513140831932997

@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "1e7855c9cda49ce06139c2d7725529bd4496fca970e57b4bd95e21464f7e4111",
   "title": "Stirring - Background adjustment",
-  "vector_sha256": "8ebf2d438bc371aa3011a4fb95ae19722d5dfd439fd70b34bc73bb86a0106de6",
+  "vector_sha256": "822a23e09b59b6fd9907a57e1080f9eed68b8d49559ea87da3ce80b832739543",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "5746a907d7bb0fc47eeffd6954c3942e769bf8b852ba460763b8118433a4ef45",
     "audio": "39870ec2f824f47239559fc8ab4d64375b9aecdc8acb8d98529b45d650249afa",
-    "text": "ce7de64df6a15afa50cc036d326f5fa7dad78680c5822f34a8f180a3e8b9b05a"
+    "text": "3575ff0fc8a6cd84916aa6bd0e951fa9ba6f4539aee07293f14095dde40f0477"
   }
 }

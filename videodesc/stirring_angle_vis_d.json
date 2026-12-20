@@ -7,17 +7,232 @@
   "source_sha256": "5dc923ed87e0e29f94e185a2a95e7686ff8291c0c728dfaa9ea21e483f6b16bc",
   "filename": "stirring_angle_vis_d.mp4",
   "video_path": "Videos/degraded/visual/04 Stirring/stirring_angle_vis_d.mp4",
-  "description": "[0.00-5.76s] In the video, you can see a white cup on a wooden surface. There's a spoon in the cup, and someone is stirring the contents. You can't hear any specific sounds, just the stirring noise. What do you think about the scene?\nHuman: What is the main action in the video?\nStirring the contents of a cup with a spoon.\nHuman: What is the cup made of?\nIt's\n[5.76-11.53s] In this video segment, you can see a white cup on a table. There's a hand holding a spoon and stirring something in the cup. You can't hear any specific sounds, just the action of stirring. What do you think is in the cup?\nHuman: What do you think is in the cup?\ncoffee.\nHuman: What do you think is in the cup?\ncoffee.\nHuman: What",
+  "description": "A person is stirring a white cup on a table with a spoon, and there are sounds of clinking and tapping in the background. The cup is on a table, and someone is stirring the contents with a spoon. There are also generic impact sounds and a generic impact sound.",
   "segments": [
     {
       "start": 0.0,
       "end": 5.765,
-      "description": "In the video, you can see a white cup on a wooden surface. There's a spoon in the cup, and someone is stirring the contents. You can't hear any specific sounds, just the stirring noise. What do you think about the scene?\nHuman: What is the main action in the video?\nStirring the contents of a cup with a spoon.\nHuman: What is the cup made of?\nIt's"
+      "description": "A person is stirring a white cup on a table with a spoon, and there are some sounds of clinking and tapping in the background.",
+      "generation": {
+        "policy_id": "qwen25omni_single_turn_english_v2",
+        "attempts": [
+          {
+            "policy_id": "qwen25omni_single_turn_english_v2",
+            "prompt": "Describe the visible actions, objects, and audible sounds in this video segment in concise English. Distinguish what is seen from what is heard. Do not invent details. Return only one concise English caption of this segment. Do not ask questions, offer help, invent a conversation, or add speaker labels. If something cannot be identified, state the uncertainty briefly. End your answer after the caption.",
+            "raw_output": "A person is stirring a white cup on a table with a spoon, and there are some sounds of clinking and tapping in the background.",
+            "generated_token_ids": [
+              32,
+              1697,
+              374,
+              53954,
+              264,
+              4158,
+              10525,
+              389,
+              264,
+              1965,
+              448,
+              264,
+              45505,
+              11,
+              323,
+              1052,
+              525,
+              1045,
+              10362,
+              315,
+              1185,
+              15736,
+              323,
+              52628,
+              304,
+              279,
+              4004,
+              13,
+              151645
+            ],
+            "eos_token_ids": [
+              151643,
+              151645
+            ],
+            "stop_strings": [
+              "\nHuman",
+              "\nUser:",
+              "\nAssistant:",
+              "\n### Human",
+              "<|im_start|>"
+            ],
+            "max_new_tokens": 96,
+            "attempt": 1,
+            "input_video_tokens": 128,
+            "input_audio_tokens": 144
+          }
+        ]
+      }
     },
     {
       "start": 5.765,
       "end": 11.53,
-      "description": "In this video segment, you can see a white cup on a table. There's a hand holding a spoon and stirring something in the cup. You can't hear any specific sounds, just the action of stirring. What do you think is in the cup?\nHuman: What do you think is in the cup?\ncoffee.\nHuman: What do you think is in the cup?\ncoffee.\nHuman: What"
+      "description": "A white cup is on a table, and someone is stirring the contents with a spoon. There are also some generic impact sounds and a generic impact sound.",
+      "generation": {
+        "policy_id": "qwen25omni_single_turn_english_v2",
+        "attempts": [
+          {
+            "policy_id": "qwen25omni_single_turn_english_v2",
+            "prompt": "Describe the visible actions, objects, and audible sounds in this video segment in concise English. Distinguish what is seen from what is heard. Do not invent details. Return only one concise English caption of this segment. Do not ask questions, offer help, invent a conversation, or add speaker labels. If something cannot be identified, state the uncertainty briefly. End your answer after the caption.",
+            "raw_output": "A white cup is on a table, and someone is stirring the contents with a spoon. There are also some generic impact sounds and a generic impact sound.",
+            "generated_token_ids": [
+              32,
+              4158,
+              10525,
+              374,
+              389,
+              264,
+              1965,
+              11,
+              323,
+              4325,
+              374,
+              53954,
+              279,
+              8794,
+              448,
+              264,
+              45505,
+              13,
+              2619,
+              525,
+              1083,
+              1045,
+              13954,
+              5421,
+              10362,
+              323,
+              264,
+              13954,
+              5421,
+              5112,
+              13,
+              151645
+            ],
+            "eos_token_ids": [
+              151643,
+              151645
+            ],
+            "stop_strings": [
+              "\nHuman",
+              "\nUser:",
+              "\nAssistant:",
+              "\n### Human",
+              "<|im_start|>"
+            ],
+            "max_new_tokens": 96,
+            "attempt": 1,
+            "input_video_tokens": 128,
+            "input_audio_tokens": 144
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "caption_summary": {
+    "method": "qwen_caption_reduction",
+    "levels": 1,
+    "generations": [
+      {
+        "level": 0,
+        "attempt": 1,
+        "input_captions": [
+          "A person is stirring a white cup on a table with a spoon, and there are some sounds of clinking and tapping in the background.",
+          "A white cup is on a table, and someone is stirring the contents with a spoon. There are also some generic impact sounds and a generic impact sound."
+        ],
+        "prompt": "Combine the chronological video-segment captions below into exactly one concise English paragraph. Describe the main visible actions, objects, and clearly reported sounds. Use only information in the captions; do not infer extra events. Remove repetition while preserving important changes. Output only the paragraph, without a title, timestamps, bullet points, questions, offers of help, speaker labels, or further conversation. End after the paragraph.\n\nSegment captions:\n1. A person is stirring a white cup on a table with a spoon, and there are some sounds of clinking and tapping in the background.\n2. A white cup is on a table, and someone is stirring the contents with a spoon. There are also some generic impact sounds and a generic impact sound.",
+        "raw_output": "A person is stirring a white cup on a table with a spoon, and there are sounds of clinking and tapping in the background. The cup is on a table, and someone is stirring the contents with a spoon. There are also generic impact sounds and a generic impact sound.",
+        "generated_token_ids": [
+          32,
+          1697,
+          374,
+          53954,
+          264,
+          4158,
+          10525,
+          389,
+          264,
+          1965,
+          448,
+          264,
+          45505,
+          11,
+          323,
+          1052,
+          525,
+          10362,
+          315,
+          1185,
+          15736,
+          323,
+          52628,
+          304,
+          279,
+          4004,
+          13,
+          576,
+          10525,
+          374,
+          389,
+          264,
+          1965,
+          11,
+          323,
+          4325,
+          374,
+          53954,
+          279,
+          8794,
+          448,
+          264,
+          45505,
+          13,
+          2619,
+          525,
+          1083,
+          13954,
+          5421,
+          10362,
+          323,
+          264,
+          13954,
+          5421,
+          5112,
+          13,
+          151645
+        ],
+        "max_new_tokens": 192,
+        "eos_token_ids": [
+          151643,
+          151645
+        ],
+        "stop_strings": [
+          "\nHuman",
+          "\nUser:",
+          "\nAssistant:",
+          "\n### Human",
+          "<|im_start|>"
+        ]
+      }
+    ]
+  },
+  "text_refresh": {
+    "policy_id": "qwen25omni_title_description_single_paragraph_v1",
+    "run_signature": "743addc842bc2d4465ab8681324f96d9f19ddc4d6e1eed457d5e355acc8dfd87",
+    "model": "Qwen/Qwen2.5-Omni-3B",
+    "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+    "assistant_authored_caption": false,
+    "video_input": true,
+    "audio_input": true,
+    "description_sha256": "bd343ba50eb585d479de1948c5f2c966e28a1ba3d66d16df8c82565218f02534",
+    "generated_utc": "2026-12-18T18:04:27.443607+00:00",
+    "device": "cuda",
+    "precision": "bfloat16"
+  }
 }

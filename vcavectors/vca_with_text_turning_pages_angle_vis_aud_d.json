@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "2cf4622a7cff076cca70c9f4fb3c832e6ea513a43876bf933131eb1b56b69b33",
   "title": "Turning pages - Camera angle adjustment",
-  "vector_sha256": "c9d1fd19a0860d9ba6a60b7664b19ffe73786633d95a1bbf80a34a25788b1b79",
+  "vector_sha256": "2440fa16f88de4cde6f0083e68d48783298dbd34ac4e6ec9e44fffe504f119b5",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "3298cafe3113c892c5d63f44e4462e966ae81c08ee56e8c2517817d666034ffb",
     "audio": "24f07728eb3fc6aaedbb7a7d4e04288a20df7b094c5b6bb5c512e9c11b9c2a98",
-    "text": "35dcd2933bc952877de01cbb9c9d1ef807b28d2997974ac79a23ffe269defc32"
+    "text": "703261c63df3cfcc152a76a5860821ceb4a21fb4c0d0e48389555404fbcb3c39"
   }
 }

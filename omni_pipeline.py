@@ -203,7 +203,10 @@ def encode_records(records, project, output, config, device, text_only=False):
                         sums[kind] = sums.get(kind, 0) + result[kind] * weight
                         weights[kind] = weights.get(kind, 0) + weight
                 if "description" in result:
-                    captions.append(dict(start=segment["start"], end=segment["end"], description=result["description"]))
+                    caption = dict(start=segment["start"], end=segment["end"], description=result["description"])
+                    if "caption_generation" in result:
+                        caption["generation"] = result["caption_generation"]
+                    captions.append(caption)
             for kind in sums:
                 save_feature(output, record, kind, sums[kind] / weights[kind], config, segments=len(metadata["segments"]))
             if "captions" in needed:

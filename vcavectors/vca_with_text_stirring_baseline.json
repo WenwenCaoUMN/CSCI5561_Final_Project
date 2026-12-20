@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "27ed74e8fed85fd1456bb51105429ccb8332c5cbe51453bb54fc5004e896f4d3",
   "title": "Stirring - Baseline",
-  "vector_sha256": "7fb38e58f70b4e69d1d49278e096740f2a2c5df2a9fa4bea99ca97eca6376832",
+  "vector_sha256": "b1b0a6ee5eb9535e51ed2e556b293435191a39837d67dda0a960e660cd9c422e",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "a4bdebc288c78c291939f3b010110a110b96457b82989203f62ae642564c3ace",
     "audio": "9611e52c2dd5f2db8bc176d078df9497804a70d9191419db98acb017efda0c69",
-    "text": "3a5fc81aa62398bf6551118cd8861bf23ac0554f63e8fc57b33b03466b3974db"
+    "text": "1870d6ba50abec6ce4551611cfe30a198f6aae7d8daf5742ffc0723153a2fff1"
   }
 }

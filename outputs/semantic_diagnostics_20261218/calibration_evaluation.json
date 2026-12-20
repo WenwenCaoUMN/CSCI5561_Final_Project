@@ -1,0 +1,6432 @@
+{
+  "metrics": [
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.6666666666666666,
+      "mrr": 0.45462962962962966
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.8333333333333334,
+      "mrr": 0.5659090909090909
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.16666666666666666,
+      "top5": 0.5,
+      "mrr": 0.3113095238095238
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.6666666666666666,
+      "mrr": 0.43303062678062676
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.6666666666666666,
+      "top5": 0.6666666666666666,
+      "mrr": 0.7071428571428572
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 1.0,
+      "mrr": 0.6097222222222222
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.6666666666666666,
+      "mrr": 0.458994708994709
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.5,
+      "top5": 0.75,
+      "mrr": 0.6373015873015874
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.3333333333333333,
+      "mrr": 0.41143162393162397
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.5,
+      "mrr": 0.4223092453355611
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.6666666666666666,
+      "top5": 0.6666666666666666,
+      "mrr": 0.6990740740740741
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.8333333333333334,
+      "mrr": 0.5722222222222222
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.5,
+      "mrr": 0.4490740740740741
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.75,
+      "mrr": 0.5405372405372405
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.16666666666666666,
+      "top5": 0.5,
+      "mrr": 0.3068121693121693
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.5833333333333334,
+      "mrr": 0.43321759259259257
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.6666666666666666,
+      "top5": 0.6666666666666666,
+      "mrr": 0.6990740740740741
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.8333333333333334,
+      "mrr": 0.5910714285714286
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.6666666666666666,
+      "mrr": 0.442003367003367
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.75,
+      "mrr": 0.48854166666666665
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.16666666666666666,
+      "top5": 0.5,
+      "mrr": 0.2888888888888889
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.16666666666666666,
+      "top5": 0.3333333333333333,
+      "mrr": 0.31663359788359785
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.5,
+      "top5": 0.6666666666666666,
+      "mrr": 0.5873737373737374
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.6666666666666666,
+      "mrr": 0.48273809523809524
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.8333333333333334,
+      "mrr": 0.513888888888889
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 1.0,
+      "mrr": 0.5652777777777778
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.5,
+      "mrr": 0.48214285714285715
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.8333333333333334,
+      "mrr": 0.5947039072039072
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.5,
+      "mrr": 0.48095238095238096
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.8333333333333334,
+      "mrr": 0.5660714285714286
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.6666666666666666,
+      "mrr": 0.49603174603174605
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.75,
+      "mrr": 0.5781084656084656
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.16666666666666666,
+      "top5": 0.6666666666666666,
+      "mrr": 0.3765873015873016
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.9166666666666666,
+      "mrr": 0.5744047619047619
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.5,
+      "top5": 0.6666666666666666,
+      "mrr": 0.5892255892255892
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.6666666666666666,
+      "top5": 1.0,
+      "mrr": 0.7986111111111112
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.3333333333333333,
+      "top5": 0.8333333333333334,
+      "mrr": 0.4601851851851852
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.4166666666666667,
+      "top5": 0.75,
+      "mrr": 0.5711640211640211
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.16666666666666666,
+      "top5": 0.5,
+      "mrr": 0.28783670033670034
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.3333333333333333,
+      "top5": 0.5,
+      "mrr": 0.4470568783068783
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "queries": 6,
+      "top1": 0.5,
+      "top5": 0.6666666666666666,
+      "mrr": 0.6151515151515151
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "queries": 12,
+      "top1": 0.5,
+      "top5": 0.9166666666666666,
+      "mrr": 0.6785714285714285
+    }
+  ],
+  "queries": [
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 6,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "pouring_water_lower_brightness_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "pouring_water_lower_brightness_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "pouring_water_different_scene.MOV",
+        "pouring_water_reference_video.MOV",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "fast_movement_focus.mp4",
+      "top5": [
+        "fast_movement_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_add_bgm.MOV",
+        "fast_movement_baseline.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 12,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_light.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_different_scene.MOV",
+      "top5": [
+        "pouring_water_different_scene.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_reference_video.MOV",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 5,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "pouring_water_lower_brightness_vis_d.MOV",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 11,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV",
+        "pouring_water_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV",
+        "crumpling_paper_different_scene.MOV",
+        "crumpling_paper_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 8,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 15,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 7,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "crumpling_paper_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_background.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 13,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_angle.mp4",
+        "turning_pages_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 8,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_background.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 9,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_background.mp4",
+        "stirring_light.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 12,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 5,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_music.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_zoom_in.MOV",
+        "crumpling_paper_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 10,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "crumpling_paper_lower_brightness.MOV",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_light.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_angle.mp4",
+        "typing_zoom_in_vis_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "turning_pages_baseline.mp4",
+        "turning_pages_background.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_background.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 4,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_scene.MOV",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_light.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 5,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_light.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "fast_movement_light.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "raw",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "pouring_water_lower_brightness_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "pouring_water_reference_video.MOV",
+        "pouring_water_different_scene.MOV",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 2,
+      "top1": "fast_movement_focus.mp4",
+      "top5": [
+        "fast_movement_focus.mp4",
+        "typing_add_bgm.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 14,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_light.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_different_scene.MOV",
+      "top5": [
+        "pouring_water_different_scene.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_light.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 10,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV",
+        "crumpling_paper_different_scene.MOV",
+        "pouring_water_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_angle.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 8,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 13,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 10,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "stirring_background.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 6,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_background.mp4",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 19,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 12,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_background.mp4",
+        "stirring_focus.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 9,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_background.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 9,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 6,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "stirring_light.mp4",
+        "stirring_music.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 7,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_music.mp4",
+        "pouring_water_zoom_in.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 12,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 9,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "turning_pages_baseline.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "fast_movement_music.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_music.mp4",
+        "crumpling_paper_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 4,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_zoom_in_vis_d.MOV",
+        "typing_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 3,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_background.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 6,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_focus.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "stirring_focus.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_light.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 6,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_light.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "fast_movement_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "center",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 6,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 6,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "pouring_water_lower_brightness_vis_aud_d.MOV",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "pouring_water_reference_video.MOV",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "fast_movement_focus.mp4",
+      "top5": [
+        "fast_movement_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_add_bgm.MOV",
+        "fast_movement_baseline.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 13,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_light.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "crumpling_paper_reference_video_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "pouring_water_different_scene.MOV",
+        "stirring_focus.mp4",
+        "pouring_water_reference_video.MOV",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 10,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline.mp4",
+        "stirring_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV",
+        "crumpling_paper_different_scene.MOV",
+        "crumpling_paper_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 8,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 14,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "crumpling_paper_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_background.mp4",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 16,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "turning_pages_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 12,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_background.mp4",
+        "stirring_focus.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 9,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_background.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "stirring_baseline.mp4",
+        "pouring_water_reference_video.MOV",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 8,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 5,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "stirring_light.mp4",
+        "stirring_background_vis_aud_d.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 6,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "pouring_water_zoom_in.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 12,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 9,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "turning_pages_baseline.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "fast_movement_music.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_music.mp4",
+        "crumpling_paper_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_light.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 4,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_zoom_in_vis_d.MOV",
+        "typing_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "turning_pages_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_background.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 7,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_focus.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "stirring_focus.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_light.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 6,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_light.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "fast_movement_background.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "remove_mean_direction",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 9,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 11,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "fast_movement_focus.mp4",
+        "typing_add_bgm.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 12,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "stirring_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 5,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "pouring_water_different_scene.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 10,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 16,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light.mp4",
+        "pouring_water_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "crumpling_paper_different_scene.MOV",
+        "crumpling_paper_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_angle.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 12,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 8,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 8,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 5,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_light.mp4",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 9,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 2,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "typing_zoom_in.MOV",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "turning_pages_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 8,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 6,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 7,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 7,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 9,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 8,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 8,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 4,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "crumpling_paper_add_bgm.MOV",
+        "crumpling_paper_different_scene_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 10,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 11,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_music_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_music_vis_aud_d.mp4",
+        "turning_pages_background.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "crumpling_paper_zoom_in.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 6,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "stirring_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_music.mp4",
+        "turning_pages_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 5,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 3,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 6,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 12,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 7,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "crumpling_paper_reference_video.MOV",
+        "crumpling_paper_different_scene_vis_aud_d.MOV",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "abtt1",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "stirring_focus.mp4",
+        "typing_add_bgm.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 6,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "typing_lower_brightness_vis_d.MOV",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "stirring_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "typing_lower_brightness_vis_d.MOV",
+        "typing_add_bgm_vis_aud_d.MOV",
+        "typing_reference_video_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "typing_add_bgm.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 3,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "stirring_focus.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "typing_lower_brightness_vis_d.MOV",
+        "pouring_water_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "typing_lower_brightness_vis_d.MOV",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_zoom_in_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "typing_add_bgm.MOV",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 5,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_different_scene.MOV",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 4,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "pouring_water_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_reference_video_vis_aud_d.MOV",
+        "pouring_water_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "pouring_water_different_scene.MOV",
+        "pouring_water_lower_brightness.MOV",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 8,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "typing_different_angle_vis_aud_d.MOV",
+        "typing_zoom_in_vis_aud_d.MOV",
+        "turning_pages_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 8,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "typing_zoom_in_vis_aud_d.MOV",
+      "top5": [
+        "typing_zoom_in_vis_aud_d.MOV",
+        "crumpling_paper_different_angle.MOV",
+        "typing_different_angle_vis_aud_d.MOV",
+        "crumpling_paper_add_bgm.MOV",
+        "typing_different_scene_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_different_angle_vis_aud_d.MOV",
+      "top5": [
+        "pouring_water_different_angle_vis_aud_d.MOV",
+        "turning_pages_music_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV",
+        "fast_movement_light.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 1,
+      "top1": "typing_zoom_in.MOV",
+      "top5": [
+        "typing_zoom_in.MOV",
+        "turning_pages_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "turning_pages_music_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "stirring_baseline.mp4",
+        "crumpling_paper_add_bgm.MOV",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm.MOV",
+        "typing_different_angle.MOV",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "turning_pages_focus_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_scene.MOV",
+        "crumpling_paper_add_bgm.MOV",
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 3,
+      "top1": "turning_pages_focus_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_focus_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "turning_pages_focus_vis_aud_d.mp4",
+        "pouring_water_different_scene.MOV",
+        "pouring_water_reference_video.MOV",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "turning_pages_background.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 13,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "typing_zoom_in.MOV",
+        "turning_pages_focus_vis_aud_d.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_scene_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "crumpling_paper_add_bgm.MOV",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 2,
+      "top1": "turning_pages_music_vis_aud_d.mp4",
+      "top5": [
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "turning_pages_baseline_vis_aud_d.mp4",
+        "turning_pages_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 7,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "turning_pages_light_vis_aud_d.mp4",
+        "turning_pages_baseline.mp4",
+        "typing_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "turning_pages_background.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "turning_pages_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline.mp4",
+        "turning_pages_baseline.mp4",
+        "turning_pages_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "typing_different_scene_vis_aud_d.MOV",
+        "typing_different_angle_vis_aud_d.MOV",
+        "typing_reference_video_vis_aud_d.MOV",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 10,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "turning_pages_focus.mp4",
+        "typing_different_angle_vis_aud_d.MOV",
+        "typing_different_scene_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_reference_video.MOV",
+      "top5": [
+        "pouring_water_reference_video.MOV",
+        "pouring_water_different_angle_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_background.mp4",
+        "typing_different_scene_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "turning_pages_baseline.mp4",
+        "typing_different_scene_vis_aud_d.MOV",
+        "turning_pages_focus.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_baseline.mp4",
+      "top5": [
+        "turning_pages_baseline.mp4",
+        "turning_pages_background.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "stirring_music.mp4",
+        "turning_pages_baseline.mp4",
+        "typing_different_scene_vis_aud_d.MOV",
+        "typing_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "typing_different_scene_vis_aud_d.MOV",
+      "top5": [
+        "typing_different_scene_vis_aud_d.MOV",
+        "typing_lower_brightness_vis_d.MOV",
+        "turning_pages_baseline.mp4",
+        "typing_different_angle.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 6,
+      "top1": "typing_lower_brightness_vis_aud_d.MOV",
+      "top5": [
+        "typing_lower_brightness_vis_aud_d.MOV",
+        "turning_pages_focus.mp4",
+        "typing_different_scene_vis_aud_d.MOV",
+        "turning_pages_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_reference_video.MOV",
+      "top5": [
+        "pouring_water_reference_video.MOV",
+        "turning_pages_baseline.mp4",
+        "stirring_music.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 1,
+      "top1": "typing_different_scene_vis_aud_d.MOV",
+      "top5": [
+        "typing_different_scene_vis_aud_d.MOV",
+        "typing_different_angle_vis_aud_d.MOV",
+        "turning_pages_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "turning_pages_background.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "stirring_baseline.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "turning_pages_focus.mp4",
+      "top5": [
+        "turning_pages_focus.mp4",
+        "turning_pages_baseline.mp4",
+        "typing_different_scene_vis_aud_d.MOV",
+        "stirring_music.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "typing_different_scene_vis_aud_d.MOV",
+      "top5": [
+        "typing_different_scene_vis_aud_d.MOV",
+        "typing_different_angle_vis_aud_d.MOV",
+        "stirring_music.mp4",
+        "turning_pages_baseline.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "abtt3",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 7,
+      "top1": "pouring_water_reference_video.MOV",
+      "top5": [
+        "pouring_water_reference_video.MOV",
+        "turning_pages_baseline.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "turning_pages_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 6,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_add_bgm.MOV",
+        "turning_pages_angle.mp4",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 7,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "turning_pages_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "turning_pages_light.mp4",
+        "stirring_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "fast_movement_focus.mp4",
+      "top5": [
+        "fast_movement_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "typing_add_bgm.MOV",
+        "stirring_focus.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "pouring_water_different_scene.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_baseline.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 10,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "pouring_water_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_lower_brightness.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 6,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 4,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 5,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "crumpling_paper_different_angle.MOV",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "pouring_water_different_angle.MOV",
+        "stirring_background.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 1,
+      "top1": "typing_zoom_in.MOV",
+      "top5": [
+        "typing_zoom_in.MOV",
+        "fast_movement_light.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 2,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_background.mp4",
+      "top5": [
+        "stirring_background.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_baseline.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "crumpling_paper_different_scene_aud_d.MOV",
+        "fast_movement_angle.mp4",
+        "stirring_background.mp4",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_focus.mp4",
+        "stirring_light_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 3,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "turning_pages_music_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "turning_pages_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_focus.mp4",
+        "stirring_baseline_aud_d.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 4,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "crumpling_paper_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 11,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4",
+        "turning_pages_background.mp4",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 9,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_music_aud_d.mp4",
+      "top5": [
+        "fast_movement_music_aud_d.mp4",
+        "turning_pages_background.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline_aud_d.mp4",
+        "fast_movement_angle_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background.mp4",
+        "crumpling_paper_different_angle_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_zoom_in.MOV"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_reference_video.MOV",
+      "top5": [
+        "pouring_water_reference_video.MOV",
+        "pouring_water_different_angle_vis_aud_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "fast_movement_angle.mp4",
+        "typing_different_angle.MOV",
+        "typing_lower_brightness.MOV",
+        "turning_pages_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_baseline.mp4",
+      "top5": [
+        "turning_pages_baseline.mp4",
+        "turning_pages_background.mp4",
+        "stirring_music.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "turning_pages_music_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "stirring_background.mp4",
+        "stirring_baseline.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_angle.mp4",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 1,
+      "top1": "pouring_water_reference_video.MOV",
+      "top5": [
+        "pouring_water_reference_video.MOV",
+        "stirring_music.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 4,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "typing_different_angle_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "turning_pages_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "typing_different_angle_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_music.mp4",
+      "top5": [
+        "stirring_music.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_aud_d.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_music_aud_d.mp4",
+      "top5": [
+        "fast_movement_music_aud_d.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "crumpling_paper_reference_video_aud_d.MOV",
+        "stirring_music.mp4",
+        "turning_pages_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_0.1",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_background_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 5,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 5,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "typing_add_bgm.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 4,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 3,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_baseline.mp4",
+        "pouring_water_reference_video.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 3,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "typing_add_bgm.MOV",
+        "fast_movement_baseline.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 10,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 3,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "stirring_focus.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_focus.mp4",
+        "pouring_water_different_scene.MOV",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "pouring_water_different_scene.MOV",
+        "stirring_focus.mp4",
+        "fast_movement_baseline.mp4",
+        "pouring_water_different_angle_vis_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "pouring_water_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_baseline.mp4",
+      "top5": [
+        "fast_movement_baseline.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "typing_lower_brightness_vis_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light_aud_d.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_different_angle_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_different_angle_vis_d.MOV",
+        "fast_movement_background_vis_aud_d.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "crumpling_paper_lower_brightness.MOV",
+        "crumpling_paper_different_scene_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "raw",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 9,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "stirring_baseline_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 11,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 8,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 5,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 5,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "crumpling_paper_different_scene.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 7,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_background.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 5,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_light.mp4",
+        "turning_pages_focus_vis_aud_d.mp4",
+        "typing_zoom_in.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 9,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline.mp4",
+      "top5": [
+        "stirring_baseline.mp4",
+        "stirring_background.mp4",
+        "stirring_light_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 8,
+      "top1": "stirring_baseline_aud_d.mp4",
+      "top5": [
+        "stirring_baseline_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "stirring_focus.mp4",
+        "fast_movement_light.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_light.mp4",
+      "top5": [
+        "fast_movement_light.mp4",
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_focus.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 6,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "fast_movement_light.mp4",
+        "stirring_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 7,
+      "top1": "fast_movement_angle_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_angle_vis_aud_d.mp4",
+        "fast_movement_music.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_baseline.mp4",
+        "stirring_light.mp4",
+        "stirring_background.mp4",
+        "stirring_music.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 3,
+      "top1": "fast_movement_music_aud_d.mp4",
+      "top5": [
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_light.mp4",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "fast_movement_angle.mp4",
+        "pouring_water_zoom_in.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "video",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline_vis_aud_d.mp4",
+        "fast_movement_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "query": "water",
+      "expected": "Pouring Water",
+      "rank": 11,
+      "top1": "crumpling_paper_add_bgm_vis_aud_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_background.mp4",
+        "stirring_baseline_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "query": "keyboard",
+      "expected": "Typing",
+      "rank": 10,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "query": "turning pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "turning_pages_baseline.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "query": "stirring",
+      "expected": "Stirring",
+      "rank": 2,
+      "top1": "fast_movement_music.mp4",
+      "top5": [
+        "fast_movement_music.mp4",
+        "stirring_baseline.mp4",
+        "stirring_music.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "turning_pages_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "query": "crumpling paper",
+      "expected": "Crumpling paper",
+      "rank": 1,
+      "top1": "crumpling_paper_add_bgm_vis_d.MOV",
+      "top5": [
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4",
+        "fast_movement_baseline.mp4",
+        "crumpling_paper_different_scene.MOV",
+        "crumpling_paper_reference_video_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "development",
+      "query": "fast movement",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_music.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "pouring liquid into a glass",
+      "expected": "Pouring Water",
+      "rank": 2,
+      "top1": "stirring_baseline_vis_aud_d.mp4",
+      "top5": [
+        "stirring_baseline_vis_aud_d.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_focus.mp4",
+        "stirring_light.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "hands typing on a laptop",
+      "expected": "Typing",
+      "rank": 4,
+      "top1": "fast_movement_angle.mp4",
+      "top5": [
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_music_aud_d.mp4",
+        "typing_lower_brightness.MOV",
+        "typing_different_angle_aud_d.MOV"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "flipping through a book",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_baseline.mp4",
+      "top5": [
+        "turning_pages_baseline.mp4",
+        "turning_pages_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_music_aud_d.mp4",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "mixing with a spoon",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_baseline_vis_aud_d.mp4",
+      "top5": [
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_music.mp4",
+        "stirring_background.mp4",
+        "stirring_focus.mp4",
+        "stirring_light_vis_aud_d.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "squeezing a sheet of paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_background.mp4",
+      "top5": [
+        "fast_movement_background.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_angle.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "rapid hand motion",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_background_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_background_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_angle.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "a kettle filling a cup",
+      "expected": "Pouring Water",
+      "rank": 4,
+      "top1": "stirring_baseline_vis_aud_d.mp4",
+      "top5": [
+        "stirring_baseline_vis_aud_d.mp4",
+        "stirring_music.mp4",
+        "stirring_focus.mp4",
+        "pouring_water_reference_video.MOV",
+        "stirring_light.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "pressing computer keys",
+      "expected": "Typing",
+      "rank": 7,
+      "top1": "fast_movement_light_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "reading and changing pages",
+      "expected": "Turning pages",
+      "rank": 1,
+      "top1": "turning_pages_background.mp4",
+      "top5": [
+        "turning_pages_background.mp4",
+        "fast_movement_light_vis_aud_d.mp4",
+        "fast_movement_music_vis_aud_d.mp4",
+        "fast_movement_focus_vis_aud_d.mp4",
+        "turning_pages_baseline.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "swirling a spoon in a container",
+      "expected": "Stirring",
+      "rank": 1,
+      "top1": "stirring_focus.mp4",
+      "top5": [
+        "stirring_focus.mp4",
+        "stirring_light_aud_d.mp4",
+        "stirring_music.mp4",
+        "stirring_baseline.mp4",
+        "stirring_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "a person crushing paper",
+      "expected": "Crumpling paper",
+      "rank": 2,
+      "top1": "fast_movement_music_aud_d.mp4",
+      "top5": [
+        "fast_movement_music_aud_d.mp4",
+        "crumpling_paper_reference_video.MOV",
+        "crumpling_paper_different_scene_vis_d.MOV",
+        "crumpling_paper_add_bgm_vis_d.MOV",
+        "fast_movement_background.mp4"
+      ]
+    },
+    {
+      "method": "whiten_1.0",
+      "style": "description",
+      "split": "validation",
+      "query": "moving an object quickly",
+      "expected": "Fast movement",
+      "rank": 1,
+      "top1": "fast_movement_focus_vis_aud_d.mp4",
+      "top5": [
+        "fast_movement_focus_vis_aud_d.mp4",
+        "fast_movement_angle.mp4",
+        "crumpling_paper_add_bgm_vis_aud_d.MOV",
+        "fast_movement_baseline.mp4",
+        "fast_movement_light_vis_aud_d.mp4"
+      ]
+    }
+  ]
+}

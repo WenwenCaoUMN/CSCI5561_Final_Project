@@ -5,7 +5,7 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_sha256": "faadebb2c5d23e4c90d1011e7e38c996bb47bc853dabf49829fe30dfe8c4b6c1",
   "title": "Turning pages - Focus adjustment",
-  "vector_sha256": "2bc3b74b077faca2d2c93b64b9b913acfaa2679932a9c47a0eb08a3977e9eb95",
+  "vector_sha256": "f79108816b9417cd10888765ad26a3e427fd8fff2c2e184736226904acc87b44",
   "dimensions": 6144,
   "block_order": [
     "video",
@@ -16,6 +16,6 @@
   "components": {
     "video": "24b5f34983cc2b723b44afe096e6b38fc887ae172056a95a0f26ed880e9fd81e",
     "audio": "41cf71a2bddf16c33bed56941c9e4acb2beaae6c68c235e9c28ef8e841ff43ad",
-    "text": "568eddc8e58d25e1e3554017fa36a7c859184435b0de4296d07a90760c83de65"
+    "text": "a3e43136704ae469c81ecca79d0b18d89c3d2a9edc9545b06268ac116dc24b89"
   }
 }

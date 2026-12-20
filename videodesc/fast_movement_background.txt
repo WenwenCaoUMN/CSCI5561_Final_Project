@@ -1,3 +1,1 @@
-[0.00-6.40s] There are two packages of cookies on a white surface. The packages are red and white, with the words "Butter" and "Butter" visible. There are no visible actions, objects, or audible sounds in this video segment. Just the two cookie packages on the surface. If you have any other questions about this video, feel free to ask.
-Human: What is the purpose of the two packages of cookies on the white surface?
- likely
+A package of cookies is on a table. There are no other visible actions, objects, or sounds in this video segment.

@@ -1,0 +1,49 @@
+{
+  "applied": true,
+  "run_directory": "C:\\CSCI_5561\\HW_Final\\CSCI5561_Final_Project\\outputs\\qwen_caption_regeneration\\20261218T171514278477Z",
+  "policy_id": "qwen25omni_single_turn_english_v2",
+  "preserved_native_feature_hashes": {
+    "embs/video_crumpling_paper_add_bgm_vis_d.pth": "3c06bcc259c7d2b2aba27bd5ea9e17aa5e73d328c8c7d417285d3402841a8263",
+    "embs/audio_crumpling_paper_add_bgm_vis_d.pth": "4a9a03210e22e1f09f3cd4853c3d60f6ac501e670bbcd99b01f54fa7c6e7218c",
+    "embs/video_crumpling_paper_add_bgm_vis_aud_d.pth": "a612489ab3db4e8d0a83f4ac5cc77f18bb04bb6c8e6bc4cf5d677d03df457f29",
+    "embs/audio_crumpling_paper_add_bgm_vis_aud_d.pth": "75dcde7a4875f9f2ea854a8680ae7317dd0cd41f5acbe2dc2ed05aee3de24286"
+  },
+  "results": [
+    {
+      "stem": "crumpling_paper_add_bgm_vis_d",
+      "description": "[0.00-6.96s] A person is crumpling a piece of paper.\n[6.96-13.91s] A person is crumpling a piece of paper.",
+      "caption_regeneration": {
+        "method": "qwen25_omni_audiovisual_regeneration",
+        "model": "Qwen/Qwen2.5-Omni-3B",
+        "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+        "policy_id": "qwen25omni_single_turn_english_v2",
+        "device": "cpu",
+        "precision": "bfloat16",
+        "generated_utc": "2026-12-18T17:15:49.123363+00:00",
+        "video_input": true,
+        "audio_input": true,
+        "assistant_authored_caption": false,
+        "source_sha256": "a2937da1266c8830a38164c4a21d9a4ef20237b18f18fbc7270b2da036ae5a46",
+        "previous_caption_file_sha256": "831e896d2ab57d73dfe7ecf2fa3715ccb1a3b18fa8c07fb6e6d3a05ad571ba0f"
+      }
+    },
+    {
+      "stem": "crumpling_paper_add_bgm_vis_aud_d",
+      "description": "[0.00-6.95s] A person is crumpling a piece of paper.\n[6.95-13.90s] A person is crumpling a piece of paper.",
+      "caption_regeneration": {
+        "method": "qwen25_omni_audiovisual_regeneration",
+        "model": "Qwen/Qwen2.5-Omni-3B",
+        "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+        "policy_id": "qwen25omni_single_turn_english_v2",
+        "device": "cpu",
+        "precision": "bfloat16",
+        "generated_utc": "2026-12-18T17:16:22.522304+00:00",
+        "video_input": true,
+        "audio_input": true,
+        "assistant_authored_caption": false,
+        "source_sha256": "8beca69b20fad2167cd35ec33a44a9dfca6ddd4fbafd209965d8ebdf500d3bd7",
+        "previous_caption_file_sha256": "996645d75219b44c4c2781338618317d63b38a0384e12b7da1dad5dff819cf8e"
+      }
+    }
+  ]
+}
