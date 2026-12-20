@@ -70,7 +70,7 @@ class HybridTextIndex:
             score = 0.0
             for term in terms:
                 idf = math.log1p((len(self.records) - self.df[term] + 0.5) / (self.df[term] + 0.5))
-                for weight, counts, normalization in ((2.0, title, 1.0),
+                for weight, counts, normalization in ((1.0, title, 1.0),
                                                      (1.0, description, 0.8 + 0.2 * length / self.average_length)):
                     count = counts[term]
                     if count:
