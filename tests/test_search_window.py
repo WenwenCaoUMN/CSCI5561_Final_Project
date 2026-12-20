@@ -81,6 +81,17 @@ class SearchWindowTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/video/not-a-video").status_code, 404)
         self.assertEqual(self.client.get("/assets/../video_titles.json").status_code, 404)
 
+    def test_hybrid_search_returns_original_and_degraded_as_separate_results(self):
+        (self.root / "Videos/01 Action/clip_0_vis_d.mp4").write_bytes(b"degraded-video")
+        response = self.client.post("/api/search", json={"query": "action", "mode": "semantic"})
+        self.assertEqual(response.status_code, 200)
+        results = response.json["results"]
+        self.assertEqual(len(results), 5)
+        by_filename = {result["filename"]: result for result in results}
+        self.assertIn("clip_0.mp4", by_filename)
+        self.assertIn("clip_0_vis_d.mp4", by_filename)
+        self.assertNotEqual(by_filename["clip_0.mp4"]["id"], by_filename["clip_0_vis_d.mp4"]["id"])
+
     def test_video_stream_supports_range_and_original_download(self):
         identifier = self.client.post("/api/search", json={"query": "action"}).json["results"][0]["id"]
         response = self.client.get(f"/api/video/{identifier}", headers={"Range": "bytes=0-3"})

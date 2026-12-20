@@ -98,8 +98,8 @@ class VideoLibrary:
                           has_description=record["has_description"], filename=record["path"].name,
                           score_label={"keyword": "Keyword score", "semantic": "Hybrid score", "semantic_raw": "Similarity"}[mode],
                           source_label=("Semantic + text matching" if record["has_description"] else "Semantic + title matching") if mode == "semantic" else ("Title + description" if record["has_description"] else "Title match"),
-                          **({"semantic_score": record["semantic_score"], "lexical_score": record["lexical_score"],
-                              "variant_count": record["variant_count"]} if mode == "semantic" else {}))
+                          **({"semantic_score": record["semantic_score"], "lexical_score": record["lexical_score"]}
+                             if mode == "semantic" else {}))
                     for record in results]
 
     def get(self, identifier):
