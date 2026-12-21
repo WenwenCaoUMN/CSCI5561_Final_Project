@@ -58,7 +58,7 @@ cd CSCI5561_Final_Project
 
 The included `embs/`, `videodesc/`, `vcavectors/`, and provenance JSON files enable existing-video search without regenerating the dataset features. Keyword text search does not load a model. New video extraction and experimental semantic text queries still require the appropriate Omni runtime and model download.
 
-The current index contains the complete 144-video text refresh; all 144 records passed local consistency validation after import. Native video/audio files were preserved. The current video similarity tables and edit/degradation figures were recomputed after this refresh. Older semantic diagnostics, caption-repair snapshots, and the root retrieval evaluation remain historical; see [saved output notes](outputs/README.md) before interpreting their scores. Import rollback backups remain local and are excluded from Git.
+The current index contains the complete 144-video text refresh; all 144 records passed local consistency validation after import. Native video/audio files were preserved. The current video similarity tables and edit/degradation figures were recomputed after this refresh. Older semantic diagnostics, caption-repair audit reports, and the root retrieval evaluation remain historical; see [saved output notes](outputs/README.md) before interpreting their scores. Future imports create local rollback backups, excluded from Git.
 
 1. Build the current upload packages locally:
 

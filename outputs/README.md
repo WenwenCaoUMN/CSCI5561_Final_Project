@@ -10,8 +10,8 @@ The folders here contain current comparison outputs and historical run snapshots
 - `video_similarity_20261218/`: current 6144-D fused similarity tables, the main
   and named-matrix workbooks, previews, and builders. These were recomputed after
   the complete text refresh. Both matrix names (`video` and `fused`) now refer to
-  the same 6144-D representation. Earlier caption-repair workbook variants remain
-  historical snapshots and are not current comparison outputs.
+  the same 6144-D representation. Superseded caption-repair workbook variants
+  were removed after the complete text refresh.
 - `edit_sensitivity_20261218/`: the three edit-effect figures and their 120 paired
   observations, recomputed from current 6144-D fused similarities. The short PDF
   names under `Figures/` are refreshed with the corresponding full-name exports.
@@ -29,11 +29,13 @@ The folders here contain current comparison outputs and historical run snapshots
   and generation audits, superseded by the complete text refresh.
 - `text_refresh_imports/`: import validation and replacement audit.
 
-The semantic snapshots, earlier caption-repair workbook variants, and root
+The semantic snapshots and root
 `retrieval_evaluation.json` predate the complete text refresh. Recompute them before
 reporting current retrieval quality. Current video comparison plots and the main
 similarity tables all use 6144-D fused video/audio/text features. After another
 text refresh, recompute both the tables and all video comparison figures.
 
-Local rollback backups are excluded from Git. Temporary import staging copies,
-CPU smoke outputs, and workbook inspection dumps are disposable and excluded.
+Obsolete local rollback backups were removed after validating all 144 refreshed
+records. New imports create local backups that are excluded from Git. Temporary
+import staging copies, CPU smoke outputs, and workbook inspection dumps are
+disposable and excluded.

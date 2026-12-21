@@ -17,10 +17,9 @@ Both matrix sheets use the same fused representation. The separately named
 hashes, and recomputation time. `workbook_data.json` supplies the Excel builders
 and the edit-effect analysis.
 
-The older `all_video_similarity_caption_repaired.xlsx` and
-`all_video_similarity_qwen_regenerated.xlsx` are historical caption-generation
-snapshots, not current similarity tables. Their contents are preserved as run
-history; use the two primary workbooks above for current comparisons.
+Superseded caption-repair workbook snapshots were removed after the complete
+text refresh. Caption correction and generation audit reports remain in the
+adjacent `caption_repairs/` and `qwen_caption_regeneration/` directories.
 
 To reproduce, run `compute_pairwise_similarity.py`, then `build_workbook.mjs` and
 `build_named_matrix.mjs` in this directory with the configured Artifact Tool Node
