@@ -87,7 +87,7 @@ class HybridTextIndex:
                                key=lambda i: (-lexical[i], self.records[i]["video_path"]))
         # Rank fusion avoids interpreting raw cosine and BM25 as comparable scales.
         # Fixed weights and rank constant are independent of dataset topic labels.
-        rank_constant, lexical_weight, semantic_weight = 20.0, 2.0, 1.0
+        rank_constant, lexical_weight, semantic_weight = 20.0, 1.0, 1.0
         scores = [0.0] * len(self.records)
         for rank, index in enumerate(semantic_order, 1):
             scores[index] += semantic_weight / (rank_constant + rank)
