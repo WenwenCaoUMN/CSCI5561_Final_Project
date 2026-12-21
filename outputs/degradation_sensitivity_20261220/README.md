@@ -69,16 +69,15 @@ not confidence intervals. Full captions are in `boxplot_captions.txt`.
 
 `Figures/degradation_by_video_condition_boxplot.pdf` and the corresponding PNG
 transpose the within-topic view into six recording-condition panels, in this
-order: Original, Background music, Brightness, Camera angle, Focal length, Scene.
+order: Original, Background music, Brightness, Camera angle, Zoom, Scene.
 Each panel contains visual, audio, and dual degradation boxes; each box contains
 one paired delta from each of the six action topics. There are 18 boxes and 108
 paired observations, with no within-topic averaging.
 
 Original selects each topic's baseline recording. Background music
 maps to `add_bgm`/`music`; Brightness to `lower_brightness`/`light`; Camera angle
-to `different_angle`/`angle`; Focal length to the existing `zoom_in`/`focus`
-recording group; and Scene to `different_scene`/`background`. Focal length is a
-group label requested for those recordings, not a measured optical quantity.
+to `different_angle`/`angle`; Zoom to the existing `zoom_in`/`focus`
+recording group; and Scene to `different_scene`/`background`.
 
 The chart uses the same blue/green/orange palette, black frames, white mean
 diamonds, common y-axis limits, Arial typography, and grid-free 2-by-3 layout

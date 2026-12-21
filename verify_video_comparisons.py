@@ -170,7 +170,7 @@ def main():
         condition_groups.setdefault((int(row["video_order"]), row["degradation"]), []).append(float(row["delta"]))
     condition_boxes = read_csv(DEG / "degradation_video_condition_summary.csv")
     condition_labels = {1: ("Original", 1), 2: ("Background music", 6), 3: ("Brightness", 4),
-                        4: ("Camera angle", 2), 5: ("Focal length", 5), 6: ("Scene", 3)}
+                        4: ("Camera angle", 2), 5: ("Zoom", 5), 6: ("Scene", 3)}
     assert len(condition_boxes) == len(condition_groups) == 18
     assert len({(row["video_condition_order"], row["degradation"]) for row in condition_boxes}) == 18
     for row in condition_boxes:

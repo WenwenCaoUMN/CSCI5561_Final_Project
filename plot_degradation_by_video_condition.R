@@ -6,7 +6,7 @@ out <- file.path(root, "outputs", "degradation_sensitivity_20261220")
 figures <- file.path(out, "Figures")
 dir.create(figures, recursive = TRUE, showWarnings = FALSE)
 obs <- read.csv(file.path(out, "original_degraded_pairs.csv"), stringsAsFactors = FALSE)
-condition_names <- c("Original", "Background music", "Brightness", "Camera angle", "Focal length", "Scene")
+condition_names <- c("Original", "Background music", "Brightness", "Camera angle", "Zoom", "Scene")
 video_orders <- c(1L, 6L, 4L, 2L, 5L, 3L)
 source_variants <- list(c("reference_video", "baseline"), c("add_bgm", "music"),
                         c("lower_brightness", "light"), c("different_angle", "angle"),
@@ -89,10 +89,10 @@ draw_figure()
 dev.off()
 writeLines(c(
   "Degradation effects grouped by recording condition using 6144-D fused video/audio/text embeddings.",
-  "Six framed panels, in order: Original, Background music, Brightness, Camera angle, Focal length, Scene.",
+  "Six framed panels, in order: Original, Background music, Brightness, Camera angle, Zoom, Scene.",
   "Original means each topic's baseline recording. It does not pool all 36 original recordings.",
   "Background music groups add_bgm/music; Brightness groups lower_brightness/light; Camera angle groups different_angle/angle.",
-  "Focal length is the requested label for the existing zoom recording group (source variants: zoom_in and focus), not a measured focal-length quantity. Scene groups different_scene/background.",
+  "Zoom groups source variants zoom_in and focus. Scene groups different_scene/background.",
   "Each box contains six original-to-degraded comparisons, one recording from each action topic under that recording condition. No within-topic averaging is applied.",
   "There are 18 boxes and 108 comparisons. The grouping transposes the within-topic view without changing the paired observations.",
   "Visual degradation is blue, audio degradation is green, and dual degradation is orange, matching the other boxplot figures.",
