@@ -50,8 +50,6 @@ draw_bar <- function() {
   text(x, result$upper + upper * 0.045, sprintf("%.3f", result$mean_delta), cex = 0.98)
   mtext("Manipulation", side = 1, line = 2.6, cex = 1.05)
   mtext("Mean \u0394", side = 2, line = 3.2, cex = 1.08)
-  mtext("Average manipulation effects across six topics", side = 3,
-        line = 1.15, adj = 0, font = 2, cex = 1.15)
   mtext("Bars: mean of six topic means; error bars: \u00b11 SD across topics (n = 6).",
         side = 1, outer = TRUE, line = 0.05, cex = 0.78)
   mtext("6144-D fused embeddings; each topic mean averages four matched conditions; \u0394 = 1 \u2212 cosine(reference, edited).",

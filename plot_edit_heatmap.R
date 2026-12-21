@@ -62,8 +62,6 @@ draw_heatmap <- function() {
        gap.axis = -1, cex.axis = 1.0)
   mtext("Overall mean", side = 2, at = 1, las = 1, line = 0.6, font = 2, cex = 1.0)
   mtext("Manipulation", side = 1, line = 2.5, cex = 1.07)
-  mtext("Mean change in fused video embedding similarity", side = 3, line = 1.3,
-        adj = 0, font = 2, cex = 1.18)
 
   par(mar = c(5.0, 0.5, 3.2, 3.7), family = "Arial",
       mgp = c(2.0, 0.6, 0), tcl = -0.25, xaxs = "i", yaxs = "i")

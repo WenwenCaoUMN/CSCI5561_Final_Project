@@ -31,8 +31,6 @@ draw_figure <- function() {
   par(oma = c(3.8, 3.7, 0.25, 0.5), mar = c(0, 0, 0, 0),
       family = "Arial", fg = "black", col.axis = "black", lend = "round")
   plot.new()
-  text(0, 0.82, "Original-to-degraded video similarity change", adj = c(0, 0.5),
-       font = 2, cex = 1.28)
   legend(x = 0.5, y = 0.30, xjust = 0.5, yjust = 0.5,
          legend = conditions, col = colors, pch = shapes, lty = line_types,
          lwd = 1.5, pt.cex = 1.15, horiz = TRUE, bty = "n", cex = 0.99,

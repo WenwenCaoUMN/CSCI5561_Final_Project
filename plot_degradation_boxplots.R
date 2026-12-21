@@ -112,8 +112,6 @@ draw_overall <- function() {
   box(bty = "o", col = "black", lwd = 0.9)
   mtext("Mean \u0394 within topic", side = 2, line = 3.2, cex = 1.08)
   mtext("Degradation", side = 1, line = 2.6, cex = 1.05)
-  mtext("Average degradation effects across six topics", side = 3,
-        line = 1.15, adj = 0, font = 2, cex = 1.15)
   mtext("Each box summarizes six topic means; diamonds and numeric labels show overall means.",
         side = 1, outer = TRUE, line = 0.05, cex = 0.78)
   mtext("6144-D fused embeddings; each topic mean averages six video pairs; whiskers: 1.5 IQR.",
