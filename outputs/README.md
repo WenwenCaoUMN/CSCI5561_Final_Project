@@ -18,9 +18,11 @@ The folders here contain current comparison outputs and historical run snapshots
 - `degradation_sensitivity_20261220/`: original-to-degraded comparisons recomputed
   from the current 6144-D fused video/audio/text features; 108 pairs, with source
   and feature provenance, a six-panel per-video figure, within-topic boxplots,
-  and overall boxplots of six topic means. Reproduce with
+  overall boxplots of six topic means, and six recording-condition boxplot panels
+  (original, music, brightness, angle, focal length, scene). Reproduce with
   `prepare_degradation_plot_data.py`, `plot_degradation_by_video.R`, and
-  `plot_degradation_boxplots.R` in the root. Boxplot numeric summaries are saved
+  `plot_degradation_boxplots.R`, and `plot_degradation_by_video_condition.R` in
+  the root. Boxplot numeric summaries are saved
   alongside the paired observations.
 - `semantic_diagnostics_20261218/`: keyword/semantic ranking diagnostics.
 - `caption_repairs/` and `qwen_caption_regeneration/`: historical caption correction

@@ -65,6 +65,33 @@ The boxplots use the existing edit palette: visual degradation is blue
 background grid or category separators. These are descriptive distributions,
 not confidence intervals. Full captions are in `boxplot_captions.txt`.
 
+## Additional figure: degradation by recording condition
+
+`Figures/degradation_by_video_condition_boxplot.pdf` and the corresponding PNG
+transpose the within-topic view into six recording-condition panels, in this
+order: Original, Background music, Brightness, Camera angle, Focal length, Scene.
+Each panel contains visual, audio, and dual degradation boxes; each box contains
+one paired delta from each of the six action topics. There are 18 boxes and 108
+paired observations, with no within-topic averaging.
+
+Original selects each topic's reference/baseline recording. Background music
+maps to `add_bgm`/`music`; Brightness to `lower_brightness`/`light`; Camera angle
+to `different_angle`/`angle`; Focal length to the existing `zoom_in`/`focus`
+recording group; and Scene to `different_scene`/`background`. Focal length is a
+group label requested for those recordings, not a measured optical quantity.
+
+The chart uses the same blue/green/orange palette, black frames, white mean
+diamonds, common y-axis limits, Arial typography, and grid-free 2-by-3 layout
+as the topic boxplot. Exact statistics are in
+`degradation_video_condition_summary.csv`, and the full caption is in
+`video_condition_boxplot_caption.txt`. The PNG is 4320 by 2550 pixels at 300 dpi.
+
+To reproduce this figure:
+
+```powershell
+& 'C:\Program Files\R\R-4.5.2\bin\Rscript.exe' plot_degradation_by_video_condition.R
+```
+
 To reproduce the two boxplot figures after preparing the paired data:
 
 ```powershell

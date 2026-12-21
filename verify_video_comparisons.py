@@ -165,6 +165,19 @@ def main():
                        if degradation == row["degradation"]]
         check_box_statistics(row, topic_means)
 
+    condition_groups = {}
+    for row in degraded:
+        condition_groups.setdefault((int(row["video_order"]), row["degradation"]), []).append(float(row["delta"]))
+    condition_boxes = read_csv(DEG / "degradation_video_condition_summary.csv")
+    condition_labels = {1: ("Original", 1), 2: ("Background music", 6), 3: ("Brightness", 4),
+                        4: ("Camera angle", 2), 5: ("Focal length", 5), 6: ("Scene", 3)}
+    assert len(condition_boxes) == len(condition_groups) == 18
+    assert len({(row["video_condition_order"], row["degradation"]) for row in condition_boxes}) == 18
+    for row in condition_boxes:
+        expected_label, expected_order = condition_labels[int(row["video_condition_order"])]
+        assert row["video_condition"] == expected_label and int(row["video_order"]) == expected_order
+        check_box_statistics(row, condition_groups[expected_order, row["degradation"]])
+
     book = workbook_cells(SIM / "all_video_similarity.xlsx")
     assert set(book) == {"All pairs", "Video matrix", "Fused matrix", "Catalog"}
     for name in ("Video matrix", "Fused matrix"):
@@ -184,7 +197,7 @@ def main():
     for i in range(144):
         for j in range(144):
             close(named[f"{column(j+2)}{i+6}"], matrix[i, j])
-    print("Verified 6144-D matrix, 10,296 pairs, 120 edit pairs, 108 degradation pairs, 18 topic boxes, three overall boxes, figure copies, and all exported workbook comparison values.")
+    print("Verified 6144-D matrix, 10,296 pairs, 120 edit pairs, 108 degradation pairs, 18 topic boxes, three overall boxes, 18 recording-condition boxes, figure copies, and all exported workbook comparison values.")
 
 
 if __name__ == "__main__":
