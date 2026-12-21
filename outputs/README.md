@@ -19,7 +19,7 @@ The folders here contain current comparison outputs and historical run snapshots
   from the current 6144-D fused video/audio/text features; 108 pairs, with source
   and feature provenance, a six-panel per-video figure, within-topic boxplots,
   overall boxplots of six topic means, and six recording-condition boxplot panels
-  (original, music, brightness, angle, focal length, scene). Reproduce with
+  (original, music, brightness, angle, zoom, scene). Reproduce with
   `prepare_degradation_plot_data.py`, `plot_degradation_by_video.R`, and
   `plot_degradation_boxplots.R`, and `plot_degradation_by_video_condition.R` in
   the root. Boxplot numeric summaries are saved

@@ -1,5 +1,15 @@
 # Video Content Analysis - Qwen2.5-Omni-3B
 
+**Note.**
+
+The generation of the code in the document is assisted by LLMs. Human check is performed for accuracy.
+
+This project extracts multimodal video features, supports text-to-video and
+video-to-video retrieval, and measures how recording changes and modality
+degradation affect video similarity. The prepared library contains 36 source
+recordings across six action topics and three degraded versions of each recording,
+for 144 videos in total.
+
 The active workflow uses **Qwen/Qwen2.5-Omni-3B** for video embeddings, audio embeddings, audiovisual descriptions, and title + description text embeddings. Titles come from `video_titles.json`; degraded variants inherit original titles.
 
 | Feature | Extraction | Dimensions |
@@ -12,6 +22,26 @@ The active workflow uses **Qwen/Qwen2.5-Omni-3B** for video embeddings, audio em
 These are pooled internal representations, **not a contrastively trained retrieval model**. Retrieval quality must be evaluated on the dataset. Concatenation does not imply that the three blocks are interchangeable in a trained shared retrieval space.
 
 This replaces the former 1408-D CLIP/CLAP/MiniLM and 164224-D Video-LLaMA representations. Regenerate every feature; do not mix old and new outputs. The active workflow does not load CLIP, CLAP, MiniLM, BLIP, or Video-LLaMA.
+
+## Workflow
+
+```mermaid
+flowchart TD
+    A[Prepared video library: 144 videos] --> B[Decode frames and primary audio in segments]
+    B --> C[Native visual and audio encoders]
+    C --> D[Pool tokens within segments, then weighted averaging across segments]
+    D --> E[Visual and audio vectors: 2048 dimensions each]
+    B --> F[Generate audiovisual descriptions]
+    F --> G[Combine title and description, then pool text decoder hidden states]
+    G --> H[Text vector: 2048 dimensions]
+    E --> I[L2-normalize each block and concatenate: 6144 dimensions]
+    H --> I
+    I --> J[Normalize for cosine comparison]
+    J --> K[Video-to-video retrieval]
+    J --> L[Pairwise similarities and seven comparison figures]
+    H --> M[Raw semantic text-to-video retrieval with an encoded query]
+    F --> N[Keyword text-to-video retrieval using titles and descriptions]
+```
 
 ## Generate all 144 videos in Colab L4
 
@@ -28,7 +58,7 @@ cd CSCI5561_Final_Project
 
 The included `embs/`, `videodesc/`, `vcavectors/`, and provenance JSON files enable existing-video search without regenerating the dataset features. Keyword text search does not load a model. New video extraction and experimental semantic text queries still require the appropriate Omni runtime and model download.
 
-The current index contains the complete 144-video text refresh; all 144 records passed local consistency validation after import. Native video/audio files were preserved. Dated analysis snapshots and the root retrieval evaluation predate this refresh; see [saved output notes](outputs/README.md) before interpreting their text or fused scores. Import rollback backups remain local and are excluded from Git.
+The current index contains the complete 144-video text refresh; all 144 records passed local consistency validation after import. Native video/audio files were preserved. The current video similarity tables and edit/degradation figures were recomputed after this refresh. Older semantic diagnostics, caption-repair snapshots, and the root retrieval evaluation remain historical; see [saved output notes](outputs/README.md) before interpreting their scores. Import rollback backups remain local and are excluded from Git.
 
 1. Build the current upload packages locally:
 
@@ -65,6 +95,12 @@ Official references: [Qwen2.5-Omni-3B model and memory guidance](https://hugging
 | `text_embeddings.py` | Query text encoding and refresh title/description embeddings |
 | `prepare_colab_bundle.py` | Rebuild upload ZIPs and their manifests |
 | `Run_All_Vectors_Colab.ipynb` | L4 preflight, installation, smoke/full runs, validation, export |
+| `search_window.py` / `search_videos.py` | Browser and CLI text-to-video retrieval |
+| `video_search_window.py` / `video_similarity.py` | Browser video-to-video retrieval and validated cosine ranking |
+| `compute_pairwise_similarity.py` | Export current fused similarity matrices and all unique video pairs |
+| `prepare_edit_plot_data.py` / `prepare_degradation_plot_data.py` | Prepare paired observations and analysis provenance |
+| `plot_edit_*.R` / `plot_degradation_*.R` | Render the seven comparison figures as PDF, PNG, and previews |
+| `verify_video_comparisons.py` | Check comparisons, summaries, figure copies, and exported workbook values |
 
 Run `prepare_colab_bundle.py` to refresh all three delivery files in `qwen_colab/`, including the notebook. The root notebook is the editable source; the copy in `qwen_colab/` is the generated delivery copy.
 
@@ -116,7 +152,8 @@ the same equal-weight **6144-D fused embedding**. Run `compute_pairwise_similari
 to refresh the tables, then `prepare_edit_plot_data.py` and the three `plot_edit_*.R`
 scripts to refresh the edit figures. Original-to-degraded figures use
 `prepare_degradation_plot_data.py`, `plot_degradation_by_video.R`, and
-`plot_degradation_boxplots.R` (within-topic distributions and overall topic means). Regenerate
+`plot_degradation_boxplots.R` (within-topic distributions and overall topic means),
+plus `plot_degradation_by_video_condition.R` (recording-condition distributions). Regenerate
 these comparisons after changing any component, including the text embeddings.
 Text-query retrieval continues to compare 2048-D text embeddings.
 
@@ -143,6 +180,50 @@ python -m pip install -r requirements-ui.txt
 Text semantic queries load only the original Omni text decoder and tokenizer in BF16, using the same checkpoint and pooling as the indexed text features. Audio/video encoders and their processors are not loaded for text queries. First-load time, host memory use, and CPU latency remain substantially greater than MiniLM. Install `requirements-ui.txt` in addition to PyTorch/Transformers to include Accelerate. Existing video vectors can be ranked without loading the model. New uploaded video extraction requires CUDA/BF16. The UI checks its interpreter before advertising extraction availability; use `--model-python` for a separate CUDA environment. Uploaded queries inherit the library's pinned configuration.
 
 MOV previews and posters are cached for browser playback; original media are preserved.
+
+## Reproduce the comparison figures
+
+Use the current video library, embeddings, descriptions, fused vectors, manifest,
+and pipeline configuration together. Python prepares the comparisons; R renders
+the figures using base R and Cairo graphics. Make `Rscript` available on `PATH`
+or call it using its installed absolute path.
+
+Run these commands from the project root:
+
+```powershell
+python compute_pairwise_similarity.py
+python prepare_edit_plot_data.py
+Rscript plot_edit_sensitivity.R
+Rscript plot_edit_bar.R
+Rscript plot_edit_heatmap.R
+python prepare_degradation_plot_data.py
+Rscript plot_degradation_by_video.R
+Rscript plot_degradation_boxplots.R
+Rscript plot_degradation_by_video_condition.R
+python verify_video_comparisons.py
+```
+
+All video comparison figures use equal-weight **6144-D fused embeddings** and
+define **variation = 1 - cosine(original, compared video)**. Larger values mean
+a larger change in the representation. CSV column names retain `delta` and
+`mean_delta` for compatibility; figure labels use `Variation` or `Mean variation`.
+
+| Figure | What it summarizes | Output folder |
+|---|---|---|
+| Edit effects by topic | Six topic panels; means and sample SD over four matched conditions for each recording edit | `outputs/edit_sensitivity_20261218/` |
+| Overall edit effects | Mean of six topic means by edit; error bars show SD across topics | `outputs/edit_sensitivity_20261218/` |
+| Edit heatmap | Six topics by five edits, plus the overall mean row | `outputs/edit_sensitivity_20261218/` |
+| Degradation by video | Each source recording compared with its visual, audio, and dual degraded versions; 108 pairs | `outputs/degradation_sensitivity_20261220/` |
+| Degradation by topic | Six topic panels; each box contains six paired variations | `outputs/degradation_sensitivity_20261220/` |
+| Overall degradation | Three boxes; each contains six within-topic means | `outputs/degradation_sensitivity_20261220/` |
+| Degradation by recording condition | Six panels: Original, Background music, Brightness, Camera angle, Zoom, Scene; each box contains six topics | `outputs/degradation_sensitivity_20261220/` |
+
+The Python preparation scripts check source and feature provenance. The
+verification script also checks the saved workbook values; the commands above
+regenerate comparison data and figures, and do not rebuild the XLSX workbooks.
+See the [edit analysis notes](outputs/edit_sensitivity_20261218/README.md) and
+[degradation analysis notes](outputs/degradation_sensitivity_20261220/README.md)
+for pairing details and interpretation.
 
 ## Verification and interpretation
 

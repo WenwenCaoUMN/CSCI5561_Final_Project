@@ -61,7 +61,7 @@ draw_heatmap <- function() {
   axis(2, at = 7:2, labels = topic_names, las = 1, tick = FALSE,
        gap.axis = -1, cex.axis = 1.0)
   mtext("Overall mean", side = 2, at = 1, las = 1, line = 0.6, font = 2, cex = 1.0)
-  mtext("Manipulation", side = 1, line = 2.5, cex = 1.07)
+  mtext("Adjustments", side = 1, line = 2.5, cex = 1.07)
 
   par(mar = c(5.0, 0.5, 3.2, 3.7), family = "Arial",
       mgp = c(2.0, 0.6, 0), tcl = -0.25, xaxs = "i", yaxs = "i")

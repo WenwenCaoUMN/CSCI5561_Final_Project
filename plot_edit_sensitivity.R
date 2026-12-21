@@ -78,7 +78,7 @@ draw_figure <- function() {
   }
   mtext("Variation = 1 \u2212 cosine(original, edited)", side = 2,
         outer = TRUE, line = 2.05, cex = 1.07)
-  mtext("Manipulation", side = 1, outer = TRUE, line = 0.25, cex = 1.07)
+  mtext("Adjustments", side = 1, outer = TRUE, line = 0.25, cex = 1.07)
   mtext("6144-D fused embeddings. Points: mean; bars: \u00b11 SD across four matched conditions (descriptive, related observations).",
         side = 1, outer = TRUE, line = 2.05, cex = 0.76, col = "black")
 }
