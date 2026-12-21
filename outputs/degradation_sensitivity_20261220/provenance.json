@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-12-21T00:34:53.323694+00:00",
+  "created_utc": "2026-12-21T01:33:37.555922+00:00",
   "feature": "Equal-weight video/audio/text concatenation, normalized before cosine comparison",
   "dimension": 6144,
   "model": "Qwen/Qwen2.5-Omni-3B",
@@ -10,7 +10,7 @@
   "original_videos": 36,
   "compared_videos": 144,
   "matched_pairs": 108,
-  "data_sha256": "9b7c42eaf78fb4a4dc5d8f1c4b927d4bd9c17c6bcd284437dd3c9e0e21248d01",
+  "data_sha256": "15fe9ae85d65f01e2c8e09c32de92fc36c26c24e151e71b147aa912035a90272",
   "sources": {
     "pouring_water_reference_video": {
       "video_path": "Videos/01 Pouring Water/pouring_water_reference_video.MOV",

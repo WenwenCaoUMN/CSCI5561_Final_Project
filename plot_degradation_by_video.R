@@ -9,7 +9,7 @@ dir.create(figures, showWarnings = FALSE, recursive = TRUE)
 obs <- read.csv(file.path(out, "original_degraded_pairs.csv"), stringsAsFactors = FALSE)
 topic_names <- c("Pouring water", "Fast movement", "Typing", "Stirring", "Crumpling paper", "Turning pages")
 conditions <- c("Visual degraded", "Audio degraded", "Visual + audio degraded")
-xlabels <- c("Reference", "Camera\nangle", "Scene", "Lighting", "Zoom /\nfocus", "Add\nmusic")
+xlabels <- c("Original", "Camera\nangle", "Scene", "Lighting", "Zoom", "Add\nmusic")
 colors <- c("#8DB7D8", "#4B87B7", "#123D62")
 shapes <- c(16, 17, 15)
 line_types <- c(1, 2, 3)
@@ -80,12 +80,12 @@ dev.off()
 writeLines(capture.output(sessionInfo()), file.path(out, "R_sessionInfo.txt"))
 writeLines(c(
   "Original-to-degraded video similarity changes using equal-weight 6144-D fused video/audio/text embeddings.",
-  "Panels show six action categories. The six x positions are distinct source recordings: reference, angle, scene, lighting, zoom/focus, and added music.",
+  "Panels show six action categories. The six x positions are distinct source recordings: original, angle, scene, lighting, zoom, and added music.",
   "Each point is delta = 1 - cosine(original recording, its own degraded version); larger values indicate larger changes.",
   "Light blue circles/solid lines: visual degradation. Medium blue triangles/dashed lines: audio degradation. Dark blue squares/dotted lines: dual degradation.",
   "There are 36 original recordings and three paired conditions each, giving 108 comparisons. No averaging or error bars are used.",
   "Lines guide the eye across categorical recordings, and small horizontal offsets separate coincident points.",
   "All panels share one y-axis scale. Features, component hashes, source video hashes, and original/degraded pairing were validated before plotting.",
-  "The zoom/focus label groups zoom_in recordings with focus recordings, following the existing edit analysis mapping."
+  "The zoom category includes source variants named zoom_in and focus, following the existing edit analysis mapping."
 ), file.path(out, "figure_caption.txt"))
 cat("Created the six-panel degradation figure: 108 pairs; PNG, vector PDF, and preview.\n")

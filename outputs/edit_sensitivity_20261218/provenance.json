@@ -8,6 +8,6 @@
   "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
   "source_created_utc": "2026-12-21T00:39:48.146258+00:00",
   "matched_pairs": 120,
-  "metric": "delta = 1 - cosine(reference, edited), within the same condition",
+  "metric": "delta = 1 - cosine(original, edited), within the same condition; original is the baseline recording",
   "observations_sha256": "b46f85d637f7bfe8bd803cc2396921cafd487d8f0c6e26bb95539789ac78042c"
 }

@@ -74,7 +74,7 @@ def main():
         feature_kind="fused", embedding_dimension=6144, source=SOURCE.relative_to(ROOT).as_posix(),
         source_sha256=digest_file(SOURCE), model=metadata["model"], revision=metadata["revision"],
         feature_signature=metadata["feature_signature"], source_created_utc=metadata["created_utc"],
-        matched_pairs=len(rows), metric="delta = 1 - cosine(reference, edited), within the same condition",
+        matched_pairs=len(rows), metric="delta = 1 - cosine(original, edited), within the same condition; original is the baseline recording",
         observations_sha256=digest_file(OUT / "edit_delta_observations.csv")), indent=2)+"\n", encoding="utf-8")
     print(f"Prepared {len(rows)} matched-condition observations and {len(summaries)} mean/SD summaries.")
     print(f"Maximum mean + SD: {max(r['mean_plus_sd'] for r in summaries):.6f}")

@@ -4,9 +4,10 @@ All three figures were recomputed from the active equal-weight video/audio/text
 embeddings. Each 2048-D component is normalized separately, concatenated into a
 6144-D vector, and the fused vector is normalized before cosine comparison.
 
-For each topic and edit, the reference recording is compared with the edited
+For each topic and edit, the original baseline recording is compared with the edited
 recording under the same condition: original, visual degraded, audio degraded,
-or dual degraded. `delta = 1 - cosine(reference, edited)`. There are 120 pairs,
+or dual degraded. `delta = 1 - cosine(original, edited)`, where original denotes
+the baseline recording under the same condition. There are 120 pairs,
 covering six topics, five edits, and four matched conditions.
 
 - `Figures/mean_sd.pdf`: six panels; each point averages the four conditions for

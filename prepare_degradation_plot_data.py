@@ -21,7 +21,7 @@ TOPICS = [
     ("Crumpling paper", "crumpling_paper", ["reference_video", "different_angle", "different_scene", "lower_brightness", "zoom_in", "add_bgm"]),
     ("Turning pages", "turning_pages", ["baseline", "angle", "background", "light", "focus", "music"]),
 ]
-VIDEO_LABELS = ["Reference", "Camera angle", "Scene", "Lighting", "Zoom / focus", "Add music"]
+VIDEO_LABELS = ["Original", "Camera angle", "Scene", "Lighting", "Zoom", "Add music"]
 CONDITIONS = [
     ("Visual degraded", "_vis_d", "visual"),
     ("Audio degraded", "_aud_d", "audio"),

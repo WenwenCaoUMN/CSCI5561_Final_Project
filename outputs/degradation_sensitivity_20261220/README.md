@@ -7,7 +7,7 @@ audio-degraded, and dual-degraded versions, giving **108 paired comparisons**.
 
 The first figure, `Figures/degradation_by_video.pdf` and
 `Figures/degradation_by_video.png`, contains six action-category panels. Within
-each panel, the six x positions represent the reference recording and the five
+each panel, the six x positions represent the original baseline recording and the five
 camera/edit variants. Each point shows `1 - cosine(original, degraded)`, so larger
 values indicate greater change. No values are averaged and no error bars are used.
 
@@ -17,7 +17,7 @@ values indicate greater change. No values are averaged and no error bars are use
 
 Lines connect categorical recordings only to guide the eye. Small horizontal
 offsets separate coincident points. All panels share the same y-axis scale.
-The zoom/focus category follows the existing mapping of `zoom_in` and `focus`
+The zoom category follows the existing mapping of `zoom_in` and `focus`
 recordings. Exact input names and both fused and component cosines are in
 `original_degraded_pairs.csv`.
 
@@ -74,7 +74,7 @@ Each panel contains visual, audio, and dual degradation boxes; each box contains
 one paired delta from each of the six action topics. There are 18 boxes and 108
 paired observations, with no within-topic averaging.
 
-Original selects each topic's reference/baseline recording. Background music
+Original selects each topic's baseline recording. Background music
 maps to `add_bgm`/`music`; Brightness to `lower_brightness`/`light`; Camera angle
 to `different_angle`/`angle`; Focal length to the existing `zoom_in`/`focus`
 recording group; and Scene to `different_scene`/`background`. Focal length is a

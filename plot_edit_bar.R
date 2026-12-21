@@ -52,7 +52,7 @@ draw_bar <- function() {
   mtext("Mean \u0394", side = 2, line = 3.2, cex = 1.08)
   mtext("Bars: mean of six topic means; error bars: \u00b11 SD across topics (n = 6).",
         side = 1, outer = TRUE, line = 0.05, cex = 0.78)
-  mtext("6144-D fused embeddings; each topic mean averages four matched conditions; \u0394 = 1 \u2212 cosine(reference, edited).",
+  mtext("6144-D fused embeddings; each topic mean averages four matched conditions; \u0394 = 1 \u2212 cosine(original, edited).",
         side = 1, outer = TRUE, line = 1.10, cex = 0.78)
 }
 
