@@ -6,7 +6,7 @@ The generation of the code in the document is assisted by LLMs. Human check is p
 
 Original project GitHub repository: [VideoContentAnalysis_CHI26](https://github.com/maleehamasood/VideoContentAnalysis_CHI26).
 
-**Citation.** If you use the original repository or its pipeline, please cite:
+**Reference:**
 
 ```bibtex
 @inproceedings{10.1145/3772318.3790311,
@@ -324,3 +324,17 @@ checksums, copied packets, decoded streams, and media loading. The local macOS
 Decord compatibility build returned different frames at some sparse seeks
 for 12 audio-only MOV clips. Sequential FFmpeg decoding produced identical
 frames for each original and audio-only pair.
+
+## Citation
+
+If you use the original repository or its pipeline, please cite:
+
+```bibtex
+@inproceedings{10.1145/3772318.3790311,
+author = {Masood, Maleeha and Kannan, Shreya and Liu, Zikun and Vasisht, Deepak and Gupta, Indranil},
+title = {Counting How the Seconds Count: Understanding TikTok Behavior via ML-driven Analysis of Video Content},
+url = {https://doi.org/10.1145/3772318.3790311},
+booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+series = {CHI '26}
+}
+```
