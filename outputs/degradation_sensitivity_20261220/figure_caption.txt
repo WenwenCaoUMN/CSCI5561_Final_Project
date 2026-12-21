@@ -1,6 +1,6 @@
 Original-to-degraded video similarity changes using equal-weight 6144-D fused video/audio/text embeddings.
 Panels show six action categories. The six x positions are distinct source recordings: original, angle, scene, lighting, zoom, and added music.
-Each point is delta = 1 - cosine(original recording, its own degraded version); larger values indicate larger changes.
+Each point is variation = 1 - cosine(original recording, its own degraded version); larger values indicate larger changes.
 Light blue circles/solid lines: visual degradation. Medium blue triangles/dashed lines: audio degradation. Dark blue squares/dotted lines: dual degradation.
 There are 36 original recordings and three paired conditions each, giving 108 comparisons. No averaging or error bars are used.
 Lines guide the eye across categorical recordings, and small horizontal offsets separate coincident points.

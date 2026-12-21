@@ -72,8 +72,8 @@ draw_heatmap <- function() {
   rect(0.10, 0, 0.55, color_limit, border = "black", lwd = 0.8)
   axis(4, at = color_ticks, labels = sprintf("%.2f", color_ticks),
        pos = 0.55, las = 1, cex.axis = 0.90, lwd = 0, lwd.ticks = 0.7)
-  text(0.33, color_limit*1.08, "Mean \u0394", cex = 0.95, xpd = NA)
-  mtext("\u0394 = 1 \u2212 cosine(original, edited); darker cells indicate a larger change.",
+  text(0.33, color_limit*1.08, "Mean\nvariation", cex = 0.95, xpd = NA)
+  mtext("Variation = 1 \u2212 cosine(original, edited); darker cells indicate a larger change.",
         side = 1, outer = TRUE, line = 0.05, cex = 0.78)
   mtext("6144-D fused embeddings; each cell averages four matched conditions; overall mean averages six topics.",
         side = 1, outer = TRUE, line = 1.10, cex = 0.78)

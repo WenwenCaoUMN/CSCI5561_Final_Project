@@ -59,7 +59,7 @@ draw_figure <- function() {
     mtext(sprintf("(%s) %s", letters[topic_number], topic_names[topic_number]),
           side = 3, line = 0.7, adj = 0, font = 2, cex = 1.10)
   }
-  mtext("\u0394 = 1 \u2212 cosine(original, degraded)", side = 2, outer = TRUE, line = 2.05, cex = 1.06)
+  mtext("Variation = 1 \u2212 cosine(original, degraded)", side = 2, outer = TRUE, line = 2.05, cex = 1.06)
   mtext("Video variant", side = 1, outer = TRUE, line = 0.35, cex = 1.05)
   mtext("Each point compares a video with its own degraded version: 108 pairs, using 6144-D video + audio + text embeddings.",
         side = 1, outer = TRUE, line = 1.85, cex = 0.77)
@@ -81,7 +81,7 @@ writeLines(capture.output(sessionInfo()), file.path(out, "R_sessionInfo.txt"))
 writeLines(c(
   "Original-to-degraded video similarity changes using equal-weight 6144-D fused video/audio/text embeddings.",
   "Panels show six action categories. The six x positions are distinct source recordings: original, angle, scene, lighting, zoom, and added music.",
-  "Each point is delta = 1 - cosine(original recording, its own degraded version); larger values indicate larger changes.",
+  "Each point is variation = 1 - cosine(original recording, its own degraded version); larger values indicate larger changes.",
   "Light blue circles/solid lines: visual degradation. Medium blue triangles/dashed lines: audio degradation. Dark blue squares/dotted lines: dual degradation.",
   "There are 36 original recordings and three paired conditions each, giving 108 comparisons. No averaging or error bars are used.",
   "Lines guide the eye across categorical recordings, and small horizontal offsets separate coincident points.",

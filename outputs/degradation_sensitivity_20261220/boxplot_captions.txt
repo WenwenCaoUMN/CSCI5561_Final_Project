@@ -1,10 +1,10 @@
 Figure 2: Degradation effects within each topic, using 6144-D fused video/audio/text embeddings.
 Six framed panels in a 2-by-3 layout each contain three boxes: visual (blue), audio (green), and dual degradation (orange), using the existing edit-figure palette.
-Each box contains the six original-to-degraded video-pair deltas for that topic and condition. There are 18 boxes and 108 observations.
+Each box contains the six original-to-degraded video-pair variations for that topic and condition. There are 18 boxes and 108 observations.
 White diamonds indicate arithmetic means. Center lines show medians, boxes show Tukey hinges (IQR), and whiskers extend to observations within 1.5 IQR.
 Only observations beyond the whiskers are drawn as separate points. Background grid lines, separators, repeated legends, and per-panel numeric labels are omitted.
 Figure 3: Degradation effects across six topic means, using one within-topic mean per topic and degradation condition.
-Each of the three boxes contains six topic means. Each topic mean averages its six video-pair deltas; topics receive equal weight.
+Each of the three boxes contains six topic means. Each topic mean averages its six video-pair variations; topics receive equal weight.
 The overall figure contains 18 topic means, not 108 individual video-pair observations. Diamonds and labels show the mean of six topic means.
 Both boxplot figures share the y-axis range, the blue/green/orange mapping, Arial typography, and black frames from the existing edit-figure style.
 These are descriptive distributions over the prepared recordings and topics, not independent experimental replicates or confidence intervals.

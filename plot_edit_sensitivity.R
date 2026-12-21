@@ -76,7 +76,7 @@ draw_figure <- function() {
     mtext(sprintf("(%s) %s", letters[topic_number], z$topic[1]),
           side = 3, line = 0.7, adj = 0, font = 2, cex = 1.10)
   }
-  mtext("\u0394 = 1 \u2212 cosine(original, edited)", side = 2,
+  mtext("Variation = 1 \u2212 cosine(original, edited)", side = 2,
         outer = TRUE, line = 2.05, cex = 1.07)
   mtext("Manipulation", side = 1, outer = TRUE, line = 0.25, cex = 1.07)
   mtext("6144-D fused embeddings. Points: mean; bars: \u00b11 SD across four matched conditions (descriptive, related observations).",
@@ -99,7 +99,7 @@ draw_figure()
 dev.off()
 writeLines(capture.output(sessionInfo()), file.path(out, "R_sessionInfo.txt"))
 writeLines(c("Six-panel plot of manipulation effects on equal-weight 6144-D fused video/audio/text embeddings.",
-             "Delta = 1 - cosine(original, edited), paired within each condition; original denotes the baseline recording under that condition.",
+             "Variation = 1 - cosine(original, edited), paired within each condition; original denotes the baseline recording under that condition.",
              "Points show mean and bars show sample SD over original, visual-degraded, audio-degraded and dual-degraded conditions.",
              "Each panel/edit has n=4 matched-condition observations; each edit has 24 pairs across six topics.",
              "Conditions are related observations. Error bars are descriptive SD, not confidence intervals.",

@@ -68,7 +68,7 @@ draw_figure <- function() {
     mtext(sprintf("(%s) %s", letters[i], condition_names[i]),
           side = 3, line = 0.7, adj = 0, font = 2, cex = 1.10)
   }
-  mtext("\u0394 = 1 \u2212 cosine(original, degraded)", side = 2, outer = TRUE, line = 2.05, cex = 1.07)
+  mtext("Variation = 1 \u2212 cosine(original, degraded)", side = 2, outer = TRUE, line = 2.05, cex = 1.07)
   mtext("Degradation", side = 1, outer = TRUE, line = 0.25, cex = 1.07)
   mtext("6144-D fused embeddings; n = 6 topics per box. Boxes: IQR; center lines: medians; whiskers: 1.5 IQR; diamonds: means.",
         side = 1, outer = TRUE, line = 2.05, cex = 0.76)

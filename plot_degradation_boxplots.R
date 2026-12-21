@@ -89,7 +89,7 @@ draw_topic <- function() {
     mtext(sprintf("(%s) %s", letters[topic_number], topics[topic_number]),
           side = 3, line = 0.7, adj = 0, font = 2, cex = 1.10)
   }
-  mtext("\u0394 = 1 \u2212 cosine(original, degraded)", side = 2, outer = TRUE, line = 2.05, cex = 1.07)
+  mtext("Variation = 1 \u2212 cosine(original, degraded)", side = 2, outer = TRUE, line = 2.05, cex = 1.07)
   mtext("Degradation", side = 1, outer = TRUE, line = 0.25, cex = 1.07)
   mtext("6144-D fused embeddings; n = 6 video pairs per box. Boxes: IQR; center lines: medians; whiskers: 1.5 IQR; diamonds: means.",
         side = 1, outer = TRUE, line = 2.05, cex = 0.76)
@@ -110,7 +110,7 @@ draw_overall <- function() {
        tick = FALSE, cex.axis = 1.00, gap.axis = -1, line = 0.35)
   axis(2, at = yticks, labels = sprintf("%.2f", yticks), las = 1, cex.axis = 0.98, lwd = 0.9)
   box(bty = "o", col = "black", lwd = 0.9)
-  mtext("Mean \u0394 within topic", side = 2, line = 3.2, cex = 1.08)
+  mtext("Mean variation within topic", side = 2, line = 3.2, cex = 1.08)
   mtext("Degradation", side = 1, line = 2.6, cex = 1.05)
   mtext("Each box summarizes six topic means; diamonds and numeric labels show overall means.",
         side = 1, outer = TRUE, line = 0.05, cex = 0.78)
@@ -138,11 +138,11 @@ export_figure("degradation_overall_boxplot", draw_overall, 9, 6.5)
 writeLines(c(
   "Figure 2: Degradation effects within each topic, using 6144-D fused video/audio/text embeddings.",
   "Six framed panels in a 2-by-3 layout each contain three boxes: visual (blue), audio (green), and dual degradation (orange), using the existing edit-figure palette.",
-  "Each box contains the six original-to-degraded video-pair deltas for that topic and condition. There are 18 boxes and 108 observations.",
+  "Each box contains the six original-to-degraded video-pair variations for that topic and condition. There are 18 boxes and 108 observations.",
   "White diamonds indicate arithmetic means. Center lines show medians, boxes show Tukey hinges (IQR), and whiskers extend to observations within 1.5 IQR.",
   "Only observations beyond the whiskers are drawn as separate points. Background grid lines, separators, repeated legends, and per-panel numeric labels are omitted.",
   "Figure 3: Degradation effects across six topic means, using one within-topic mean per topic and degradation condition.",
-  "Each of the three boxes contains six topic means. Each topic mean averages its six video-pair deltas; topics receive equal weight.",
+  "Each of the three boxes contains six topic means. Each topic mean averages its six video-pair variations; topics receive equal weight.",
   "The overall figure contains 18 topic means, not 108 individual video-pair observations. Diamonds and labels show the mean of six topic means.",
   "Both boxplot figures share the y-axis range, the blue/green/orange mapping, Arial typography, and black frames from the existing edit-figure style.",
   "These are descriptive distributions over the prepared recordings and topics, not independent experimental replicates or confidence intervals.",
