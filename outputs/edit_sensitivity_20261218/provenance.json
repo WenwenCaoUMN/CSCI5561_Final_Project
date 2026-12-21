@@ -1,0 +1,13 @@
+{
+  "feature_kind": "fused",
+  "embedding_dimension": 6144,
+  "source": "outputs/video_similarity_20261218/workbook_data.json",
+  "source_sha256": "277a1a84959e1641ff566d620e463b56a8f300bc977ed1f92f23d24ae0f27055",
+  "model": "Qwen/Qwen2.5-Omni-3B",
+  "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "feature_signature": "aac00ca5739446051e0863da735f0edbf8174854a3c6cf7baedb6bd1d912f625",
+  "source_created_utc": "2026-12-21T00:39:48.146258+00:00",
+  "matched_pairs": 120,
+  "metric": "delta = 1 - cosine(reference, edited), within the same condition",
+  "observations_sha256": "b46f85d637f7bfe8bd803cc2396921cafd487d8f0c6e26bb95539789ac78042c"
+}

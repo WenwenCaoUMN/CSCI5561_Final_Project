@@ -42,5 +42,5 @@ Drag the downloaded ZIP onto `Import_Text_Refresh.cmd` in the project root, or r
 The importer does not load a model. It verifies downloaded file hashes, matching local videos/titles/checkpoint/native features, and consistency of refreshed captions, text embeddings, and fused vectors.
 Original files are backed up in `outputs/text_refresh_imports/<timestamp>/backup/`. Failed replacements are rolled back. Refresh the local search page after import.
 
-Existing similarity Excel/CSV files in `outputs/` are historical snapshots. Recompute them when analyzing refreshed text/fused embeddings. Pure-video plots are unaffected by a text-only refresh.
+Video-to-video similarity tables and all edit/degradation figures use 6144-D fused video/audio/text embeddings. After a text refresh, recompute the pairwise tables and regenerate all related figures, because their text component has changed. Earlier saved workbook variants remain historical snapshots.
 Output constraints reduce dialogue contamination but do not guarantee factual accuracy or turn decoder features into trained semantic retrieval embeddings.

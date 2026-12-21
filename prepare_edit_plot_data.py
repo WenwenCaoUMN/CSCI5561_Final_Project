@@ -1,9 +1,11 @@
-"""Prepare matched-condition edit deltas for the R research figure."""
+"""Prepare matched-condition edit deltas from current 6144-D fused video features."""
 
 import csv
 import json
 from pathlib import Path
 import statistics
+
+from feature_schema import digest_file
 
 
 ROOT = Path(__file__).resolve().parent
@@ -33,6 +35,15 @@ def write_csv(path, rows):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     data = json.loads(SOURCE.read_text(encoding="utf-8"))
+    metadata = data["summary"]
+    if metadata.get("feature_kind") != "fused" or metadata.get("embedding_dimension") != 6144:
+        raise ValueError("Recompute pairwise similarities using 6144-D fused embeddings first.")
+    for name in ("input_manifest", "pipeline_config"):
+        if metadata[f"{name}_sha256"] != digest_file(ROOT / f"{name}.json"):
+            raise ValueError(f"Stale similarity inputs: {name}; recompute pairwise similarities.")
+    for stem, source in metadata["sources"].items():
+        if source["vector_sha256"] != digest_file(ROOT / source["vector_path"]):
+            raise ValueError(f"Stale fused vector: {stem}; recompute pairwise similarities.")
     lookup = {r["stem"]: i for i, r in enumerate(data["catalog"])}
     rows, summaries = [], []
     for topic_order, (topic, prefix, baseline, edits) in enumerate(TOPICS, 1):
@@ -42,12 +53,13 @@ def main():
                 reference = f"{prefix}_{baseline}{suffix}"
                 target = f"{prefix}_{edit}{suffix}"
                 i, j = lookup[reference], lookup[target]
-                value = 1.0 - data["matrices"]["video"][i][j]
+                cosine = data["matrices"]["fused"][i][j]
+                value = 1.0 - cosine
                 assert -1e-12 <= value <= 2
                 deltas.append(value)
                 rows.append(dict(topic_order=topic_order, topic=topic, edit_order=edit_order,
                                  edit=LABELS[edit], source_edit=edit, condition=condition, reference=reference,
-                                 edited=target, delta=value))
+                                 edited=target, cosine=cosine, delta=value, embedding_dimension=6144))
             mean, sd = statistics.mean(deltas), statistics.stdev(deltas)
             summaries.append(dict(topic_order=topic_order, topic=topic, edit_order=edit_order,
                                   edit=LABELS[edit], n=len(deltas), mean=mean, sd=sd,
@@ -58,6 +70,12 @@ def main():
         assert len({r["topic"] for r in rows if r["edit"] == edit}) == 6
     write_csv(OUT / "edit_delta_observations.csv", rows)
     write_csv(OUT / "edit_delta_summary.csv", summaries)
+    (OUT / "provenance.json").write_text(json.dumps(dict(
+        feature_kind="fused", embedding_dimension=6144, source=SOURCE.relative_to(ROOT).as_posix(),
+        source_sha256=digest_file(SOURCE), model=metadata["model"], revision=metadata["revision"],
+        feature_signature=metadata["feature_signature"], source_created_utc=metadata["created_utc"],
+        matched_pairs=len(rows), metric="delta = 1 - cosine(reference, edited), within the same condition",
+        observations_sha256=digest_file(OUT / "edit_delta_observations.csv")), indent=2)+"\n", encoding="utf-8")
     print(f"Prepared {len(rows)} matched-condition observations and {len(summaries)} mean/SD summaries.")
     print(f"Maximum mean + SD: {max(r['mean_plus_sd'] for r in summaries):.6f}")
 

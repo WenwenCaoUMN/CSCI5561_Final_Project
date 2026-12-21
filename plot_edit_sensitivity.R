@@ -7,7 +7,8 @@ script_arg <- grep("^--file=", args, value = TRUE)
 root <- if (length(script_arg)) dirname(normalizePath(sub("^--file=", "", script_arg[1]))) else getwd()
 out <- file.path(root, "outputs", "edit_sensitivity_20261218")
 obs <- read.csv(file.path(out, "edit_delta_observations.csv"), stringsAsFactors = FALSE)
-stopifnot(nrow(obs) == 120L, all(is.finite(obs$delta)))
+stopifnot(nrow(obs) == 120L, all(is.finite(obs$delta)),
+          "embedding_dimension" %in% names(obs), all(obs$embedding_dimension == 6144L))
 
 # Calculate both the means and sample SDs in R, from all four conditions.
 parts <- split(obs, interaction(obs$topic_order, obs$edit_order, drop = TRUE))
@@ -78,7 +79,7 @@ draw_figure <- function() {
   mtext("\u0394 = 1 \u2212 cosine(reference, edited)", side = 2,
         outer = TRUE, line = 2.05, cex = 1.07)
   mtext("Manipulation", side = 1, outer = TRUE, line = 0.25, cex = 1.07)
-  mtext("Points: mean; error bars: \u00b11 SD across four matched conditions (descriptive; not independent replicates).",
+  mtext("6144-D fused embeddings. Points: mean; bars: \u00b11 SD across four matched conditions (descriptive, related observations).",
         side = 1, outer = TRUE, line = 2.05, cex = 0.76, col = "black")
 }
 
@@ -90,12 +91,14 @@ cairo_pdf(file.path(out, "edit_sensitivity_mean_sd.pdf"), width = 14.4, height =
           family = "Arial", pointsize = 11, bg = "white")
 draw_figure()
 dev.off()
+dir.create(file.path(out, "Figures"), showWarnings = FALSE)
+file.copy(file.path(out, "edit_sensitivity_mean_sd.pdf"), file.path(out, "Figures", "mean_sd.pdf"), overwrite = TRUE)
 png(file.path(out, "figure_preview.png"), width = 1728, height = 1020,
     res = 120, type = "cairo", bg = "white", pointsize = 11, family = "Arial")
 draw_figure()
 dev.off()
 writeLines(capture.output(sessionInfo()), file.path(out, "R_sessionInfo.txt"))
-writeLines(c("Six-panel plot of manipulation effects on 2048-D video embeddings.",
+writeLines(c("Six-panel plot of manipulation effects on equal-weight 6144-D fused video/audio/text embeddings.",
              "Delta = 1 - cosine(reference, edited), paired within each condition.",
              "Points show mean and bars show sample SD over original, visual-degraded, audio-degraded and dual-degraded conditions.",
              "Each panel/edit has n=4 matched-condition observations; each edit has 24 pairs across six topics.",

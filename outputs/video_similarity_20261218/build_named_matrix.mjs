@@ -5,6 +5,9 @@ import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
 
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const data = JSON.parse(await fs.readFile(path.join(dir, 'workbook_data.json'), 'utf8'));
+if (data.summary.feature_kind !== 'fused' || data.summary.embedding_dimension !== 6144) {
+  throw new Error('Regenerate similarities from current 6144-D fused embeddings first.');
+}
 const labels = data.catalog.map(r => path.posix.basename(r.path));
 const n = labels.length;
 const wb = Workbook.create();
@@ -13,10 +16,10 @@ s.showGridLines = false;
 s.getRangeByIndexes(0, 0, n + 5, n + 1).format.font = { name: 'Arial', size: 10, color: '#172033' };
 s.getRange('A2').values = [['Video similarity matrix']];
 s.getRange('A2').format.font = { name: 'Arial', size: 14, bold: true };
-s.getRange('A3').values = [[`${n} videos; rows and columns are video filenames; cosine similarity of 2048-D video embeddings.`]];
-s.getRange('A4').values = [['Source: embs/video_*.pth; diagonal = 1; all original and degraded videos included.']];
+s.getRange('A3').values = [[`${n} videos; rows and columns are video filenames; cosine similarity of 6144-D fused video/audio/text embeddings.`]];
+s.getRange('A4').values = [['Source: vcavectors/vca_with_text_*.npy; diagonal = 1; all original and degraded videos included.']];
 s.getRangeByIndexes(4, 0, 1, n + 1).values = [['Video filename', ...labels]];
-s.getRangeByIndexes(5, 0, n, n + 1).values = labels.map((name, i) => [name, ...data.matrices.video[i]]);
+s.getRangeByIndexes(5, 0, n, n + 1).values = labels.map((name, i) => [name, ...data.matrices.fused[i]]);
 const header = s.getRangeByIndexes(4, 0, 1, n + 1);
 header.format = { fill: '#253D61', font: { name: 'Arial', size: 10, bold: true, color: '#FFFFFF' }, wrapText: true, rowHeight: 105, horizontalAlignment: 'center', verticalAlignment: 'center' };
 s.getRangeByIndexes(4, 0, n + 1, 1).format.columnWidth = 54;

@@ -1,4 +1,4 @@
-"""Export all library-video cosine similarities without loading a model."""
+"""Export 6144-D fused video-to-video cosine similarities without model inference."""
 
 import csv
 import json
@@ -34,7 +34,7 @@ def main():
     assert {p.name for p in (ROOT / "embs").glob("video_*.pth")} == {
         f"video_{stem}.pth" for stem in stems}, "Video embedding inventory mismatch"
     blocks = {kind: [] for kind in ("video", "audio", "text", "fused")}
-    catalog = []
+    catalog, sources = [], {}
     for index, row in enumerate(records):
         source_hash = digest_file(ROOT / row["relative_path"])
         assert source_hash == row["source_sha256"], f"Source changed: {row['stem']}"
@@ -51,11 +51,15 @@ def main():
         for kind in payloads:
             assert metadata["components"][kind] == digest_file(ROOT / "embs" / f"{kind}_{row['stem']}.pth")
         fused = np.load(fused_path, allow_pickle=False).astype(np.float64)
+        assert fused.shape == (6144,) and np.isfinite(fused).all() and np.linalg.norm(fused) > 0, "Invalid fused vector"
         fused /= np.linalg.norm(fused)
         expected = np.concatenate(parts)
         expected /= np.linalg.norm(expected)
         assert np.allclose(fused, expected, atol=1e-6), "Fused vector differs from components"
         blocks["fused"].append(fused)
+        sources[row["stem"]] = dict(vector_path=fused_path.relative_to(ROOT).as_posix(),
+                                    vector_sha256=metadata["vector_sha256"],
+                                    source_sha256=source_hash, components=metadata["components"])
         catalog.append(dict(id=f"V{index + 1:03d}", stem=row["stem"], title=row["title"],
                             group=row["group"], path=row["relative_path"]))
     matrices = {}
@@ -76,27 +80,33 @@ def main():
     pairs = []
     for i in range(len(records)):
         for j in range(i + 1, len(records)):
-            pairs.append([catalog[i]["id"], catalog[j]["id"], stems[i], stems[j],
-                          *[float(matrices[k][i, j]) for k in ("video", "fused", "audio", "text")]])
+            cosine = float(matrices["fused"][i, j])
+            pairs.append([catalog[i]["id"], catalog[j]["id"], stems[i], stems[j], cosine, 1.0-cosine])
     pairs.sort(key=lambda row: (-row[4], row[0], row[1]))
-    headers = ["video_a_id", "video_b_id", "video_a", "video_b", "video_cosine", "fused_cosine", "audio_cosine", "text_cosine"]
+    headers = ["video_a_id", "video_b_id", "video_a", "video_b", "fused_cosine", "delta"]
     write_csv(OUTPUT / "all_pairs.csv", [headers, *pairs])
+    # Keep the legacy video filename/key as an explicit alias of the fused matrix.
     for kind in ("video", "fused"):
         write_csv(OUTPUT / f"{kind}_similarity_matrix.csv", [["video", *stems],
-                  *[[stem, *matrices[kind][i].tolist()] for i, stem in enumerate(stems)]])
+                  *[[stem, *matrices["fused"][i].tolist()] for i, stem in enumerate(stems)]])
     summary = dict(created_utc=datetime.now(timezone.utc).isoformat(), video_count=len(records),
                    group_counts={g: sum(r["group"] == g for r in records) for g in sorted({r["group"] for r in records})},
-                   unique_pairs=len(pairs), matrix_shape=list(matrices["video"].shape),
+                   unique_pairs=len(pairs), matrix_shape=list(matrices["fused"].shape),
+                   feature_kind="fused", embedding_dimension=6144,
+                   model=config["model"], revision=config["revision"], feature_signature=signature(config),
+                   input_manifest_sha256=digest_file(ROOT / "input_manifest.json"),
+                   pipeline_config_sha256=digest_file(ROOT / "pipeline_config.json"),
+                   matrix_aliases={"video": "fused"}, sources=sources,
                    method="cosine(a,b) = dot(a,b) / (norm(a)*norm(b)); float64 computation",
                    fused_method="Equal-weight normalized video/audio/text concatenation; cosine equals mean of component cosines",
-                   diagonal=1, pair_table_order="Descending video cosine, excluding self-pairs and mirrored duplicates",
+                   diagonal=1, pair_table_order="Descending 6144-D fused cosine, excluding self-pairs and mirrored duplicates",
                    checks="All source hashes, component schemas/config, fused provenance, symmetry, unit diagonal, finite/range checks passed",
-                   off_diagonal_statistics=checks)
+                   off_diagonal_statistics={"fused": checks["fused"]})
     (OUTPUT / "similarity_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     (OUTPUT / "workbook_data.json").write_text(json.dumps(dict(summary=summary, catalog=catalog,
-        pair_headers=headers, pairs=pairs, matrices={k: matrices[k].tolist() for k in ("video", "fused")})), encoding="utf-8")
-    print(json.dumps(summary, indent=2))
-    print("TOP 8 VIDEO PAIRS")
+        pair_headers=headers, pairs=pairs, matrices={k: matrices["fused"].tolist() for k in ("video", "fused")})), encoding="utf-8")
+    print(json.dumps({key: value for key, value in summary.items() if key != "sources"}, indent=2))
+    print("TOP 8 FUSED VIDEO PAIRS")
     for row in pairs[:8]:
         print(json.dumps(row, ensure_ascii=True))
 

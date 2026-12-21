@@ -111,6 +111,15 @@ python make_vca_vector.py --videoname pouring_water_reference_video --overwrite
 
 The optional `--without-text` baseline is 4096-D (`--keep-2d`: 2x2048). `--text-weight` supports ablations. Keep ablation outputs in separate directories; video search accepts only the equal-weight 6144-D representation.
 
+Video-to-video similarity tables and all edit/degradation comparison figures use
+the same equal-weight **6144-D fused embedding**. Run `compute_pairwise_similarity.py`
+to refresh the tables, then `prepare_edit_plot_data.py` and the three `plot_edit_*.R`
+scripts to refresh the edit figures. Original-to-degraded figures use
+`prepare_degradation_plot_data.py`, `plot_degradation_by_video.R`, and
+`plot_degradation_boxplots.R` (within-topic distributions and overall topic means). Regenerate
+these comparisons after changing any component, including the text embeddings.
+Text-query retrieval continues to compare 2048-D text embeddings.
+
 Refresh text after editing titles, using the pinned model and validated Omni captions:
 
 ```powershell
