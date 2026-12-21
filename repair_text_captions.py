@@ -1,9 +1,4 @@
-"""Apply reviewed English captions and rebuild only their text/fused features.
-
-Uses the existing pinned Omni text encoder in BF16 and local model files.
-All replacement files are prepared before committing; originals are backed up.
-Native video/audio embeddings are preserved byte for byte.
-"""
+"""Apply reviewed captions and rebuild text/fused features with local pinned weights."""
 import os
 os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")

@@ -17,22 +17,17 @@ def code(text):
 
 
 markdown("""
-# Qwen2.5-Omni: Refresh Single-Paragraph Captions and Title + Description Embeddings
+# Qwen2.5-Omni: Refresh Captions and Text Embeddings
 
-This notebook processes all **144 videos**. Titles come from `video_titles.json`. Qwen reads frames and the primary audio track,
-generates segment captions, and uses **the same checkpoint** to summarize them into one English paragraph.
-Captions must not contain questions, offers of help, speaker labels, or continued dialogue.
-The final `Title: ...\\nDescription: ...` is encoded only after caption cleanup and validation.
+Refresh 144 captions and title/description embeddings; reuse native video/audio features.
 
-- Text: the existing **2048-D** final-layer mean pooling and L2 normalization.
-- Video / audio: existing feature files are reused byte for byte and verified by SHA-256.
-- Fusion: independently normalized blocks in video / audio / text order, **6144-D**.
-- Completed videos are saved to Drive and validated before reuse. Failed generations have no manual or template fallback.
+- Text: 2048-D; fused video/audio/text: 6144-D.
+- Captions: one English paragraph without dialogue or questions.
 
-Run `prepare_colab_bundle.py` locally and place these three files in **My Drive/CSCI5561_Omni3B_Run/**:
-`project_code.zip`, `Videos.zip`, and `native_av_inputs.zip`. An existing matching `Videos.zip` can be reused.
-Select an **L4 GPU** and run cells in order. The first run downloads Qwen weights; complete the one-video smoke test first.
-The full Colab GPU batch has not been run locally. Resource checks do not establish measured inference performance.
+Upload `project_code.zip`, `Videos.zip`, and `native_av_inputs.zip` to **My Drive/CSCI5561_Omni3B_Run/**.
+Select an **L4 GPU** and run cells in order, starting with the one-video test.
+
+Full pretrained GPU inference has not been tested locally.
 """)
 code("""
 import os, sys, json, shutil, subprocess, zipfile, hashlib
@@ -90,9 +85,8 @@ print('Inputs prepared. Output directory:', OUT)
 """)
 markdown("""
 ## Install Dependencies and Verify Inputs
-Keep Colab's CUDA PyTorch / torchvision. Do not install CPU torch. Talker is not loaded.
-Inference runs in subprocesses to isolate freshly installed dependencies from notebook module caches.
-The checkpoint, native features, and video files are verified. Use a new OUT directory when inputs or generation policy change.
+
+Keep Colab's CUDA PyTorch/torchvision. Changed inputs or generation policy require a new `OUT` directory.
 """)
 code("""
 def run(command):
@@ -114,9 +108,8 @@ run(COMMAND + ['--stage', 'inputs'])
 """)
 markdown("""
 ## Run One Video First
-Check audiovisual input, one final English paragraph, 2048-D text features, and 6144-D fused vectors.
-Dialogue continuations after `Human:` are removed before encoding. CJK text, questions, empty outputs, or conversational boilerplate trigger a model retry.
-If inference runs out of memory, select a larger GPU runtime while preserving the native feature definition.
+
+Inspect the caption and peak GPU memory. On OOM, use a larger GPU without changing the native feature definition.
 """)
 code("""
 run(COMMAND + ['--limit', 1])
@@ -129,8 +122,8 @@ print((OUT/'runtime_report.json').read_text())
 """)
 markdown("""
 ## Process All 144 Videos
-Completed outputs are skipped after validation under the same policy. Captions, text embeddings, fused vectors, and completion markers are saved after each video.
-After a Colab disconnect, rerun setup and this cell. Completed Drive outputs are verified and reused.
+
+After a disconnect, rerun setup and this cell. Validated Drive outputs are reused.
 """)
 code("""
 run(COMMAND)
@@ -141,9 +134,8 @@ print({key: report[key] for key in ('expected','passed','failed','dimensions')})
 """)
 markdown("""
 ## Validate and Download
-Export an incremental ZIP containing new captions, text embeddings, fused vectors, and validation/generation records.
-Model weights, videos, and duplicate native audio/video features are excluded.
-Export requires all 144 videos to pass validation.
+
+Export requires all 144 records to pass. The ZIP contains refreshed captions, text/fused features, and run records.
 """)
 code("""
 run(COMMAND + ['--stage', 'validate'])
@@ -157,18 +149,16 @@ from google.colab import files
 files.download(str(local_zip))
 """)
 markdown("""
-## Import into the Local Project
-Drag the downloaded ZIP onto `Import_Text_Refresh.cmd` in the project root,
-or run these commands from the project root:
+## Import Locally
+
+Drag the ZIP onto `Import_Text_Refresh.cmd`, or run:
 
 ```powershell
 .\\.venv\\Scripts\\python.exe import_text_refresh.py "C:\\path\\qwen25omni3b_text_refresh.zip" --dry-run
 .\\.venv\\Scripts\\python.exe import_text_refresh.py "C:\\path\\qwen25omni3b_text_refresh.zip"
 ```
 
-The importer does not load a model. It checks ZIP hashes and matching local videos, titles, checkpoint, and native features.
-All results are validated before replacement. Existing files are backed up, and failed replacements are rolled back. Refresh the local search page after import.
-Existing similarity tables in outputs/ are historical snapshots. Recompute similarities when analyzing refreshed text/fused vectors.
+Import validates inputs and backs up replaced files. Refresh the search page and regenerate similarity tables and figures afterward.
 """)
 
 for i, cell in enumerate(cells):

@@ -1,8 +1,4 @@
-"""Regenerate selected captions with pinned Qwen audiovisual inference, then text/fusion.
-
-No assistant-authored captions are used as input or fallback. Existing native
-video/audio feature bytes are preserved. Raw model outputs and token IDs are audited.
-"""
+"""Regenerate selected Qwen captions and text/fused features; preserve native A/V."""
 import os
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
