@@ -10,9 +10,7 @@ let busy = false;
 function updateModeNote() {
   document.querySelector('#mode-note').textContent = searchMode.value === 'keyword'
     ? 'All query words must appear in the title or description.'
-    : searchMode.value === 'semantic'
-      ? 'Combines semantic similarity with title and description matching; each video version is ranked separately.'
-      : 'Baseline: raw Omni cosine similarity; results may be unreliable.';
+    : 'Baseline: raw Omni cosine similarity; results may be unreliable.';
 }
 searchMode.addEventListener('change', updateModeNote);
 updateModeNote();

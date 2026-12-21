@@ -34,6 +34,9 @@ class SearchWindowTests(unittest.TestCase):
         page = self.client.get("/")
         self.assertEqual(page.status_code, 200)
         self.assertIn(b'role="search"', page.data)
+        self.assertIn(b'<option value="keyword"', page.data)
+        self.assertIn(b'<option value="semantic_raw"', page.data)
+        self.assertNotIn(b'<option value="semantic"', page.data)
         page.close()
         status = self.client.get("/api/status")
         self.assertEqual(status.json, {"count": 6, "described": 0})
@@ -65,14 +68,12 @@ class SearchWindowTests(unittest.TestCase):
             query_encoder.assert_not_called()
 
     def test_semantic_mode_is_explicit_and_invalid_mode_is_rejected(self):
-        response = self.client.post("/api/search", json={"query": "action", "mode": "semantic"})
-        self.assertEqual(response.status_code, 200)
-        self.assertEqual(response.json["mode"], "semantic")
-        self.assertEqual(response.json["results"][0]["score_label"], "Hybrid score")
-        self.assertEqual(response.json["results"][0]["source_label"], "Semantic + title matching")
         baseline = self.client.post("/api/search", json={"query": "action", "mode": "semantic_raw"})
         self.assertEqual(baseline.status_code, 200)
+        self.assertEqual(baseline.json["mode"], "semantic_raw")
         self.assertEqual(baseline.json["results"][0]["score_label"], "Similarity")
+        self.assertEqual(baseline.json["results"][0]["source_label"], "Title match")
+        self.assertEqual(self.client.post("/api/search", json={"query": "action", "mode": "semantic"}).status_code, 400)
         self.assertEqual(self.client.post("/api/search", json={"query": "action", "mode": "invalid"}).status_code, 400)
 
     def test_empty_query_and_unknown_file_are_rejected(self):
@@ -81,9 +82,9 @@ class SearchWindowTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/video/not-a-video").status_code, 404)
         self.assertEqual(self.client.get("/assets/../video_titles.json").status_code, 404)
 
-    def test_hybrid_search_returns_original_and_degraded_as_separate_results(self):
+    def test_raw_semantic_search_returns_original_and_degraded_as_separate_results(self):
         (self.root / "Videos/01 Action/clip_0_vis_d.mp4").write_bytes(b"degraded-video")
-        response = self.client.post("/api/search", json={"query": "action", "mode": "semantic"})
+        response = self.client.post("/api/search", json={"query": "action", "mode": "semantic_raw"})
         self.assertEqual(response.status_code, 200)
         results = response.json["results"]
         self.assertEqual(len(results), 5)

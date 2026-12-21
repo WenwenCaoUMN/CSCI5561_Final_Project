@@ -17,7 +17,7 @@ def main():
                   "requirements-qwen-l4.txt", "requirements-ui.txt", "video2embeddings.py",
                   "text_embeddings.py", "make_vca_vector.py", "video_titles.json", "README.md",
                   "search_videos.py", "search_window.py", "video_similarity.py", "video_search_window.py",
-                  "semantic_ranking.py", "caption_policy.py", "text_refresh_common.py", "refresh_text_features.py",
+                  "caption_policy.py", "text_refresh_common.py", "refresh_text_features.py",
                   "import_text_refresh.py", "Import_Text_Refresh.cmd", "TEXT_REFRESH_COLAB.md"]
     code_files += [p.relative_to(ROOT).as_posix() for p in sorted((ROOT / "search_ui").glob("*")) if p.is_file()]
     videos = sorted(path for path in (ROOT / "Videos").rglob("*")

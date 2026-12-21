@@ -101,31 +101,6 @@ def main():
     (OUT / "calibration_evaluation.json").write_text(json.dumps(dict(metrics=aggregates,queries=details),indent=2),encoding="utf-8")
     for row in aggregates:
         print(json.dumps(row),flush=True)
-    # Evaluate the production search paths with the identical cached query vectors.
-    # These are a small manual diagnostic set, not a held-out general benchmark.
-    from unittest.mock import patch
-    from search_videos import search
-    hybrid_rows, production_metrics = [], []
-    for mode in ("semantic_raw", "semantic"):
-        for query, expected, split in QUERIES:
-            with patch("search_videos.encode_text", return_value=cache[query]):
-                results = search(query, records, top_k=len(records), mode=mode)
-            rank = next(i+1 for i,r in enumerate(results)
-                        if Path(r["video_path"]).parent.name.lstrip("0123456789 ").lower() == expected.lower())
-            hybrid_rows.append(dict(mode=mode, query=query, expected=expected, split=split,
-                rank=rank, top1=results[0]["filename"], top5=[r["filename"] for r in results[:5]]))
-        for split in ("development", "validation"):
-            subset = [r for r in hybrid_rows if r["mode"] == mode and r["split"] == split]
-            metric = dict(mode=mode, split=split, queries=len(subset),
-                top1=sum(r["rank"] == 1 for r in subset)/len(subset),
-                top5=sum(r["rank"] <= 5 for r in subset)/len(subset),
-                mrr=sum(1/r["rank"] for r in subset)/len(subset))
-            production_metrics.append(metric)
-            print(json.dumps(metric), flush=True)
-    (OUT / "hybrid_evaluation.json").write_text(json.dumps(dict(
-        scope="Manual topic-relevance diagnostic, not a general retrieval benchmark",
-        model=records[0]["model"], revision=records[0]["revision"],
-        metrics=production_metrics, queries=hybrid_rows), indent=2), encoding="utf-8")
 
 if __name__ == "__main__":
     main()

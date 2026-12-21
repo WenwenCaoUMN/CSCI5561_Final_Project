@@ -82,6 +82,29 @@ class TextFeatureTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             retrieval.search("water", records + [bad])
 
+    def test_raw_semantic_uses_only_cosine_and_keeps_degraded_versions(self):
+        base = retrieval.load_records(self.root / "embs")[0]
+        query_vector = torch.zeros(2048)
+        query_vector[0] = 1
+        degraded_vector = torch.zeros(2048)
+        degraded_vector[:2] = torch.tensor([0.8, 0.6])
+        other_vector = torch.zeros(2048)
+        other_vector[1] = 1
+        records = [dict(base, filename="sample.mp4", video_path="Videos/sample.mp4",
+                        embedding=query_vector * 2),
+                   dict(base, filename="sample_vis_d.mp4", video_path="Videos/sample_vis_d.mp4",
+                        embedding=degraded_vector),
+                   dict(base, filename="other.mp4", video_path="Videos/other.mp4", title="Keyboard",
+                        description="A keyboard.", embedding=other_vector)]
+        with patch.object(retrieval, "encode_text", return_value=query_vector * 3):
+            for query in ("keyboard", "unseenword"):
+                with self.subTest(query=query):
+                    results = retrieval.search(query, records, top_k=3)
+                    self.assertEqual([r["filename"] for r in results],
+                                     ["sample.mp4", "sample_vis_d.mp4", "other.mp4"])
+                    for result, expected in zip(results, (1.0, 0.8, 0.0)):
+                        self.assertAlmostEqual(result["score"], expected, places=5)
+
     def test_fusion_cli_separates_baseline(self):
         script = Path(__file__).resolve().parents[1] / "make_vca_vector.py"
         base = [sys.executable, str(script), "--videoname", "sample", "--embs-dir", str(self.root / "embs"),
